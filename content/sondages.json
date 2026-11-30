@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-23",
+  "maj": "2026-11-30",
   "note": "Intentions de vote au premier tour, en % des suffrages exprimés, telles que publiées par l'institut (YouGov : colonne « pondérés »). Toutes les hypothèses testées sont reprises. Un score publié « <1 % » est affiché tel quel et compte pour 0,5 point dans les moyennes.",
   "noms": {
     "arthaud": "Nathalie Arthaud",
@@ -294,6 +294,30 @@
         { "nom": "Hypothèse 5 : G. Attal, É. Philippe, B. Retailleau, D. Lisnard, avec D. de Villepin et T. Riner", "scores": {"arthaud": 1, "melenchon": 17, "roussel": 2, "tondelier": 5, "glucksmann": 9, "attal": 4, "philippe": 7, "villepin": 2, "retailleau": 6, "lisnard": 9, "dupont-aignan": 2, "le-pen": 32, "zemmour": 3, "riner": 3} }
       ],
       "sources": ["cds-10382-yougov"]
+    },
+    {
+      "id": "harris-2026-11-19",
+      "institut": "Toluna Harris Interactive",
+      "commanditaires": ["M6", "RTL", "L'Express"],
+      "terrain": ["2026-11-18", "2026-11-19"],
+      "echantillon": "2 088 personnes inscrites sur les listes électorales, issu d'un échantillon de 2 378 personnes",
+      "hypotheses": [
+        { "nom": "Hypothèse G. Attal et É. Philippe candidats", "scores": { "arthaud": 1, "melenchon": 18, "roussel": 1, "tondelier": 1, "glucksmann": 11, "attal": 4, "philippe": 9, "villepin": 1, "lisnard": 11, "retailleau": 4, "dupont-aignan": 1, "le-pen": 31, "zemmour": 3, "riner": 4 } },
+        { "nom": "Hypothèse É. Philippe candidat unique du centre", "scores": { "arthaud": 1, "melenchon": 19, "roussel": 1, "tondelier": 1, "glucksmann": 11, "philippe": 10, "villepin": 2, "lisnard": 11, "retailleau": 4, "dupont-aignan": 1, "le-pen": 31, "zemmour": 4, "riner": 4 } },
+        { "nom": "Hypothèse G. Attal candidat unique du centre", "scores": { "arthaud": 1, "melenchon": 19, "roussel": 1, "tondelier": 2, "glucksmann": 11, "attal": 7, "villepin": 2, "lisnard": 12, "retailleau": 5, "dupont-aignan": 1, "le-pen": 30, "zemmour": 4, "riner": 5 } }
+      ],
+      "sources": ["cds-10393-harris"]
+    },
+    {
+      "id": "opinionway-2026-11-26",
+      "institut": "OpinionWay",
+      "commanditaires": ["CNews"],
+      "terrain": ["2026-11-25", "2026-11-26"],
+      "echantillon": "912 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 020 personnes",
+      "hypotheses": [
+        { "nom": "Hypothèse unique", "scores": { "arthaud": 1, "melenchon": 16, "roussel": 2, "tondelier": 1, "glucksmann": 10, "bouamrane": "<1", "villepin": 2, "attal": 4, "philippe": 8, "riner": 2, "retailleau": 4, "lisnard": 12, "dupont-aignan": 2, "zemmour": 3, "le-pen": 33 } }
+      ],
+      "sources": ["cds-10400-opinionway"]
     }
   ],
   "sources": {
@@ -314,6 +338,8 @@
     "cds-10371-opinionway": { "titre": "Notice n° 10371 - OpinionWay pour CNews (terrain du 10 au 12 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-12", "consulte": "2026-11-16", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf", "type": "sondage" },
     "cds-10375-elabe": { "titre": "Notice n° 10375 - Elabe pour BFMTV et La Tribune Dimanche (terrain du 12 au 13 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-14", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf", "type": "sondage" },
     "cds-10384-ifop": { "titre": "Notice n° 10384 - Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (terrain du 13 au 16 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf", "type": "sondage" },
-    "cds-10382-yougov": { "titre": "Notice n° 10382 - YouGov pour Le HuffPost (terrain du 12 au 17 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-19", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf", "type": "sondage" }
+    "cds-10382-yougov": { "titre": "Notice n° 10382 - YouGov pour Le HuffPost (terrain du 12 au 17 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-19", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf", "type": "sondage" },
+    "cds-10393-harris": { "titre": "Notice n° 10393 - Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 18 au 19 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-23", "consulte": "2026-11-30", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf", "type": "sondage" },
+    "cds-10400-opinionway": { "titre": "Notice n° 10400 - OpinionWay pour CNews (terrain du 25 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-26", "consulte": "2026-11-30", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", "type": "sondage" }
   }
 }
