@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-07",
+  "maj": "2026-12-14",
   "note": "Intentions de vote au premier tour, en % des suffrages exprimés, telles que publiées par l'institut (YouGov : colonne « pondérés »). Toutes les hypothèses testées sont reprises. Un score publié « <1 % » est affiché tel quel et compte pour 0,5 point dans les moyennes.",
   "noms": {
     "arthaud": "Nathalie Arthaud",
@@ -366,6 +366,64 @@
         { "nom": "Hypothèse G. Attal candidat unique du centre", "scores": { "arthaud": 1, "melenchon": 18, "roussel": 2, "glucksmann": 11, "attal": 6, "villepin": 2, "lisnard": 17, "retailleau": 4, "dupont-aignan": 1, "le-pen": 33, "zemmour": 4, "riner": 1 } }
       ],
       "sources": ["cds-10414-harris"]
+    },
+    {
+      "id": "ipsos-2026-12-03",
+      "institut": "Ipsos BVA",
+      "commanditaires": ["Le Monde", "CEVIPOF", "Fondation Jean Jaurès", "Institut Montaigne"],
+      "terrain": ["2026-11-26", "2026-12-03"],
+      "echantillon": "12 490 personnes inscrites sur les listes électorales (9 102 à 9 376 certaines d'aller voter et exprimant une intention de vote selon l'hypothèse)",
+      "hypotheses": [
+        { "nom": "Hypothèse G. Attal, É. Philippe, B. Retailleau, D. Lisnard", "scores": { "arthaud": 0.5, "melenchon": 17.5, "roussel": 2, "tondelier": 2.5, "glucksmann": 11, "polony": 1, "riner": 1.5, "villepin": 2.5, "attal": 3, "philippe": 7.5, "retailleau": 3, "lisnard": 13.5, "dupont-aignan": 2, "le-pen": 29.5, "zemmour": 3 } },
+        { "nom": "Hypothèse É. Philippe, D. Lisnard", "scores": { "arthaud": 0.5, "melenchon": 17.5, "roussel": 2, "tondelier": 3, "glucksmann": 12, "riner": 2, "villepin": 3, "philippe": 9.5, "lisnard": 15.5, "dupont-aignan": 2, "le-pen": 30, "zemmour": 3 } },
+        { "nom": "Hypothèse G. Attal, D. Lisnard", "scores": { "arthaud": 0.5, "melenchon": 17.5, "roussel": 2, "tondelier": 3, "glucksmann": 13, "riner": 2, "villepin": 3.5, "attal": 6, "lisnard": 17, "dupont-aignan": 2, "le-pen": 30.5, "zemmour": 3 } },
+        { "nom": "Hypothèse É. Philippe, B. Retailleau", "scores": { "arthaud": 0.5, "melenchon": 17.5, "roussel": 2, "tondelier": 3, "glucksmann": 13, "riner": 2.5, "villepin": 3.5, "philippe": 12, "retailleau": 7, "dupont-aignan": 2, "le-pen": 33.5, "zemmour": 3.5 } },
+        { "nom": "Hypothèse G. Attal, B. Retailleau", "scores": { "arthaud": 0.5, "melenchon": 17.5, "roussel": 2, "tondelier": 3, "glucksmann": 14, "riner": 3, "villepin": 4, "attal": 7.5, "retailleau": 9, "dupont-aignan": 2, "le-pen": 34, "zemmour": 3.5 } }
+      ],
+      "sources": ["cds-10415-ipsos"]
+    },
+    {
+      "id": "ifop-2026-12-09",
+      "institut": "Ifop-Fiducial",
+      "commanditaires": ["LCI", "Sud Radio"],
+      "terrain": ["2026-12-07", "2026-12-09"],
+      "echantillon": "1 884 personnes inscrites sur les listes électorales, extrait d'un échantillon de 2 020 personnes",
+      "hypotheses": [
+        { "nom": "Hypothèse offre élargie", "scores": { "melenchon": 18, "roussel": 2, "tondelier": 1.5, "glucksmann": 10, "attal": 3, "philippe": 7, "villepin": 1.5, "retailleau": 2, "lisnard": 17, "dupont-aignan": 1.5, "le-pen": 31, "zemmour": 3, "polony": 1, "riner": 1.5 } },
+        { "nom": "Hypothèse avec quatre candidats de la droite et du centre", "scores": { "arthaud": 0.5, "melenchon": 18.5, "roussel": 2, "glucksmann": 11, "attal": 3, "philippe": 7, "villepin": 2, "retailleau": 2, "lisnard": 18, "dupont-aignan": 1, "le-pen": 32, "zemmour": 3 } },
+        { "nom": "Hypothèse É. Philippe et D. Lisnard", "scores": { "arthaud": 0.5, "melenchon": 18.5, "roussel": 2, "glucksmann": 12, "philippe": 9, "villepin": 3, "lisnard": 19, "dupont-aignan": 1, "le-pen": 32, "zemmour": 3 } },
+        { "nom": "Hypothèse É. Philippe candidat unique de la droite et du centre", "scores": { "arthaud": 1, "melenchon": 20, "roussel": 3.5, "glucksmann": 15.5, "philippe": 17, "dupont-aignan": 3, "le-pen": 35, "zemmour": 5 } },
+        { "nom": "Hypothèse D. Lisnard candidat unique de la droite et du centre", "scores": { "arthaud": 0.5, "melenchon": 21, "roussel": 3, "glucksmann": 15, "lisnard": 23, "dupont-aignan": 2, "le-pen": 32, "zemmour": 3.5 } }
+      ],
+      "sources": ["cds-10423-ifop"]
+    },
+    {
+      "id": "opinionway-2026-12-09",
+      "institut": "OpinionWay",
+      "commanditaires": ["Les Echos", "Radio Classique"],
+      "terrain": ["2026-12-08", "2026-12-09"],
+      "echantillon": "944 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 014 personnes",
+      "hypotheses": [
+        { "nom": "Hypothèse 1 : G. Attal et É. Philippe candidats", "scores": { "arthaud": 1, "melenchon": 18, "roussel": 1, "tondelier": 1, "glucksmann": 12, "villepin": 1, "attal": 2, "philippe": 7, "riner": "<1", "retailleau": 3, "lisnard": 16, "dupont-aignan": 1, "zemmour": 3, "le-pen": 34 } },
+        { "nom": "Hypothèse 2 : É. Philippe candidat du centre", "scores": { "arthaud": 1, "melenchon": 17, "roussel": 1, "tondelier": 1, "glucksmann": 12, "villepin": 2, "philippe": 9, "riner": "<1", "retailleau": 3, "lisnard": 16, "dupont-aignan": 1, "zemmour": 3, "le-pen": 34 } },
+        { "nom": "Hypothèse 3 : Philippe et Lisnard candidats sans Attal et Retailleau", "scores": { "arthaud": 1, "melenchon": 18, "roussel": 2, "glucksmann": 12, "villepin": 2, "philippe": 8, "riner": "<1", "lisnard": 18, "dupont-aignan": 1, "zemmour": 3, "le-pen": 35 } }
+      ],
+      "sources": ["cds-10424-opinionway"]
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institut": "Elabe",
+      "commanditaires": ["BFMTV", "La Tribune Dimanche"],
+      "terrain": ["2026-12-10", "2026-12-11"],
+      "echantillon": "1 420 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 506 personnes",
+      "hypotheses": [
+        { "nom": "Configuration 1 : G. Attal, É. Philippe, B. Retailleau, D. Lisnard", "scores": { "arthaud": 1, "roussel": 1.5, "melenchon": 17, "tondelier": 1.5, "glucksmann": 11.5, "polony": 1.5, "riner": 1.5, "villepin": 2, "attal": 3, "philippe": 6.5, "retailleau": 2.5, "lisnard": 14.5, "dupont-aignan": 3, "le-pen": 30, "zemmour": 3 } },
+        { "nom": "Configuration 2 : É. Philippe et D. Lisnard, avec R. Glucksmann", "scores": { "arthaud": 1.5, "roussel": 2, "melenchon": 18.5, "glucksmann": 13, "philippe": 9.5, "lisnard": 18, "dupont-aignan": 3, "le-pen": 31, "zemmour": 3.5 } },
+        { "nom": "Configuration 3 : É. Philippe et D. Lisnard, avec F. Hollande", "scores": { "arthaud": 1, "roussel": 3, "melenchon": 20, "hollande": 8, "philippe": 10.5, "lisnard": 19.5, "dupont-aignan": 3, "le-pen": 32, "zemmour": 3 } },
+        { "nom": "Configuration 4 : D. Lisnard candidat unique de la droite et du centre", "scores": { "arthaud": 1, "roussel": 2.5, "melenchon": 19, "glucksmann": 17, "lisnard": 21, "dupont-aignan": 3.5, "le-pen": 33, "zemmour": 3 } },
+        { "nom": "Configuration 5 : É. Philippe candidat unique de la droite et du centre", "scores": { "arthaud": 1, "roussel": 3, "melenchon": 19, "glucksmann": 15.5, "philippe": 15.5, "dupont-aignan": 3.5, "le-pen": 38.5, "zemmour": 4 } }
+      ],
+      "sources": ["cds-10430-elabe"]
     }
   ],
   "sources": {
@@ -391,6 +449,10 @@
     "cds-10400-opinionway": { "titre": "Notice n° 10400 - OpinionWay pour CNews (terrain du 25 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-26", "consulte": "2026-11-30", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", "type": "sondage" },
     "cds-10404-cluster17": { "titre": "Notice n° 10404 - Cluster17 pour Politico (terrain du 24 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-30", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf", "type": "sondage" },
     "cds-10405-ifop": { "titre": "Notice n° 10405 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 27 au 30 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-01", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf", "type": "sondage" },
-    "cds-10414-harris": { "titre": "Notice n° 10414 - Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 2 au 3 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-06", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", "type": "sondage" }
+    "cds-10414-harris": { "titre": "Notice n° 10414 - Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 2 au 3 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-06", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", "type": "sondage" },
+    "cds-10415-ipsos": { "titre": "Notice n° 10415 - Ipsos BVA pour Le Monde, le CEVIPOF, la Fondation Jean Jaurès et l'Institut Montaigne (terrain du 26 novembre au 3 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-06", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf", "type": "sondage" },
+    "cds-10423-ifop": { "titre": "Notice n° 10423 - Ifop-Fiducial pour LCI et Sud Radio (terrain du 7 au 9 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-10", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf", "type": "sondage" },
+    "cds-10424-opinionway": { "titre": "Notice n° 10424 - OpinionWay pour Les Echos et Radio Classique (terrain du 8 au 9 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-10", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf", "type": "sondage" },
+    "cds-10430-elabe": { "titre": "Notice n° 10430 - Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-12", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", "type": "sondage" }
   }
 }
