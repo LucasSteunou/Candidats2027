@@ -1,7 +1,7 @@
 {
   "id": "melenchon",
   "nom": "Jean-Luc Mélenchon",
-  "maj": "2026-11-10",
+  "maj": "2026-12-17",
   "parti": {
     "nom": "La France insoumise",
     "sigle": "LFI",
@@ -18,8 +18,8 @@
     }
   },
   "resume": {
-    "texte": "Fondateur de La France insoumise, Jean-Luc Mélenchon est candidat à l'élection présidentielle pour la quatrième fois consécutive, après 2012 (11,10 %), 2017 (19,58 %) et 2022 (21,95 %). Il a annoncé sa candidature le 3 mai 2026 sur TF1. Son programme, L'Avenir en commun, est paru dans une édition 2027 le 6 novembre 2026 (1 069 mesures selon La France insoumise) et a été présenté au meeting du Bourget le 7 novembre.",
-    "sources": ["lcp-candidature-2026-05-03", "cc-2012", "cc-2017", "cc-2022", "lcp-programme-2026-11-06", "lcp-urgence-sociale-2026-11-09"]
+    "texte": "Fondateur de La France insoumise, Jean-Luc Mélenchon est candidat à l'élection présidentielle pour la quatrième fois consécutive, après 2012 (11,10 %), 2017 (19,58 %) et 2022 (21,95 %). Il a annoncé sa candidature le 3 mai 2026 sur TF1. Son programme, L'Avenir en commun, est paru dans une édition 2027 le 6 novembre 2026 (1 069 mesures selon La France insoumise) et a été présenté au meeting du Bourget le 7 novembre. Les adhérents des Écologistes ont approuvé le 13 décembre 2026 un accord de coalition en sa faveur ; Marine Tondelier ne sera pas candidate.",
+    "sources": ["lcp-candidature-2026-05-03", "cc-2012", "cc-2017", "cc-2022", "lcp-programme-2026-11-06", "lcp-urgence-sociale-2026-11-09", "lcp-eco-vote-2026-12-13"]
   },
   "histoire": {
     "parti": [
@@ -29,7 +29,8 @@
       { "date": "2023-10", "titre": "Crise de la Nupes", "texte": "La réaction de LFI à l'attaque du Hamas contre Israël du 7 octobre 2023 déclenche une crise au sein de l'alliance de gauche (Nupes). Socialistes, communistes et écologistes demandent une modification de son fonctionnement (voir Controverses).", "sources": ["lcp-nupes-2023-10-16"] },
       { "date": "2025-01", "titre": "Quatrième version du programme", "texte": "Nouvelle édition de L'Avenir en commun, nourrie par les groupes thématiques, le travail parlementaire et l'Institut La Boétie.", "sources": ["m2027-conception"] },
       { "date": "2026", "titre": "Nouveau classement pour les municipales", "texte": "Le ministère de l'Intérieur change le bloc de nuances attribué à LFI pour les municipales de 2026. Saisi par LFI, le Conseil d'État valide ce classement (voir Positionnement).", "sources": ["bdt-nuancage-2026"] },
-      { "date": "2026-05-03", "titre": "Désignation du candidat", "texte": "Réunis à Paris, les élus de La France insoumise désignent Jean-Luc Mélenchon comme candidat pour 2027.", "sources": ["lcp-candidature-2026-05-03"] }
+      { "date": "2026-05-03", "titre": "Désignation du candidat", "texte": "Réunis à Paris, les élus de La France insoumise désignent Jean-Luc Mélenchon comme candidat pour 2027.", "sources": ["lcp-candidature-2026-05-03"] },
+      { "date": "2026-11-30", "titre": "Accord de coalition avec Les Écologistes", "texte": "La France insoumise et Les Écologistes concluent un accord pour la présidentielle et d'éventuelles législatives anticipées, sous le label commun « Union populaire pour la 6e République ». Il prévoit une campagne commune pour Jean-Luc Mélenchon, 95 circonscriptions réservées aux Écologistes, un Premier ministre issu de LFI, des ministères de plein exercice pour les Écologistes et un programme commun en 11 points.", "sources": ["m2027-accords", "lcp-accord-lfi-eco-2026-12-01"] }
     ],
     "candidat": [
       { "date": "1951-08-19", "titre": "Naissance", "texte": "Naît à Tanger.", "sources": ["pe-melenchon-8"] },
@@ -40,21 +41,23 @@
       { "date": "2017-04-23", "titre": "Deuxième candidature présidentielle", "texte": "Obtient 7 059 951 voix au premier tour, soit 19,58 % des suffrages exprimés, en quatrième position.", "sources": ["cc-2017"] },
       { "date": "2022-04-10", "titre": "Troisième candidature présidentielle", "texte": "Obtient 7 712 520 voix au premier tour, soit 21,95 % des suffrages exprimés, en troisième position derrière Emmanuel Macron et Marine Le Pen.", "sources": ["cc-2022"] },
       { "date": "2026-05-03", "titre": "Candidature pour 2027", "texte": "Annonce au journal de 20 heures de TF1 : « Oui, je suis candidat ». Il désigne le Rassemblement national comme son « adversaire principal ».", "sources": ["lcp-candidature-2026-05-03"] },
-      { "date": "2026-11-07", "titre": "Présentation du programme au Bourget", "texte": "Il présente l'édition 2027 de L'Avenir en commun lors d'un meeting au Parc des expositions du Bourget. Il annonce qu'en cas de victoire il agirait « d'un seul coup et en masse » pour « répondre à la détresse immédiate », par un « état d'urgence sociale » permettant de prendre par décret, peu après l'arrivée au pouvoir, la hausse du SMIC, le blocage des prix des carburants et l'abrogation de la dernière réforme des retraites ; le Parlement se prononcerait ensuite.", "sources": ["lcp-urgence-sociale-2026-11-09"] }
+      { "date": "2026-11-07", "titre": "Présentation du programme au Bourget", "texte": "Il présente l'édition 2027 de L'Avenir en commun lors d'un meeting au Parc des expositions du Bourget. Il annonce qu'en cas de victoire il agirait « d'un seul coup et en masse » pour « répondre à la détresse immédiate », par un « état d'urgence sociale » permettant de prendre par décret, peu après l'arrivée au pouvoir, la hausse du SMIC, le blocage des prix des carburants et l'abrogation de la dernière réforme des retraites ; le Parlement se prononcerait ensuite.", "sources": ["lcp-urgence-sociale-2026-11-09"] },
+      { "date": "2026-12-13", "titre": "Soutien des Écologistes", "texte": "Les adhérents des Écologistes approuvent l'accord de coalition à 67 % des suffrages exprimés, pour une participation de 75 %. Le parti fait campagne pour Jean-Luc Mélenchon ; Marine Tondelier ne se présente pas.", "sources": ["lcp-eco-vote-2026-12-13", "ps-eco-vote-2026-12-13"] }
     ]
   },
   "popularite": {
     "chiffres_cles": [
-      { "libelle": "Opinions favorables (Odoxa pour Public Sénat)", "valeur": "15 % (−1 point)", "date": "2026-09", "sources": ["ps-odoxa-2026-09-29"] },
-      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "16 % (+1 point)", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] },
+      { "libelle": "Cote d'adhésion (Odoxa pour Public Sénat)", "valeur": "18 % (−1 point)", "date": "2026-12", "sources": ["odoxa-2026-12"] },
+      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "19 % (+3 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+      { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "27 % (+1 point)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Groupe LFI-NFP à l'Assemblée nationale", "valeur": "69 membres et 2 apparentés", "date": "2026-04-08", "sources": ["an-groupes-2026"] },
       { "libelle": "Score au premier tour de la présidentielle 2022", "valeur": "21,95 %", "date": "2022-04-10", "sources": ["cc-2022"] }
     ],
     "series": []
   },
   "perception": [
-    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "16 % des Français ont une bonne image de Jean-Luc Mélenchon. Auprès des électeurs de gauche, il obtient 42 % et se classe deuxième, derrière François Ruffin (45 %).", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] },
-    { "type": "sondage", "auteur": "Odoxa pour Public Sénat", "texte": "15 % d'opinions favorables, contre 35 % pour Marine Le Pen et 20 % pour Raphaël Glucksmann dans la même enquête.", "date": "2026-09", "sources": ["ps-odoxa-2026-09-29"] }
+    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "19 % des Français ont une bonne image de Jean-Luc Mélenchon (+3 points). Auprès des électeurs de gauche, il conserve la première place du classement avec 52 % (+4 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+    { "type": "sondage", "auteur": "Cluster17 pour Le Point", "texte": "27 % de popularité (+1 point), devant Raphaël Glucksmann et François Ruffin (22 % chacun). Parmi ses électeurs de la présidentielle de 2022, 86 % (+2 points).", "date": "2026-12", "sources": ["c17-barometre-2026-12"] }
   ],
   "controverses": [
     {
@@ -88,12 +91,21 @@
       "statut_judiciaire": "aucune-procedure",
       "reponse": "Jean-Luc Mélenchon écrit le jour même : « Toute la violence déchaînée contre Israël et à Gaza ne prouve qu'une chose : la violence ne produit et ne reproduit qu'elle-même », et appelle à un cessez-le-feu. Le 9 octobre, Manuel Bompard exprime sa « condamnation totale » de l'attaque ; Mathilde Panot qualifie le Hamas de « branche armée qui aujourd'hui est responsable de crimes de guerre ».",
       "sources": ["ps-nupes-2023-10-09", "lcp-nupes-2023-10-16"]
+    },
+    {
+      "titre": "Publications relayées sur les comptes Facebook de Jean-Luc Mélenchon",
+      "date": "2026-12-09",
+      "faits": "Selon une enquête de Mediapart publiée le 9 décembre 2026, au moins six messages « problématiques », dont un texte à caractère antisémite cité en exemple, ont été relayés, de juin à septembre 2026, sur la page Facebook officielle de Jean-Luc Mélenchon et sur son compte personnel. La plupart ont été supprimés ; un message de la page officielle est resté visible neuf heures, et l'un de ceux du compte personnel était encore en ligne le 10 décembre. Les articles consultés ne mentionnent aucune procédure judiciaire.",
+      "statut_judiciaire": "aucune-procedure",
+      "reponse": "Jean-Luc Mélenchon écrit sur X : « Triste de voir Mediapart relayer la campagne d'accusation d'antisémitisme contre moi ». Son équipe répond à Mediapart que les publications de la page officielle viennent d'erreurs de partage de modérateurs et, pour le compte personnel, d'« erreurs de transmission de message pour vérification interne » ; LFI affirme qu'« aucune de ces erreurs n'était malveillante ».",
+      "citation": "« Il est évident que nous ne partageons pas des contenus d'extrême droite, ni complotistes, et les suppressions, quelques minutes ou heures après, démontrent bien cette attitude. »",
+      "sources": ["fi-ce-que-l-on-sait-2026-12-10", "lcp-mediapart-2026-12-09", "ps-coquerel-2026-12-10"]
     }
   ],
   "programme": {
     "etat": {
-      "texte": "Programme publié : L'Avenir en commun, édition 2027 (sixième édition), paru le 6 novembre 2026 et consultable en ligne sur le site de campagne. Selon La France insoumise, il compte 212 pages et 1 069 mesures, dont 238 nouvelles ; l'écologie ouvre le programme et la 6e République passe à la fin. Les chiffrages viennent du document de cadrage budgétaire publié en octobre 2026, qui porte sur la seule année 2027.",
-      "sources": ["aec-2027", "m2027-programme", "lcp-programme-2026-11-06", "lfi-cp-2026"]
+      "texte": "Programme publié : L'Avenir en commun, édition 2027 (sixième édition), paru le 6 novembre 2026 et consultable en ligne sur le site de campagne. Selon La France insoumise, il compte 212 pages et 1 069 mesures, dont 238 nouvelles ; l'écologie ouvre le programme et la 6e République passe à la fin. Les chiffrages viennent du document de cadrage budgétaire publié en octobre 2026, qui porte sur la seule année 2027. Le chiffrage global du programme n'est pas publié : La France insoumise l'annonce pour le début de 2027. Un protocole d'accord avec Les Écologistes, conclu le 30 novembre et approuvé par leurs adhérents le 13 décembre, précise des engagements communs (Otan, Ukraine).",
+      "sources": ["aec-2027", "m2027-programme", "lcp-programme-2026-11-06", "lfi-cp-2026", "lcp-chiffrage-lfi-2026-11-21", "m2027-accords", "lcp-eco-vote-2026-12-13"]
     },
     "themes": {
       "economie": {
@@ -114,7 +126,10 @@
             "chiffrages": [ { "auteur": "La France insoumise", "montant": 17, "unite": "Md€ (point d'indice des fonctionnaires)", "sources": ["lfi-cp-2026"] } ],
             "sources": ["lfi-cp-2026"] },
           { "sous_theme": "pouvoir-achat", "intitule": "État d'urgence sociale", "detail": "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) et interdire la « réduflation » ; SMIC à 1 700 € net, minima sociaux, point d'indice des fonctionnaires et APL relevés (10 % pour les deux derniers) ; stocks tampons de matières premières alimentaires. LFI prévoit de prendre ces mesures par décret, peu après l'arrivée au pouvoir.", "origine": "programme-2027", "date": "2026-11", "sources": ["aec-2027", "lcp-urgence-sociale-2026-11-09"] },
-          { "sous_theme": "travail-emploi", "intitule": "Garantie d'emploi", "detail": "Tout chômeur de longue durée pourra se voir proposer d'être embauché au moins au SMIC revalorisé « dans un secteur d'urgence ».", "origine": "programme-2027", "date": "2026-11", "sources": ["aec-2027"] }
+          { "sous_theme": "travail-emploi", "intitule": "Garantie d'emploi", "detail": "Tout chômeur de longue durée pourra se voir proposer d'être embauché au moins au SMIC revalorisé « dans un secteur d'urgence ».", "origine": "programme-2027", "date": "2026-11", "sources": ["aec-2027"] },
+          { "sous_theme": "finances-publiques", "intitule": "Agrandissement du service public", "detail": "Interrogé sur franceinfo le 12 novembre 2026, Jean-Luc Mélenchon évalue, selon LCP, à environ 20 milliards d'euros l'ensemble de l'agrandissement du service public prévu dans son programme, sans détailler le chiffrage ; La France insoumise annonce le chiffrage global pour le début de 2027.", "origine": "declaration", "date": "2026-11-12",
+            "chiffrages": [ { "auteur": "Jean-Luc Mélenchon", "montant": 20, "unite": "Md€ (ordre de grandeur pour l'ensemble de l'agrandissement du service public)", "sources": ["lcp-chiffrage-lfi-2026-11-21"] } ],
+            "sources": ["lcp-chiffrage-lfi-2026-11-21"] }
         ],
         "reponses": {
           "cout-net-programme": { "valeur": -24.7, "origine": "programme-2027", "date": "2026-10", "precision": "Budget 2027 seulement : 81,7 Md€ de dépenses nouvelles et 106,4 Md€ de recettes nouvelles, soit 24,7 Md€ de réduction du déficit. LFI précise que ce document « ne constitue pas un chiffrage complet du programme ». S'y ajoutent 100 Md€ d'investissements par an portés par un pôle public bancaire, hors budget de l'État.", "sources": ["lfi-cp-2026"] },
@@ -210,9 +225,9 @@
           "relation-ue": { "valeur": "Renégocier les traités", "origine": "programme-2027", "date": "2026-11", "precision": "« Tant qu'un accord de changement des traités n'est pas acquis, nous négocions avec nos partenaires et désobéissons aux règles bloquantes en parallèle. En cas d'accord, il sera soumis à un référendum. »", "sources": ["aec-2027"] },
           "euro": { "valeur": "Rester dans l'euro", "origine": "programme-2027", "date": "2026-11", "precision": "« Avec nous, la France ne sortira ni de l'Union, ni de la zone euro ».", "sources": ["aec-2027"] },
           "budget-defense": { "non_communique": "2026-11-10", "precision": "Pas d'objectif chiffré ; le programme propose de « Rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense ».", "sources": ["aec-2027"] },
-          "otan": { "valeur": "En sortir", "origine": "programme-2027", "date": "2026-11", "precision": "Se retirer « immédiatement » du commandement intégré, puis « par étapes » de l'organisation elle-même.", "sources": ["aec-2027"] },
+          "otan": { "valeur": "En sortir", "origine": "programme-2027", "date": "2026-11-30", "precision": "Protocole d'accord avec Les Écologistes : sortie « graduelle » de l'Otan, en commençant « dans un premier temps » par le commandement intégré ; « L'Assemblée se prononcera sur l'opportunité de ces décisions ».", "sources": ["m2027-accords", "lcp-accord-lfi-eco-2026-12-01"] },
           "service-national": { "valeur": "Une « conscription citoyenne écologique » obligatoire de neuf mois avant 25 ans, rémunérée au SMIC revalorisé, consacrée surtout à l'adaptation aux crises climatiques (secours, sécurité civile), avec une formation militaire initiale (droit d'objection de conscience) ; abrogation du service militaire volontaire.", "origine": "programme-2027", "date": "2026-11", "sources": ["aec-2027", "lcp-programme-2026-11-06"] },
-          "ukraine": { "valeur": "« créer un cadre diplomatique permettant d'obtenir un cessez-le-feu, le retrait des troupes russes et l'ouverture de négociations pour une paix durable reposant notamment sur des garanties de sécurité collective ».", "origine": "programme-2027", "date": "2026-11", "sources": ["aec-2027"] },
+          "ukraine": { "valeur": "Soutien poursuivi « tant que cette guerre d'agression ne s'arrêtera pas », par « une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense » ; action pour obtenir un cessez-le-feu, le retrait des troupes russes et des négociations pour une paix durable reposant notamment sur des garanties de sécurité.", "origine": "programme-2027", "date": "2026-11-30", "precision": "Protocole d'accord avec Les Écologistes.", "sources": ["m2027-accords", "lcp-accord-lfi-eco-2026-12-01"] },
           "proche-orient": { "valeur": "Cessez-le-feu durable, fin du blocus de Gaza et de la colonisation, souveraineté de l'État de Palestine sur les territoires occupés depuis 1967 ; sanctions contre le gouvernement israélien, rupture de l'accord de coopération UE-Israël et embargo sur les armes.", "origine": "programme-2027", "date": "2026-11", "precision": "Le programme mentionne aussi d'autres possibilités, comme un « État binational égalitaire ».", "sources": ["aec-2027", "lcp-programme-2026-11-06"] }
         }
       },
@@ -242,8 +257,6 @@
     "pe-melenchon-7": { "titre": "Jean-Luc MÉLENCHON, 7e législature", "editeur": "Parlement européen", "date": null, "consulte": "2026-10-23", "url": "https://www.europarl.europa.eu/meps/fr/96742/JEAN-LUC_MELENCHON/history/7", "type": "officiel" },
     "pe-melenchon-8": { "titre": "Jean-Luc MÉLENCHON, 8e législature", "editeur": "Parlement européen", "date": null, "consulte": "2026-10-23", "url": "https://www.europarl.europa.eu/meps/fr/96742/JEAN-LUC_MELENCHON/history/8", "type": "officiel" },
     "an-groupes-2026": { "titre": "Modifications à la composition des groupes, 2026", "editeur": "Assemblée nationale", "date": null, "consulte": "2026-10-23", "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/modifications-a-la-composition-des-groupes/2026", "type": "officiel" },
-    "ps-odoxa-2026-09-29": { "titre": "Sondage : les cotes de popularité de Marine Le Pen et d'Edouard Philippe reculent fortement, Raphaël Glucksmann progresse légèrement", "editeur": "Public Sénat", "date": "2026-09-29", "consulte": "2026-10-23", "url": "https://www.publicsenat.fr/actualites/politique/sondage-les-cotes-de-popularite-de-marine-le-pen-et-dedouard-philippe-reculent-fortement-raphael-glucksmann-progresse", "type": "presse" },
-    "elabe-observatoire-2026-08": { "titre": "L'Observatoire politique, août 2026 (terrain du 28 au 29 juillet 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-10-23", "url": "https://elabe.fr/fichier-pdf/13180-lobservatoire-politique-aout-2026/", "type": "sondage" },
     "bdt-nuancage-2026": { "titre": "Municipales : le Conseil d'Etat confirme le nuançage aux \"extrêmes\" de LFI et de l'UDR", "editeur": "Banque des Territoires", "date": null, "consulte": "2026-10-23", "url": "https://www.banquedesterritoires.fr/municipales-le-conseil-detat-confirme-le-nuancage-aux-extremes-de-lfi-et-de-ludr", "type": "presse" },
     "ps-perquisition-2019": { "titre": "Mélenchon condamné à trois mois avec sursis pour la perquisition houleuse à LFI", "editeur": "Public Sénat", "date": "2019-12-09", "consulte": "2026-10-23", "url": "https://www.publicsenat.fr/actualites/politique/melenchon-condamne-a-trois-mois-avec-sursis-pour-la-perquisition-houleuse-a-lfi", "type": "presse" },
     "to-perquisition-2019": { "titre": "Perquisition à LFI: Jean-Luc Mélenchon condamné à trois mois de prison avec sursis", "editeur": "Tendance Ouest", "auteur": "AFP", "date": null, "consulte": "2026-10-23", "url": "https://www.tendanceouest.com/actualite-344047-perquisition-a-lfi-jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis", "type": "presse" },
@@ -251,6 +264,17 @@
     "cdj-comptes-2026-06-02": { "titre": "Quatre mises en examen dans l'affaire des comptes de campagnes de LFI de 2017", "editeur": "Le Club des Juristes", "date": "2026-06-02", "consulte": "2026-10-23", "url": "https://www.leclubdesjuristes.com/en-bref/quatre-mises-en-examen-dans-laffaire-des-comptes-de-campagnes-de-lfi-de-2017-16141/", "type": "presse" },
     "brut-chikirou-2024": { "titre": "La députée LFI Sophia Chikirou mise en examen pour escroquerie aggravée lors de la campagne de 2017", "editeur": "Brut", "date": null, "consulte": "2026-10-23", "url": "https://www.brut.media/fr/articles/la-deputee-lfi-sophia-chikirou-mise-en-examen-pour-escroquerie-aggravee-lors-de-la-campagne-de-2017", "type": "presse" },
     "ps-nupes-2023-10-09": { "titre": "Après l'attaque du Hamas contre Israël, la Nupes se disloque sur fond de tensions entre le PS et LFI", "editeur": "Public Sénat", "auteur": "François Vignal", "date": "2023-10-09", "consulte": "2026-10-23", "url": "https://www.publicsenat.fr/actualites/politique/apres-lattaque-du-hamas-contre-israel-la-nupes-se-disloque-sur-fond-de-tensions-entre-le-ps-et-lfi", "type": "presse" },
-    "lcp-nupes-2023-10-16": { "titre": "La Nupes en crise : stop ou encore pour l'alliance de gauche à l'Assemblée ?", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2023-10-16", "consulte": "2026-10-23", "url": "https://lcp.fr/actualites/la-nupes-en-crise-stop-ou-encore-pour-l-alliance-de-gauche-a-l-assemblee-228196", "type": "presse" }
+    "lcp-nupes-2023-10-16": { "titre": "La Nupes en crise : stop ou encore pour l'alliance de gauche à l'Assemblée ?", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2023-10-16", "consulte": "2026-10-23", "url": "https://lcp.fr/actualites/la-nupes-en-crise-stop-ou-encore-pour-l-alliance-de-gauche-a-l-assemblee-228196", "type": "presse" },
+    "odoxa-2026-12": { "titre": "Baromètre politique, vague de décembre 2026 (terrain du 9 au 10 décembre 2026)", "editeur": "Odoxa avec Mascaret pour Public Sénat, la presse régionale et Le Nouvel Obs", "date": "2026-12-15", "consulte": "2026-12-17", "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Barometre-Politique-Odoxa-Decembre-2026.pdf", "type": "sondage" },
+    "elabe-observatoire-2026-12": { "titre": "L'Observatoire politique, décembre 2026 (terrain du 1er au 2 décembre 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-12-17", "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/", "type": "sondage" },
+    "c17-barometre-2026-12": { "titre": "Baromètre des personnalités Le Point / Cluster17, décembre 2026 (terrain du 30 novembre au 2 décembre 2026)", "editeur": "Cluster17 pour Le Point", "date": "2026-12-10", "consulte": "2026-12-17", "url": "https://cluster17.com/barometre-des-personnalites-le-point-cluster17-decembre-2026-david-lisnard-sur-le-podium-leger-rebond-pour-lexecutif/", "type": "sondage" },
+    "m2027-accords": { "titre": "Élections présidentielle et législatives de 2027 : projet de protocole d'accord entre La France Insoumise et Les Écologistes", "editeur": "Mélenchon 2027", "date": null, "consulte": "2026-12-17", "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/", "type": "parti" },
+    "lcp-accord-lfi-eco-2026-12-01": { "titre": "Présidentielle, législatives, Ukraine, 6e République: ce que contient l'accord entre les insoumis et les écologistes", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2026-12-01", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les", "type": "presse" },
+    "lcp-eco-vote-2026-12-13": { "titre": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%", "editeur": "LCP", "auteur": "Soizic Bonvarlet", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france", "type": "presse" },
+    "ps-eco-vote-2026-12-13": { "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon", "editeur": "Public Sénat", "auteur": "Emma Bador-Fritche", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon", "type": "presse" },
+    "fi-ce-que-l-on-sait-2026-12-10": { "titre": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon", "editeur": "franceinfo", "auteur": "Yann Thompson", "date": "2026-12-10", "consulte": "2026-12-17", "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html", "type": "presse" },
+    "lcp-mediapart-2026-12-09": { "titre": "Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2026-12-10", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/mediapart-accuse-les-comptes-facebook-de-jean-luc-melenchon-d-avoir-partage-des", "type": "presse" },
+    "ps-coquerel-2026-12-10": { "titre": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu'il s'agit « d'erreurs »", "editeur": "Public Sénat", "auteur": "Henri Clavier", "date": "2026-12-10", "consulte": "2026-12-17", "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs", "type": "presse" },
+    "lcp-chiffrage-lfi-2026-11-21": { "titre": "Présidentielle: pourquoi LFI n'a pas encore dévoilé le chiffrage de son programme", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2026-11-21", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-pourquoi-lfi-n-a-pas-encore-devoile-le-chiffrage-de-son-programme-445313", "type": "presse" }
   }
 }

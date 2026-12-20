@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14",
+  "maj": "2026-12-18",
   "regle": "Fiche si la personne a formellement déclaré sa candidature (ou a été désignée par son parti) ET a été testée dans au moins un sondage de premier tour réalisé dans les 60 derniers jours, dont la notice est publiée par la Commission des sondages.",
   "fenetre_sondages_jours": 60,
   "scrutin": {
@@ -18,6 +18,15 @@
       "sources_sondage": ["cds-10430-elabe"]
     },
     {
+      "id": "asselineau",
+      "nom": "François Asselineau",
+      "etiquette_sondeurs": "UPR",
+      "statut": "declare",
+      "precision": "A lancé formellement sa campagne le 21 mars 2026, pour les 19 ans de l'UPR ; doit encore réunir 500 parrainages d'élus.",
+      "sources_candidature": ["upr-19ans-2026-03-22", "brut-renvoi-2026-05-19"],
+      "sources_sondage": ["cds-10404-cluster17"]
+    },
+    {
       "id": "attal",
       "nom": "Gabriel Attal",
       "etiquette_sondeurs": "Renaissance",
@@ -30,10 +39,19 @@
       "id": "bouamrane",
       "nom": "Karim Bouamrane",
       "etiquette_sondeurs": null,
-      "statut": "declare",
-      "precision": "Candidat ; a refusé de participer à la primaire socialiste.",
-      "sources_candidature": ["ps-candidats-2026-10-14"],
+      "statut": "retire",
+      "precision": "Candidat déclaré ; a retiré sa candidature le 3 décembre 2026 et soutient Raphaël Glucksmann. Sa fiche reste consultable en archive.",
+      "sources_candidature": ["ps-candidats-2026-10-14", "lcp-bouamrane-retrait-2026-12-03"],
       "sources_sondage": ["cds-10400-opinionway"]
+    },
+    {
+      "id": "villepin",
+      "nom": "Dominique de Villepin",
+      "etiquette_sondeurs": "La France humaniste",
+      "statut": "declare",
+      "precision": "Candidature déclarée le 20 novembre 2026 lors d'une conférence de presse à Paris ; il annonçait le 23 octobre avoir dépassé 300 des 500 parrainages nécessaires.",
+      "sources_candidature": ["lcp-villepin-2026-11-20", "lcp-villepin-2026-10-23"],
+      "sources_sondage": ["cds-10430-elabe", "cds-10414-harris"]
     },
     {
       "id": "dupont-aignan",
@@ -131,16 +149,16 @@
       "etiquette_sondeurs": "Debout !",
       "statut": "retire",
       "precision": "Candidat déclaré ; a retiré sa candidature le 21 novembre 2026, sans soutenir aucun candidat. Sa fiche reste consultable en archive.",
-      "sources_candidature": ["ps-candidats-2026-10-14", "lcp-ruffin-retrait-2026-11-21"],
+      "sources_candidature": ["ps-candidats-2026-10-14", "lcp-ruffin-retrait-2026-11-21", "ici-candidats-2026-12-14"],
       "sources_sondage": ["cds-10384-ifop"]
     },
     {
       "id": "tondelier",
       "nom": "Marine Tondelier",
       "etiquette_sondeurs": "Les Écologistes",
-      "statut": "investi",
-      "precision": "Conserve l'investiture des Écologistes jusqu'au vote des adhérents du 10 au 13 décembre 2026 sur la stratégie présidentielle. Le 30 novembre, elle a annoncé un accord avec LFI pour faire gagner Jean-Luc Mélenchon, soumis à ce même vote ; le résultat du vote n'est pas connu.",
-      "sources_candidature": ["ps-ecologistes-2026-09-21", "lcp-tondelier-lfi-2026-11-30"],
+      "statut": "retire",
+      "precision": "Investie par Les Écologistes ; a retiré sa candidature le 13 décembre 2026, après l'approbation par les adhérents (67 %) de l'accord avec LFI, au profit de Jean-Luc Mélenchon. Sa fiche reste consultable en archive.",
+      "sources_candidature": ["ps-ecologistes-2026-09-21", "lcp-tondelier-lfi-2026-11-30", "lcp-eco-vote-2026-12-13", "ps-eco-vote-2026-12-13"],
       "sources_sondage": ["cds-10430-elabe"]
     },
     {
@@ -148,8 +166,8 @@
       "nom": "Éric Zemmour",
       "etiquette_sondeurs": "Reconquête",
       "statut": "declare",
-      "precision": "Candidature confirmée le 17 septembre 2026.",
-      "sources_candidature": ["ps-candidats-2026-10-14"],
+      "precision": "Candidature annoncée le 17 septembre 2026, officialisée le 10 novembre 2026 au journal de 20 heures de TF1.",
+      "sources_candidature": ["ps-candidats-2026-10-14", "fi-candidature-2026-11-10", "ici-candidature-2026-11-10"],
       "sources_sondage": ["cds-10430-elabe"]
     }
   ],
@@ -190,23 +208,13 @@
       "sources": ["lcp-primaire-2026-10-11", "cds-10260-opinionway"]
     },
     {
-      "nom": "Dominique de Villepin",
-      "raison": "A déclaré formellement sa candidature le 20 novembre 2026 lors d'une conférence de presse à Paris, et est testé par Cluster17, l'Ifop et Toluna Harris Interactive dans la fenêtre de 60 jours : il remplit les deux critères et sa fiche reste à créer. Il cherche encore les 500 parrainages nécessaires.",
-      "sources": ["lcp-villepin-2026-11-20", "cds-10430-elabe", "cds-10414-harris", "fi-villepin-2026-08-30", "lcp-villepin-2026-10-23"]
-    },
-    {
-      "nom": "François Asselineau",
-      "raison": "Cité parmi les prétendants ; testé par Cluster17 (hypothèse 4, 9-10 novembre) ; déclaration formelle de candidature non vérifiée à ce jour.",
-      "sources": ["ps-candidats-2026-10-14", "cds-10368-cluster17"]
-    },
-    {
       "nom": "Christine Lagarde",
       "raison": "Testée par Cluster17 (hypothèses 3 et 4, 9-10 novembre) ; aucune déclaration de candidature trouvée.",
       "sources": ["cds-10368-cluster17"]
     }
   ],
   "cites_sans_sondage": {
-    "noms": ["François Asselineau", "Delphine Batho", "Olivier Becht", "Anasse Kazib", "Selma Labib", "Jean Lassalle", "Florian Philippot", "Gilles Platret"],
+    "noms": ["Delphine Batho", "Olivier Becht", "Anasse Kazib", "Selma Labib", "Jean Lassalle", "Florian Philippot", "Gilles Platret"],
     "precision": "Cités comme candidats ou prétendants, mais testés dans aucun sondage de la fenêtre.",
     "sources": ["ps-candidats-2026-10-14"]
   },
@@ -221,22 +229,30 @@
     "f3-philippe-2024-09-03": { "titre": "\"Je serai candidat à la prochaine élection présidentielle\": Édouard Philippe, le maire du Havre et l'ancien Premier ministre, officialise sa candidature", "editeur": "France 3 Normandie", "auteur": "AFP et Manon Loubet", "date": "2024-09-03", "consulte": "2026-10-23", "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/je-serai-candidat-a-la-prochaine-election-presidentielle-edouard-philippe-l-ancien-premier-ministre-et-maire-du-havre-officialise-sa-candidature-3026366.html", "type": "presse" },
     "f3-bertrand-2026-08-27": { "titre": "\"Je le serai\" : Xavier Bertrand annonce être candidat à l'élection présidentielle et s'exprime sur d'éventuelles primaires", "editeur": "France 3 Hauts-de-France", "auteur": "Emmanuel Pall", "date": "2026-08-27", "consulte": "2026-10-23", "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/je-le-serai-xavier-bertrand-annonce-sa-candidature-a-l-election-presidentielle-et-s-exprime-sur-d-eventuelles-primaires-3407339.html", "type": "presse" },
     "f3-arthaud-2026-10-21": { "titre": "INTERVIEW. L'extrême gauche pointée du doigt après le 17 octobre : \"la casse, ce n'est pas une politique pour les travailleurs\", répond Nathalie Arthaud", "editeur": "France 3 Bourgogne-Franche-Comté", "auteur": null, "date": "2026-10-21", "consulte": "2026-10-23", "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/interview-l-extreme-gauche-pointee-du-doigt-apres-le-17-octobre-la-casse-ce-n-est-pas-une-politique-pour-les-travailleurs-repond-nathalie-arthaud-3437109.html", "type": "presse" },
-    "fi-villepin-2026-08-30": { "titre": "Présidentielle 2027 : \"Je me bats pour être candidat\", déclare Dominique de Villepin, qui revendique \"plusieurs centaines\" de parrainages", "editeur": "franceinfo", "auteur": "franceinfo avec AFP", "date": "2026-08-30", "consulte": "2026-10-23", "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-me-bats-pour-etre-candidat-declare-dominique-de-villepin-qui-revendique-plusieurs-centaines-de-parrainages_8169629.html", "type": "presse" },
-    "cds-10323-yougov": { "titre": "Notice n° 10323 - YouGov pour Le HuffPost (terrain du 12 au 15 octobre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-10-18", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf", "type": "sondage" },
-    "cds-10270-yougov": { "titre": "Notice n° 10270 - YouGov pour Le HuffPost (terrain du 17 au 21 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-23", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf", "type": "sondage" },
-    "cds-10260-opinionway": { "titre": "Notice n° 10260 - OpinionWay pour CNews (terrain du 9 au 10 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-11", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf", "type": "sondage" },
-    "cds-10250-ipsos": { "titre": "Notice n° 10250 - Ipsos BVA pour Le Parisien (terrain du 31 août au 2 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-05", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf", "type": "sondage" },
-    "cds-10284-ifop": { "titre": "Notice n° 10284 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 25 au 29 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-30", "consulte": "2026-10-31", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf", "type": "sondage" },
+    "cds-10323-yougov": { "titre": "Notice n° 10323 - YouGov pour Le HuffPost (terrain du 12 au 15 octobre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-10-18", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf", "type": "sondage" },
+    "cds-10270-yougov": { "titre": "Notice n° 10270 - YouGov pour Le HuffPost (terrain du 17 au 21 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-23", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf", "type": "sondage" },
+    "cds-10260-opinionway": { "titre": "Notice n° 10260 - OpinionWay pour CNews (terrain du 9 au 10 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-11", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf", "type": "sondage" },
+    "cds-10250-ipsos": { "titre": "Notice n° 10250 - Ipsos BVA pour Le Parisien (terrain du 31 août au 2 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-05", "consulte": "2026-10-23", "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf", "type": "sondage" },
+    "cds-10284-ifop": { "titre": "Notice n° 10284 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 25 au 29 septembre 2026)", "editeur": "Commission des sondages", "auteur": null, "date": "2026-09-30", "consulte": "2026-10-31", "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-v6-ifop-30-septembre.pdf", "type": "sondage" },
     "lcp-villepin-2026-10-23": { "titre": "Présidentielle: Dominique de Villepin annonce avoir \"dépassé la barre des 300 signatures\"", "editeur": "LCP", "auteur": null, "date": "2026-10-23", "consulte": "2026-10-31", "url": "https://lcp.fr/actualites/presidentielle-dominique-de-villepin-annonce-avoir-depasse-la-barre-des-300-signatures", "type": "presse" },
+    "lcp-bouamrane-retrait-2026-12-03": { "titre": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2026-12-03", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et", "type": "presse" },
+    "ici-candidats-2026-12-14": { "titre": "Présidentielle 2027 : qui sont les candidats déclarés ?", "editeur": "ICI", "date": "2026-12-14", "consulte": "2026-12-17", "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133", "type": "presse" },
+    "lcp-eco-vote-2026-12-13": { "titre": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%", "editeur": "LCP", "auteur": "Soizic Bonvarlet", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france", "type": "presse" },
+    "ps-eco-vote-2026-12-13": { "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon", "editeur": "Public Sénat", "auteur": "Emma Bador-Fritche", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon", "type": "presse" },
+    "fi-candidature-2026-11-10": { "titre": "Eric Zemmour, leader du parti d'extrême droite Reconquête, officialise sa candidature à l'élection présidentielle de 2027", "editeur": "franceinfo", "date": "2026-11-10", "consulte": "2026-12-18", "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html", "type": "presse" },
+    "ici-candidature-2026-11-10": { "titre": "Présidentielle 2027 : Éric Zemmour, président du parti Reconquête, officialise sa candidature", "editeur": "ICI (AFP)", "date": "2026-11-10", "consulte": "2026-12-18", "url": "https://www.ici.fr/infos/politique/presidentielle-2027-eric-zemmour-officialise-sa-candidature-pour-conserver-une-france-francaise-2617133", "type": "presse" },
+    "upr-19ans-2026-03-22": { "titre": "19 ans de l'UPR : François Asselineau lance sa campagne présidentielle 2027", "editeur": "UPR", "date": "2026-03-22", "consulte": "2026-12-18", "url": "https://upr.fr/militantisme/19-ans-de-lupr-francois-asselineau-lance-sa-campagne-presidentielle-2027-et-nomme-marc-parigot-directeur-de-campagne", "type": "parti" },
+    "brut-renvoi-2026-05-19": { "titre": "Agression et harcèlement sexuels: François Asselineau renvoyé en procès", "editeur": "Brut", "auteur": "Brut avec AFP", "date": "2026-05-19", "consulte": "2026-12-18", "url": "https://www.brut.media/fr/articles/france/justice-faits-divers/agression-et-harcelement-sexuels-francois-asselineau-renvoye-en-proces", "type": "presse" },
+    "cds-10404-cluster17": { "titre": "Notice n° 10404 - Cluster17 pour Politico (terrain du 24 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-30", "consulte": "2026-12-18", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf", "type": "sondage" },
     "lcp-ruffin-retrait-2026-11-21": { "titre": "François Ruffin se retire de la présidentielle 2027 sans soutenir aucun des candidats de gauche encore en lice", "editeur": "LCP", "auteur": "LCP.fr (avec AFP)", "date": "2026-11-21", "consulte": "2026-11-21", "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de", "type": "presse" },
     "lcp-riner-2026-11-09": {"titre": "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027", "editeur": "LCP", "auteur": null, "date": "2026-11-09", "consulte": "2026-11-16", "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920", "type": "presse"},
-    "cds-10368-cluster17": {"titre": "Notice n° 10368 - Cluster17 pour Politico (terrain du 9 au 10 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-11", "consulte": "2026-11-16", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf", "type": "sondage", "auteur": null},
-    "cds-10384-ifop": {"titre": "Notice n° 10384 - Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (terrain du 13 au 16 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf", "type": "sondage", "auteur": null},
-    "cds-10400-opinionway": {"titre": "Notice n° 10400 - OpinionWay pour CNews (terrain du 25 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-26", "consulte": "2026-11-30", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", "type": "sondage", "auteur": null},
+    "cds-10368-cluster17": {"titre": "Notice n° 10368 - Cluster17 pour Politico (terrain du 9 au 10 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-11", "consulte": "2026-11-16", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf", "type": "sondage", "auteur": null},
+    "cds-10384-ifop": {"titre": "Notice n° 10384 - Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (terrain du 13 au 16 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf", "type": "sondage", "auteur": null},
+    "cds-10400-opinionway": {"titre": "Notice n° 10400 - OpinionWay pour CNews (terrain du 25 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-26", "consulte": "2026-11-30", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", "type": "sondage", "auteur": null},
     "lcp-villepin-2026-11-20": {"titre": "Présidentielle 2027: Dominique de Villepin officiellement candidat à l'Élysée", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-11-20", "consulte": "2026-12-07", "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372", "type": "presse"},
-    "cds-10405-ifop": {"titre": "Notice n° 10405 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 27 au 30 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-01", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf", "type": "sondage", "auteur": null},
+    "cds-10405-ifop": {"titre": "Notice n° 10405 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 27 au 30 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-01", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf", "type": "sondage", "auteur": null},
     "lcp-tondelier-lfi-2026-11-30": {"titre": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon", "editeur": "LCP", "auteur": null, "date": "2026-11-30", "consulte": "2026-12-07", "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean", "type": "presse"},
-    "cds-10414-harris": {"titre": "Notice n° 10414 - Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 2 au 3 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-06", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", "type": "sondage", "auteur": null},
-    "cds-10430-elabe": {"titre": "Notice n° 10430 - Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-12", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", "type": "sondage"}
+    "cds-10414-harris": {"titre": "Notice n° 10414 - Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 2 au 3 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-06", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", "type": "sondage", "auteur": null},
+    "cds-10430-elabe": {"titre": "Notice n° 10430 - Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-12", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", "type": "sondage"}
   }
 }

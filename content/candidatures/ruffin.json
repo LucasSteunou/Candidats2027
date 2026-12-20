@@ -31,7 +31,7 @@
       { "date": "1999", "titre": "Fondateur de Fakir", "texte": "Fonde à Amiens le journal Fakir ; collabore au Monde diplomatique et à l'émission « Là-bas si j'y suis ». Son documentaire « Merci Patron ! » obtient le César du meilleur film documentaire en 2017.", "sources": ["sudradio-bio-ruffin"] },
       { "date": "2017", "titre": "Député de la Somme", "texte": "Élu député de la 1re circonscription de la Somme, réélu en 2022 et 2024 ; membre du groupe La France insoumise jusqu'en 2024, puis du groupe Écologiste et social.", "sources": ["sudradio-bio-ruffin"] },
       { "date": "2026-01", "titre": "Candidature pour 2027", "texte": "Se déclare candidat à une primaire de la gauche pour la présidentielle de 2027.", "sources": ["sudradio-bio-ruffin"] },
-      { "date": "2026-11-21", "titre": "Retrait de la candidature", "texte": "Faute d'avoir obtenu une primaire de toute la gauche, il retire sa candidature : « les appareils ont rejeté cette grande primaire et le duel des deux gauches irréconciliables est installé ». Il ne soutient aucun candidat et souhaite « bon courage et bonne campagne » aux « candidats de gauche encore en lice » ; son mouvement Debout! poursuit son action.", "sources": ["lcp-ruffin-retrait-2026-11-21"] }
+      { "date": "2026-11-21", "titre": "Retrait de la candidature", "texte": "Faute d'avoir obtenu une primaire de toute la gauche, il retire sa candidature : « les appareils ont rejeté cette grande primaire et le duel des deux gauches irréconciliables est installé ». Il ne soutient aucun candidat et souhaite « bon courage et bonne campagne » aux « candidats de gauche encore en lice » ; son mouvement Debout! poursuit son action.", "sources": ["lcp-ruffin-retrait-2026-11-21", "ici-candidats-2026-12-14"] }
     ]
   },
   "popularite": {
@@ -176,6 +176,7 @@
   },
   "sources": {
     "debout-mouvement": { "titre": "Debout! : un mouvement, une force, une organisation", "editeur": "Debout !", "date": null, "consulte": "2026-10-26", "url": "https://debout.fr/notre-mouvement/", "type": "parti" },
+    "ici-candidats-2026-12-14": { "titre": "Présidentielle 2027 : qui sont les candidats déclarés ?", "editeur": "ICI", "date": "2026-12-14", "consulte": "2026-12-17", "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133", "type": "presse" },
     "lcp-ruffin-retrait-2026-11-21": { "titre": "François Ruffin se retire de la présidentielle 2027 sans soutenir aucun des candidats de gauche encore en lice", "editeur": "LCP", "auteur": "LCP.fr (avec AFP)", "date": "2026-11-21", "consulte": "2026-11-21", "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de", "type": "presse" },
     "nous-education": { "titre": "Cahier de campagne n° 8 : éducation, une école de tous les savoirs", "editeur": "Campagne François Ruffin 2027 (Nous Président !)", "date": null, "consulte": "2026-10-31", "url": "https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/", "type": "parti" },
     "nous-programme": { "titre": "Notre programme", "editeur": "Campagne François Ruffin 2027 (Nous Président !)", "date": "2026-10-12", "consulte": "2026-10-26", "url": "https://nouspresident.fr/notre-programme/", "type": "parti" },

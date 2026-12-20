@@ -1,7 +1,7 @@
 {
   "id": "tondelier",
   "nom": "Marine Tondelier",
-  "maj": "2026-10-26",
+  "maj": "2026-12-17",
   "parti": {
     "nom": "Les Écologistes",
     "sigle": null,
@@ -18,8 +18,8 @@
     }
   },
   "resume": {
-    "texte": "Secrétaire nationale des Écologistes depuis décembre 2022 et conseillère municipale d'opposition à Hénin-Beaumont depuis 2014, Marine Tondelier a annoncé sa candidature le 22 octobre 2025. Choisie par les adhérents en décembre 2025 avec 86 % des voix pour représenter le parti à une primaire de la gauche finalement abandonnée, elle reste la candidate des Écologistes jusqu'au vote des adhérents du 10 au 13 décembre 2026 : ils choisiront entre une candidature du parti et le ralliement à un candidat d'une autre formation de gauche. Le parti a publié son programme en juillet 2026.",
-    "sources": ["sudradio-bio-tondelier", "reporterre-candidature-2025-10-22", "reporterre-primaire-2025-12-08", "ps-ecologistes-2026-09-21", "eco-programme-2026"]
+    "texte": "Secrétaire nationale des Écologistes depuis décembre 2022 et conseillère municipale d'opposition à Hénin-Beaumont depuis 2014, Marine Tondelier a annoncé sa candidature le 22 octobre 2025. Choisie par les adhérents en décembre 2025 avec 86 % des voix pour représenter le parti à une primaire de la gauche finalement abandonnée, elle a annoncé le 30 novembre 2026 un accord avec La France insoumise. Le parti a publié son programme en juillet 2026. Elle a retiré sa candidature le 13 décembre 2026, après l'approbation de l'accord par les adhérents, au profit de Jean-Luc Mélenchon.",
+    "sources": ["sudradio-bio-tondelier", "reporterre-candidature-2025-10-22", "reporterre-primaire-2025-12-08", "lcp-tondelier-lfi-2026-11-30", "eco-programme-2026", "sud-ralliement-2026-12-13", "lcp-eco-vote-2026-12-13"]
   },
   "histoire": {
     "parti": [
@@ -27,25 +27,33 @@
       { "date": "2023-10-14", "titre": "EELV devient Les Écologistes", "texte": "Le parti entérine son changement de nom lors d'un rassemblement à Pantin.", "sources": ["reporterre-nom-2023-10-16"] },
       { "date": "2025-12-08", "titre": "Désignation pour la primaire de la gauche", "texte": "Les adhérents choisissent Marine Tondelier avec 86 % des voix (5 341 voix) face à Waleed Mouhali (14 %), pour représenter le parti à une primaire de la gauche.", "sources": ["reporterre-primaire-2025-12-08", "brut-primaire-2025-12"] },
       { "date": "2026-07-13", "titre": "Programme « Pour une prospérité écologique »", "texte": "Le parti publie son programme, issu de dix mois de travail et d'une consultation qui a reçu 50 000 contributions. Il propose une « Première République écologique et citoyenne ».", "sources": ["gazette-programme-2026-07-13", "eco-programme-2026"] },
-      { "date": "2026-09-21", "titre": "Report du choix stratégique", "texte": "Faute d'accord avec les socialistes sur une primaire, le Conseil fédéral adopte avec 69,44 % des voix une motion qui maintient Marine Tondelier comme candidate jusqu'à un vote des adhérents du 10 au 13 décembre.", "sources": ["ps-ecologistes-2026-09-21"] }
+      { "date": "2026-09-21", "titre": "Report du choix stratégique", "texte": "Faute d'accord avec les socialistes sur une primaire, le Conseil fédéral adopte avec 69,44 % des voix une motion qui maintient Marine Tondelier comme candidate jusqu'à un vote des adhérents du 10 au 13 décembre.", "sources": ["ps-ecologistes-2026-09-21"] },
+      { "date": "2026-11-30", "titre": "Accord de coalition avec La France insoumise", "texte": "Marine Tondelier annonce sur France 2 un accord avec La France insoumise pour l'élection présidentielle et d'éventuelles législatives anticipées, sous la bannière « Union populaire pour la 6e République ». Le texte de 13 pages prévoit une campagne commune pour Jean-Luc Mélenchon, 95 circonscriptions réservées aux Écologistes, un Premier ministre issu de LFI, des ministères de plein exercice pour les Écologistes et un programme commun en 11 points.", "sources": ["lcp-tondelier-lfi-2026-11-30", "lcp-accord-lfi-eco-2026-12-01"] },
+      { "date": "2026-12-13", "titre": "Les adhérents approuvent l'accord", "texte": "Au terme d'un vote électronique ouvert le 10 décembre, 67 % des suffrages exprimés approuvent l'accord de coalition, pour une participation de 75 %. Les Écologistes font campagne pour Jean-Luc Mélenchon.", "sources": ["lcp-eco-vote-2026-12-13", "ps-eco-vote-2026-12-13"] }
     ],
     "candidat": [
       { "date": "1986-08-23", "titre": "Naissance", "texte": "Naît le 23 août 1986 à Bois-Bernard (Pas-de-Calais). Diplômée de Sciences Po Lille en 2009.", "sources": ["sudradio-bio-tondelier"] },
       { "date": "2011", "titre": "Collaboratrice parlementaire", "texte": "Collaboratrice parlementaire de la sénatrice Aline Archimbaud puis de Cécile Duflot de 2011 à 2017, puis déléguée générale de la fédération Atmo France (surveillance de la qualité de l'air) de 2017 à 2022.", "sources": ["sudradio-bio-tondelier"] },
       { "date": "2014", "titre": "Élue d'opposition à Hénin-Beaumont", "texte": "Conseillère municipale d'opposition à Hénin-Beaumont depuis 2014, puis conseillère régionale des Hauts-de-France depuis 2021.", "sources": ["sudradio-bio-tondelier"] },
       { "date": "2022-12", "titre": "Secrétaire nationale d'EELV", "texte": "Élue avec 90,8 % des voix, réélue en 2025.", "sources": ["sudradio-bio-tondelier"] },
-      { "date": "2025-10-22", "titre": "Candidature pour 2027", "texte": "Annonce sa candidature dans L'Obs, avant le vote interne de son parti : un « acte d'amour pour la France, parce qu'on ne peut pas aimer son pays et accepter qu'il s'abîme ainsi ».", "sources": ["reporterre-candidature-2025-10-22"] }
+      { "date": "2025-10-22", "titre": "Candidature pour 2027", "texte": "Annonce sa candidature dans L'Obs, avant le vote interne de son parti : un « acte d'amour pour la France, parce qu'on ne peut pas aimer son pays et accepter qu'il s'abîme ainsi ».", "sources": ["reporterre-candidature-2025-10-22"] },
+      { "date": "2026-11-30", "titre": "Annonce de l'accord avec LFI", "texte": "Elle annonce l'accord avec La France insoumise au 20 Heures de France 2 : « On va faire campagne de toutes nos forces pour que Jean-Luc Mélenchon soit au deuxième tour et pour qu'il gagne ».", "sources": ["lcp-tondelier-lfi-2026-11-30"] },
+      { "date": "2026-12-13", "titre": "Retrait de la candidature", "texte": "Le jour de l'annonce du vote des adhérents, elle déclare devant la presse : « Je quitte la course à l'Elysée ». Selon Public Sénat, l'accord prévoit qu'elle renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon.", "sources": ["sud-ralliement-2026-12-13", "ps-eco-vote-2026-12-13"] }
     ]
   },
   "popularite": {
     "chiffres_cles": [
-      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "16 % (+2 points)", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] },
+      { "libelle": "Cote d'adhésion (Odoxa pour Public Sénat)", "valeur": "15 % (−1 point)", "date": "2026-12", "sources": ["odoxa-2026-12"] },
+      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "15 % (stable)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+      { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "17 % (+2 points)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
+      { "libelle": "Vote des adhérents sur l'accord avec LFI", "valeur": "67 % pour (participation : 75 %)", "date": "2026-12-13", "sources": ["lcp-eco-vote-2026-12-13"] },
       { "libelle": "Vote interne des Écologistes", "valeur": "86 %", "date": "2025-12-08", "sources": ["reporterre-primaire-2025-12-08"] }
     ],
     "series": []
   },
   "perception": [
-    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "16 % des Français ont une bonne image de Marine Tondelier (+2 points). Auprès des électeurs de gauche, elle obtient 39 % (+3 points), en sixième position.", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] }
+    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "15 % des Français ont une bonne image de Marine Tondelier (stable). Auprès des électeurs de gauche, elle obtient 41 % (+3 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+    { "type": "sondage", "auteur": "Cluster17 pour Le Point", "texte": "17 % de popularité (+2 points). Elle passe en tête auprès des électeurs écologistes des européennes de 2024 (59 %), devant Jean-Luc Mélenchon (54 %) et Dominique de Villepin (53 %).", "date": "2026-12", "sources": ["c17-barometre-2026-12"] }
   ],
   "controverses": [
     {
@@ -60,8 +68,8 @@
   ],
   "programme": {
     "etat": {
-      "texte": "Le programme des Écologistes, « Pour une prospérité écologique », est publié en juillet 2026. Une plateforme de plus de 500 propositions avait été mise en consultation en décembre 2025 ; selon le parti, 50 000 contributions ont été reçues, 87 % des propositions modifiées et 68 ajoutées. C'est le programme du parti : les réponses portent donc le badge « Projet du parti ». Le vote des adhérents de décembre 2026 dira si le parti garde sa propre candidature.",
-      "sources": ["eco-programme-2026", "cf-plateforme-2025-12", "ps-ecologistes-2026-09-21"]
+      "texte": "Candidature retirée le 13 décembre 2026 : le programme reste affiché tel qu'il était à cette date. Le programme des Écologistes, « Pour une prospérité écologique », est publié en juillet 2026. Une plateforme de plus de 500 propositions avait été mise en consultation en décembre 2025 ; selon le parti, 50 000 contributions ont été reçues, 87 % des propositions modifiées et 68 ajoutées. C'est le programme du parti : les réponses portent donc le badge « Projet du parti ». Depuis l'accord du 30 novembre, les Écologistes font campagne pour Jean-Luc Mélenchon sur un programme commun en 11 points négocié avec La France insoumise ; les réponses restent celles du programme du parti.",
+      "sources": ["eco-programme-2026", "cf-plateforme-2025-12", "ps-ecologistes-2026-09-21", "lcp-accord-lfi-eco-2026-12-01", "lcp-eco-vote-2026-12-13"]
     },
     "themes": {
       "economie": {
@@ -199,7 +207,14 @@
     "brut-primaire-2025-12": { "titre": "Sans surprise, Marine Tondelier représentera les Ecologistes à la primaire de la gauche", "editeur": "Brut (AFP)", "date": null, "consulte": "2026-10-26", "url": "https://www.brut.media/fr/articles/sans-surprise-marine-tondelier-representera-les-ecologistes-a-la-primaire-de-la-gauche", "type": "presse" },
     "gazette-programme-2026-07-13": { "titre": "2027 : les Écologistes veulent instaurer la « Première République écologique et citoyenne »", "editeur": "La Gazette France (AFP)", "date": "2026-07-13", "consulte": "2026-10-26", "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne", "type": "presse" },
     "ps-ecologistes-2026-09-21": { "titre": "Présidentielle 2027 : les Écologistes reportent l'heure du choix à décembre, Marine Tondelier toujours en lice", "editeur": "Public Sénat", "auteur": "Emma Bador-Fritche", "date": "2026-09-21", "consulte": "2026-10-26", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice", "type": "presse" },
-    "elabe-observatoire-2026-08": { "titre": "L'Observatoire politique, août 2026 (terrain du 28 au 29 juillet 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-10-26", "url": "https://elabe.fr/fichier-pdf/13180-lobservatoire-politique-aout-2026/", "type": "sondage" },
+    "odoxa-2026-12": { "titre": "Baromètre politique, vague de décembre 2026 (terrain du 9 au 10 décembre 2026)", "editeur": "Odoxa avec Mascaret pour Public Sénat, la presse régionale et Le Nouvel Obs", "date": "2026-12-15", "consulte": "2026-12-17", "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Barometre-Politique-Odoxa-Decembre-2026.pdf", "type": "sondage" },
+    "elabe-observatoire-2026-12": { "titre": "L'Observatoire politique, décembre 2026 (terrain du 1er au 2 décembre 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-12-17", "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/", "type": "sondage" },
+    "c17-barometre-2026-12": { "titre": "Baromètre des personnalités Le Point / Cluster17, décembre 2026 (terrain du 30 novembre au 2 décembre 2026)", "editeur": "Cluster17 pour Le Point", "date": "2026-12-10", "consulte": "2026-12-17", "url": "https://cluster17.com/barometre-des-personnalites-le-point-cluster17-decembre-2026-david-lisnard-sur-le-podium-leger-rebond-pour-lexecutif/", "type": "sondage" },
+    "lcp-tondelier-lfi-2026-11-30": { "titre": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-11-30", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean", "type": "presse" },
+    "lcp-accord-lfi-eco-2026-12-01": { "titre": "Présidentielle, législatives, Ukraine, 6e République: ce que contient l'accord entre les insoumis et les écologistes", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2026-12-01", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les", "type": "presse" },
+    "lcp-eco-vote-2026-12-13": { "titre": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%", "editeur": "LCP", "auteur": "Soizic Bonvarlet", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france", "type": "presse" },
+    "ps-eco-vote-2026-12-13": { "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon", "editeur": "Public Sénat", "auteur": "Emma Bador-Fritche", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon", "type": "presse" },
+    "sud-ralliement-2026-12-13": { "titre": "Les militants écologistes ont approuvé à 67 % l'accord de coalition avec La France insoumise, entraînant le retrait de Marine Tondelier de la course à l'Élysée", "editeur": "Sud Radio (AFP)", "auteur": "Guillaume Saligot (AFP)", "date": "2026-12-13", "consulte": "2026-12-17", "url": "https://www.sudradio.fr/politique/presidentielle-2027-les-ecologistes-choisissent-de-se-rallier-a-jean-luc-melenchon", "type": "presse" },
     "ozap-plainte-2023-07-06": { "titre": "« CNews laisse prospérer une idéologie néonazie » : Christine Kelly et Marc Menant portent plainte contre Marine Tondelier (EELV)", "editeur": "Puremédias", "auteur": "Ludovic Galtier Lloret", "date": "2023-07-06", "consulte": "2026-10-26", "url": "https://www.ozap.com/actu/-cnews-laisse-prosperer-une-ideologie-neonazie-christine-kelly-et-marc-menant-portent-plainte-contre-marine-tondelier-eelv/634309", "type": "presse" },
     "morandini-plainte-2023-07-07": { "titre": "Deux présentateurs vedettes de CNews, Christine Kelly et Marc Menant, annoncent porter plainte contre Marine Tondelier", "editeur": "jeanmarcmorandini.com", "date": "2023-07-07", "consulte": "2026-10-26", "url": "https://www.jeanmarcmorandini.com/article-540762-deux-presentateurs-vedettes-de-cnews-christine-kelly-et-marc-menant-annoncent-porter-plainte-contre-marine-tondelier-secretaire-nationale-d-europe-ecologie-les-verts.html", "type": "presse" },
     "ozap-jugement-2026-03-12": { "titre": "« J'espère que ça leur passera l'envie de bâillonner les critiques » : Marine Tondelier annonce avoir gagné son procès contre Christine Kelly", "editeur": "Puremédias", "date": "2026-03-12", "consulte": "2026-10-26", "url": "https://www.ozap.com/actu/j-espere-que-ca-leur-passera-l-envie-de-baillonner-les-critiques-marine-tondelier-annonce-avoir-gagne-son-proces-contre-christine-kelly/654117", "type": "presse" }

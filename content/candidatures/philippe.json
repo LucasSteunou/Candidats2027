@@ -1,7 +1,7 @@
 {
   "id": "philippe",
   "nom": "Édouard Philippe",
-  "maj": "2026-11-23",
+  "maj": "2026-12-17",
   "parti": {
     "nom": "Horizons",
     "sigle": null,
@@ -32,22 +32,22 @@
       { "date": "2017-05-15", "titre": "Premier ministre", "texte": "Premier ministre d'Emmanuel Macron jusqu'au 3 juillet 2020. Son mandat de député de Seine-Maritime prend fin le 15 juin 2017, du fait de sa nomination au gouvernement.", "sources": ["brut-cjr-2025", "an-philippe"] },
       { "date": "2024-09-03", "titre": "Candidature pour 2027", "texte": "Annonce dans Le Point : « Je serai candidat à la prochaine élection présidentielle ».", "sources": ["f3-philippe-2024-09-03"] },
       { "date": "2026-09-29", "titre": "Réforme des retraites", "texte": "Présente dans une vidéo de vingt minutes sa réforme : 65 ans et 45 années de cotisation.", "sources": ["lcp-retraites65-2026-09-29"] },
-      { "date": "2026-11-18", "titre": "Programme présidentiel", "texte": "Présente le « volume 1 » de son programme, « Croire en nous » (142 propositions). Il confirme refuser une primaire de la droite et du centre, qui « conduirait nécessairement à diviser ».", "sources": ["lcp-programme-2026-11-18"] }
+      { "date": "2026-11-18", "titre": "Programme présidentiel", "texte": "Présente le « volume 1 » de son programme, « Croire en nous » (142 propositions). Il confirme refuser une primaire de la droite et du centre, qui « conduirait nécessairement à diviser ».", "sources": ["lcp-programme-2026-11-18"] },
+      { "date": "2026-12-09", "titre": "Livre de campagne", "texte": "Publie « Le Pari de la vérité » (JC Lattès, 192 pages) : il y décrit les 180 premiers jours de son mandat (budget rectificatif, loi de finances pluriannuelle, règle d'or soumise à référendum) et propose des « votations annuelles sur de grandes orientations ».", "sources": ["fi-livre-2026-12-09", "sud-livre-2026-12-09"] }
     ]
   },
   "popularite": {
     "chiffres_cles": [
-      { "libelle": "Opinions favorables (Odoxa pour Public Sénat)", "valeur": "27 %", "date": "2026-09", "sources": ["ps-odoxa-2026-09-29"] },
-      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "27 % (−3 points)", "date": "2026-11", "sources": ["elabe-observatoire-2026-11"] },
-      { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "22 % (stable)", "date": "2026-11", "sources": ["c17-barometre-2026-11"] },
+      { "libelle": "Cote d'adhésion (Odoxa pour Public Sénat)", "valeur": "22 % (−1 point)", "date": "2026-12", "sources": ["odoxa-2026-12"] },
+      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "23 % (−4 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+      { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "20 % (−2 points)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Groupe Horizons & Indépendants à l'Assemblée nationale", "valeur": "30 membres et 7 apparentés", "date": "2026-10-08", "sources": ["an-groupes-2026"] }
     ],
     "series": []
   },
   "perception": [
-    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "27 % des Français ont une bonne image d'Édouard Philippe (−3 points) ; il passe de la troisième à la cinquième place du classement. Auprès des électeurs d'Emmanuel Macron, il recule de 8 points, à 62 %, à égalité avec Christine Lagarde.", "date": "2026-11", "sources": ["elabe-observatoire-2026-11"] },
-    { "type": "sondage", "auteur": "Cluster17 pour Le Point", "texte": "22 % de popularité, stable. Auprès des électeurs d'Emmanuel Macron en 2022, il perd 9 points, à 60 %.", "date": "2026-11", "sources": ["c17-barometre-2026-11"] },
-    { "type": "sondage", "auteur": "Odoxa pour Public Sénat", "texte": "27 % d'opinions favorables, contre 35 % pour Marine Le Pen et 25 % pour Gabriel Attal dans la même enquête.", "date": "2026-09", "sources": ["ps-odoxa-2026-09-29"] }
+    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "23 % des Français ont une bonne image d'Édouard Philippe (−4 points). Auprès des électeurs d'Emmanuel Macron, il est en tête du classement, à 54 % (−8 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+    { "type": "sondage", "auteur": "Odoxa pour Public Sénat", "texte": "22 % d'adhésion (−1 point). Auprès des sympathisants de la droite et du centre, 55 %, contre 66 % pour David Lisnard.", "date": "2026-12", "sources": ["odoxa-2026-12"] }
   ],
   "controverses": [
     {
@@ -57,6 +57,14 @@
       "statut_judiciaire": "enquete",
       "reponse": "Son entourage indique qu'il « prend acte de l'ouverture d'une information judiciaire » et qu'il « répondra bien évidemment à toutes les questions que posera la justice comme il l'a toujours fait de façon très sereine ». Après l'audition du 29 octobre, son avocat, Emmanuel Marsigny, déclare : « Édouard Philippe se félicite de cette décision favorable qui confirme qu'il n'y a rien à lui reprocher dans cette affaire ».",
       "sources": ["lcp-pnf-2026-05-20", "f3-pnf-2026", "lcp-temoin-assiste-2026-10-30"]
+    },
+    {
+      "titre": "Frais d'avocats de la communauté urbaine du Havre",
+      "date": "2026-11-24",
+      "faits": "Le parquet du Havre confirme avoir transmis au commissariat une plainte pour détournement de fonds publics, adressée d'abord au Parquet national financier. Elle émane de la lanceuse d'alerte de l'affaire de la Cité numérique et porte sur la prise en charge, par la communauté urbaine que préside Édouard Philippe, de plus de 28 000 euros d'honoraires d'avocats et de déplacements de témoins entendus à Paris.",
+      "statut_judiciaire": "enquete",
+      "reponse": "Il dénonce « une vendetta judiciaire » : « c'est toujours la même affaire, toujours la même plaignante ». La communauté urbaine affirme que les missions confiées au cabinet d'avocats « n'ont jamais porté sur la défense des élus dans cette procédure, ceux-ci disposant de leurs propres conseils ».",
+      "sources": ["f3-havre-2026-11-24", "sud-havre-2026-11-24"]
     },
     {
       "titre": "Gestion de la crise du Covid-19",
@@ -69,8 +77,8 @@
   ],
   "programme": {
     "etat": {
-      "texte": "Programme présenté le 18 novembre 2026 : un « volume 1 » intitulé « Croire en nous », de 142 propositions, publié sur le site de campagne en 17 thématiques réparties en quatre parties : « L'ordre et la protection des Français », « Une économie forte et des comptes en ordre », « Avenir de nos enfants et qualité de vie » et « Les grands défis de demain ». Le candidat annonce un plan de redressement des finances publiques « dans quelques jours » et un « volume 2 » d'ici au début de l'année 2027.",
-      "sources": ["lcp-programme-2026-11-18", "ep-comptes-publics"]
+      "texte": "Programme présenté le 18 novembre 2026 : un « volume 1 » intitulé « Croire en nous », de 142 propositions, publié sur le site de campagne en 18 thématiques (la santé a été ajoutée fin novembre) réparties en quatre parties : « L'ordre et la protection des Français », « Une économie forte et des comptes en ordre », « Avenir de nos enfants et qualité de vie » et « Les grands défis de demain ». Le candidat annonce un plan de redressement des finances publiques « dans quelques jours » et un « volume 2 » d'ici au début de l'année 2027.",
+      "sources": ["lcp-programme-2026-11-18", "ep-comptes-publics", "ep-sante"]
     },
     "themes": {
       "economie": {
@@ -82,23 +90,23 @@
           { "sous_theme": "travail-emploi", "intitule": "Travail et arrêts maladie", "detail": "Salaire net augmenté en redistribuant une partie des économies sur les retraites, l'assurance chômage et les arrêts maladie ; heures au-delà de 35 heures exonérées d'impôt et de cotisations salariales ; trois jours de carence pour tous, dans le privé comme dans le public ; délai de 3 à 6 mois entre un arrêt maladie et une rupture conventionnelle ; droit à la reconversion pour les salariés dont le métier est menacé par l'intelligence artificielle.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-travail", "lcp-chomage-2026-08-27"] }
         ],
         "reponses": {
-          "cout-net-programme": { "non_communique": "2026-11-23", "precision": "Le 18 novembre 2026, le candidat annonce un plan de redressement des finances publiques « dans quelques jours ».", "sources": ["lcp-programme-2026-11-18"] },
+          "cout-net-programme": { "non_communique": "2026-12-17", "precision": "Le plan de redressement des finances publiques, annoncé le 18 novembre 2026 pour « dans quelques jours », n'a pas été trouvé au 17 décembre.", "sources": ["lcp-programme-2026-11-18"] },
           "objectif-deficit": { "valeur": 2.5, "origine": "programme-2027", "date": "2026-11", "precision": "« Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat », avec une « règle d'or » budgétaire inscrite dans la Constitution par référendum dès le début du quinquennat.", "sources": ["ep-comptes-publics", "lcp-programme-2026-11-18"] },
-          "economies-depenses": { "non_communique": "2026-11-23", "precision": "« Près de 150 milliards d'économies » pour ramener le déficit sous 2,5 % à la fin du quinquennat, sans montant annuel précisé ; effort pour moitié sur les dépenses sociales, pour un quart sur l'État et les collectivités, pour un quart sur la croissance.", "sources": ["ep-comptes-publics"] },
+          "economies-depenses": { "non_communique": "2026-12-17", "precision": "« Près de 150 milliards d'économies » pour ramener le déficit sous 2,5 % à la fin du quinquennat, sans montant annuel précisé ; effort pour moitié sur les dépenses sociales, pour un quart sur l'État et les collectivités, pour un quart sur la croissance.", "sources": ["ep-comptes-publics"] },
           "impot-revenu": { "valeur": "Baisse", "origine": "programme-2027", "date": "2026-11", "precision": "Baisses ciblées : impôt sur le revenu supprimé pendant les trois premières années de l'enfant pour les classes moyennes (du 4e au 6e décile et au début du 7e), réduction de 3 000 € par an pour les familles plus aisées qui travaillent ; heures travaillées au-delà de 35 heures exonérées d'impôt.", "sources": ["ep-famille", "ep-travail"] },
-          "impot-patrimoine": { "non_communique": "2026-11-23", "precision": "Pas de position sur l'IFI dans son ensemble ; propose de le supprimer sur les logements mis en location de longue durée.", "sources": ["ep-logement"] },
+          "impot-patrimoine": { "non_communique": "2026-12-17", "precision": "Pas de position sur l'IFI dans son ensemble ; propose de le supprimer sur les logements mis en location de longue durée.", "sources": ["ep-logement"] },
           "droits-succession": { "valeur": "Baisse", "origine": "programme-2027", "date": "2026-11", "precision": "Doubler les plafonds de donation du vivant aux enfants et petits-enfants pendant les trois premières années du quinquennat, pérenniser la défiscalisation des donations pour un premier achat immobilier et maintenir le pacte Dutreil.", "sources": ["ep-entreprises", "ep-logement"] },
-          "taux-is": { "non_communique": "2026-11-23" },
+          "taux-is": { "non_communique": "2026-12-17" },
           "impots-production": { "valeur": "Baisse", "origine": "programme-2027", "date": "2026-11", "precision": "50 Md€ de baisse, contre 50 Md€ d'aides publiques en moins.", "sources": ["ep-entreprises"] },
           "age-legal": { "valeur": 65, "origine": "programme-2027", "date": "2026-11", "precision": "Progressivement, « en moins de dix ans ». Âges actuels maintenus pour les personnes en mauvaise santé (55 ans en situation de handicap, 60 ans en incapacité permanente, 62 ans en invalidité) et départs anticipés pour carrières longues ; « un Français sur trois pourra partir avant 65 ans ».", "sources": ["ep-retraites", "lcp-retraites65-2026-09-29"] },
           "duree-cotisation": { "valeur": 180, "origine": "programme-2027", "date": "2026-11", "precision": "45 ans de cotisation, atteints progressivement en moins de dix ans.", "sources": ["ep-retraites", "lcp-retraites65-2026-09-29"] },
           "financement-retraites": { "valeur": "Répartition complétée par une capitalisation collective généralisée à tous les salariés et un plan d'épargne retraite ouvert à chaque Français, avec un premier versement de 500 € par l'État dès le premier emploi ; « sans hausse des cotisations ni baisse des pensions ».", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-retraites"] },
-          "smic": { "non_communique": "2026-11-23", "precision": "Pas de montant visé ; met en avant l'exonération des heures au-delà de 35 heures : « Pour un salarié au SMIC qui travaille deux heures de plus par semaine, le gain sera de plus de 1 000 € par an. »", "sources": ["ep-travail"] },
+          "smic": { "non_communique": "2026-12-17", "precision": "Pas de montant visé ; met en avant l'exonération des heures au-delà de 35 heures : « Pour un salarié au SMIC qui travaille deux heures de plus par semaine, le gain sera de plus de 1 000 € par an. »", "sources": ["ep-travail"] },
           "duree-travail": { "valeur": "Autre", "origine": "programme-2027", "date": "2026-11", "precision": "Les entreprises fixeraient librement leur temps de travail par accord d'entreprise, « pour sortir des 35 heures » ; heures au-delà de 35 heures exonérées d'impôt et de cotisations salariales, plus de cotisations patronales au-delà de la 37e heure.", "sources": ["ep-travail", "ep-entreprises"] },
           "assurance-chomage": { "valeur": "Conditions plus strictes", "origine": "programme-2027", "date": "2026-11", "precision": "Durée maximale d'indemnisation ramenée à 12 mois pour les moins de 50 ans, « contre 18 mois aujourd'hui, comme en Allemagne » ; les plus de 50 ans ne sont pas concernés.", "sources": ["ep-travail", "lcp-chomage-2026-08-27"] },
-          "prix-energie": { "non_communique": "2026-11-23" },
-          "encadrement-prix": { "non_communique": "2026-11-23" },
-          "libre-echange": { "non_communique": "2026-11-23" },
+          "prix-energie": { "non_communique": "2026-12-17" },
+          "encadrement-prix": { "non_communique": "2026-12-17" },
+          "libre-echange": { "non_communique": "2026-12-17" },
           "reindustrialisation": { "valeur": "Baisse de 50 Md€ des impôts de production, « préférence européenne massive dans l'industrie », prix du carbone aux frontières européennes et, face à la Chine, transferts de technologie, quotas de production et coentreprises imposés dans les secteurs stratégiques.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-entreprises"] }
         }
       },
@@ -112,22 +120,23 @@
         "reponses": {
           "nucleaire": { "valeur": "Nouveaux réacteurs", "origine": "programme-2027", "date": "2026-11", "precision": "8 EPR supplémentaires en plus des 6 déjà prévus, « soit 14 nouveaux réacteurs ».", "sources": ["ep-energie"] },
           "renouvelables": { "valeur": "Autre", "origine": "programme-2027", "date": "2026-11", "precision": "« Développer les renouvelables là où elles sont efficaces », aux côtés du nucléaire, sans objectif chiffré.", "sources": ["ep-energie"] },
-          "neutralite-2050": { "non_communique": "2026-11-23" },
-          "thermique-2035": { "non_communique": "2026-11-23", "precision": "Pas de position sur l'échéance de 2035 ; propose la même aide à l'achat pour une voiture électrique d'occasion que pour une neuve.", "sources": ["ep-energie"] }
+          "neutralite-2050": { "non_communique": "2026-12-17" },
+          "thermique-2035": { "non_communique": "2026-12-17", "precision": "Pas de position sur l'échéance de 2035 ; propose la même aide à l'achat pour une voiture électrique d'occasion que pour une neuve.", "sources": ["ep-energie"] }
         }
       },
       "social": {
         "mesures": [
           { "sous_theme": "solidarite", "intitule": "Politique familiale", "detail": "Allocation familiale unique dès le premier enfant, jusqu'à 350 € par mois pour les plus modestes et dégressive avec le revenu ; impôt sur le revenu supprimé pendant les trois premières années de l'enfant pour les classes moyennes ; prêt à taux zéro à chaque naissance ; temps partiel parental à 80 % payé 100 % pendant deux mois ; « plan Marshall » pour la garde d'enfants.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-famille"] },
-          { "sous_theme": "logement", "intitule": "4 millions de logements en dix ans", "detail": "400 000 logements par an ; suppression des « frais de notaire » pour le premier achat des moins de 35 ans ; moratoire de cinq ans sur les normes de construction et d'habitation ; TVA sur les logements neufs affectée aux maires ; prélèvement forfaitaire unique sur les revenus de la location longue durée et suppression de l'IFI sur ces logements ; suppression de la réduction de loyer de solidarité (RLS) dans le logement social.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-logement"] }
+          { "sous_theme": "logement", "intitule": "4 millions de logements en dix ans", "detail": "400 000 logements par an ; suppression des « frais de notaire » pour le premier achat des moins de 35 ans ; moratoire de cinq ans sur les normes de construction et d'habitation ; TVA sur les logements neufs affectée aux maires ; prélèvement forfaitaire unique sur les revenus de la location longue durée et suppression de l'IFI sur ces logements ; suppression de la réduction de loyer de solidarité (RLS) dans le logement social.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-logement"] },
+          { "sous_theme": "sante", "intitule": "Prévention et hôpital", "detail": "Vaccination obligatoire contre la grippe pour les soignants et les résidents d'Ehpad, et contre les papillomavirus pour les filles et les garçons ; bilan de santé mentale à l'école à six et douze ans ; hôpitaux plus libres de recruter, résultats de chaque hôpital et clinique publiés ; équilibre de l'Assurance maladie « sans nouvel impôt ».", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-sante"] }
         ],
         "reponses": {
-          "acces-soins": { "non_communique": "2026-11-23", "precision": "Ne veut « pas diminuer les dépenses de santé, mais mieux dépenser », en misant sur la prévention, sans mesure sur les déserts médicaux.", "sources": ["ep-comptes-publics"] },
-          "installation-medecins": { "non_communique": "2026-11-23" },
+          "acces-soins": { "valeur": "« Obligation de solidarité » : au moins une semaine par an de consultations ou de gardes pour chaque médecin dans les zones qui manquent de soignants, près de son lieu d'exercice ; 14 000 médecins formés par an ; 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée recrutés.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-sante"] },
+          "installation-medecins": { "valeur": "Autre", "origine": "programme-2027", "date": "2026-11", "precision": "Un an de négociation avec les médecins sur leur répartition ; « en cas d'échec », toute nouvelle installation dans les territoires bien dotés serait conditionnée au départ d'un confrère.", "sources": ["ep-sante"] },
           "mesure-ecole": { "valeur": "Statut d'école publique autonome : chaque établissement volontaire libre d'adapter ses méthodes, ses horaires et l'organisation de ses classes (uniforme, discipline, participation au recrutement) ; primaire recentré sur lire, écrire, compter, avec la lecture dès la maternelle ; soutien scolaire universel ; moins d'élèves par classe en maternelle et en primaire ; écoles normales recréées ; téléphone portable interdit à l'école primaire, au collège et au lycée ; « amende de responsabilisation scolaire » pour certains parents.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-ecole", "lcp-ecole-2026-08-24"] },
           "remuneration-enseignants": { "valeur": "+20 % en moyenne sur le quinquennat, pour porter la rémunération des enseignants au moins au niveau de la moyenne européenne, en particulier en milieu de carrière.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-ecole", "ps-ecole-2026-08-31"] },
           "encadrement-loyers": { "valeur": "Autre", "origine": "programme-2027", "date": "2026-11", "precision": "Confier aux maires « la responsabilité pleine et entière de mettre en place ou non l'encadrement des loyers ».", "sources": ["ep-logement"] },
-          "logements-sociaux": { "non_communique": "2026-11-23", "precision": "Objectif global de 4 millions de logements en dix ans (400 000 par an), sans objectif propre au logement social ; bailleurs sociaux regroupés dans des « foncières d'intérêt général » de 100 000 logements.", "sources": ["ep-logement"] },
+          "logements-sociaux": { "non_communique": "2026-12-17", "precision": "Objectif global de 4 millions de logements en dix ans (400 000 par an), sans objectif propre au logement social ; bailleurs sociaux regroupés dans des « foncières d'intérêt général » de 100 000 logements.", "sources": ["ep-logement"] },
           "rsa": { "valeur": "Plus strictes", "origine": "programme-2027", "date": "2026-11", "precision": "Suspension automatique du RSA des délinquants condamnés, sauf décision contraire du maire après examen individuel ; objectif de diminuer de 30 % le nombre d'allocataires (suivi individuel, insertion dans les métiers en tension, lutte contre les abus).", "sources": ["ep-securite", "ep-comptes-publics"] }
         }
       },
@@ -138,7 +147,7 @@
           { "sous_theme": "justice", "intitule": "Réforme de la justice pénale", "detail": "Peines courtes dès la première infraction, rétablissement des peines planchers, suppression du juge d'application des peines, 30 000 places de prison pour les peines courtes, instructions individuelles du garde des Sceaux aux procureurs, retour des juges de paix, interdiction pour les magistrats de se syndiquer.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-justice"] }
         ],
         "reponses": {
-          "effectifs-forces-ordre": { "non_communique": "2026-11-23" },
+          "effectifs-forces-ordre": { "non_communique": "2026-12-17" },
           "places-prison": { "valeur": 30000, "origine": "programme-2027", "date": "2026-11", "precision": "Pour les peines courtes, avec une « loi d'accélération des prisons ».", "sources": ["ep-justice", "lcp-programme-2026-11-18"] },
           "peines-minimales": { "valeur": "Pour", "origine": "programme-2027", "date": "2026-11", "precision": "Rétablissement des peines planchers pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l'autorité publique (pompiers, policiers, gendarmes) et aux professeurs.", "sources": ["ep-justice"] },
           "justice-mineurs": { "valeur": "Lever l'excuse de minorité et permettre la comparution immédiate des mineurs pour les faits liés au trafic de drogue ; établissements de réinsertion et de soin pour les mineurs condamnés.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-justice", "ep-securite"] },
@@ -154,18 +163,18 @@
           "regularisations": { "valeur": "Restreinte", "origine": "programme-2027", "date": "2026-11", "precision": "Pas de « régularisation massive » ; « verrou Schengen » : aucun État européen ne pourrait engager seul une régularisation massive au-delà d'un seuil défini ensemble.", "sources": ["ep-immigration"] },
           "demandes-asile": { "valeur": "Liste des pays sûrs votée chaque année par le Parlement, suppression de l'asile à vie, suspension des nouvelles demandes à Mayotte et en Guyane pendant le quinquennat, régime européen d'urgence quand un pays utilise les migrants pour faire pression aux frontières.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-immigration"] },
           "droit-du-sol": { "valeur": "Restriction", "origine": "programme-2027", "date": "2026-11", "precision": "Suspendre le droit du sol à Mayotte ; ailleurs, « sans revenir sur le droit du sol », faire que l'acquisition de la nationalité française ne soit « plus jamais automatique ».", "sources": ["ep-immigration"] },
-          "ame": { "non_communique": "2026-11-23" },
-          "priorite-nationale": { "non_communique": "2026-11-23", "precision": "Propose d'aligner les aides sociales versées aux étrangers sur la moyenne européenne, sans les réserver aux Français.", "sources": ["ep-immigration"] },
-          "referendum-immigration": { "non_communique": "2026-11-23" }
+          "ame": { "non_communique": "2026-12-17" },
+          "priorite-nationale": { "non_communique": "2026-12-17", "precision": "Propose d'aligner les aides sociales versées aux étrangers sur la moyenne européenne, sans les réserver aux Français.", "sources": ["ep-immigration"] },
+          "referendum-immigration": { "non_communique": "2026-12-17" }
         }
       },
       "institutions": {
         "mesures": [],
         "reponses": {
-          "mode-scrutin": { "non_communique": "2026-11-23" },
-          "ric": { "non_communique": "2026-11-23" },
+          "mode-scrutin": { "non_communique": "2026-12-17" },
+          "ric": { "non_communique": "2026-12-17", "precision": "Pas de position sur le RIC ; propose des « votations annuelles sur de grandes orientations » et le retour du référendum.", "sources": ["sud-livre-2026-12-09"] },
           "constitution": { "valeur": "Révisions ciblées", "origine": "programme-2027", "date": "2026-11", "precision": "Inscrire dans la Constitution une « règle d'or » budgétaire adoptée par référendum dès le début du quinquennat.", "sources": ["ep-comptes-publics"] },
-          "mandat-presidentiel": { "non_communique": "2026-11-23" }
+          "mandat-presidentiel": { "non_communique": "2026-12-17" }
         }
       },
       "international": {
@@ -174,41 +183,47 @@
         ],
         "reponses": {
           "relation-ue": { "valeur": "Approfondir l'intégration", "origine": "programme-2027", "date": "2026-11", "precision": "Achever le marché unique et l'Union des marchés de capitaux, préférence européenne en matière d'armements, régimes européens communs sur l'asile et contre les passeurs.", "sources": ["ep-entreprises", "ep-defense", "ep-immigration"] },
-          "euro": { "non_communique": "2026-11-23" },
-          "budget-defense": { "non_communique": "2026-11-23", "precision": "Pas d'objectif national en % du PIB ; au moins 1 % de la richesse nationale des pays de l'Union européenne consacré à des équipements fabriqués en Europe.", "sources": ["ep-defense"] },
-          "otan": { "non_communique": "2026-11-23" },
+          "euro": { "non_communique": "2026-12-17" },
+          "budget-defense": { "non_communique": "2026-12-17", "precision": "Pas d'objectif national en % du PIB ; au moins 1 % de la richesse nationale des pays de l'Union européenne consacré à des équipements fabriqués en Europe.", "sources": ["ep-defense"] },
+          "otan": { "non_communique": "2026-12-17" },
           "service-national": { "valeur": "Rétablir un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles (une classe d'âge, soit 600 000 jeunes par an), dont un volet environnemental ; réservistes portés de 45 000 à 250 000.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-defense", "ep-adaptation"] },
           "ukraine": { "valeur": "« Soutenir pleinement l'Ukraine, qui a vocation à intégrer l'OTAN » et à être arrimée à l'Union européenne ; la France prendrait « toute sa part dans le soutien financier et opérationnel ».", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-defense"] },
-          "proche-orient": { "non_communique": "2026-11-23" }
+          "proche-orient": { "non_communique": "2026-12-17" }
         }
       },
       "agriculture": {
         "mesures": [],
         "reponses": {
           "revenu-agricole": { "valeur": "Renforcer la compétitivité : zéro surtransposition des normes européennes, « super Dutreil agricole » pour défiscaliser les transmissions, 100 territoires de souveraineté alimentaire, stockage de l'eau agricole et accords-cadres pluriannuels à la place des négociations commerciales annuelles.", "origine": "programme-2027", "date": "2026-11", "sources": ["ep-entreprises"] },
-          "pesticides": { "non_communique": "2026-11-23", "precision": "Le programme prévoit « zéro surtransposition agricole », sans mesure explicite sur les pesticides.", "sources": ["ep-adaptation"] },
-          "pac": { "non_communique": "2026-11-23" }
+          "pesticides": { "non_communique": "2026-12-17", "precision": "Le programme prévoit « zéro surtransposition agricole », sans mesure explicite sur les pesticides.", "sources": ["ep-adaptation"] },
+          "pac": { "non_communique": "2026-12-17" }
         }
       }
     }
   },
   "sources": {
-    "ep-comptes-publics": { "titre": "Le programme : Finances publiques", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/comptes-publics", "type": "parti" },
-    "ep-entreprises": { "titre": "Le programme : Entreprises et industrie", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/entreprises", "type": "parti" },
-    "ep-travail": { "titre": "Le programme : Travail et salaires", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/travail", "type": "parti" },
-    "ep-retraites": { "titre": "Le programme : Retraites", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/retraites", "type": "parti" },
-    "ep-securite": { "titre": "Le programme : Sécurité", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/securite", "type": "parti" },
-    "ep-justice": { "titre": "Le programme : Justice", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/justice", "type": "parti" },
-    "ep-immigration": { "titre": "Le programme : Immigration", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/immigration", "type": "parti" },
-    "ep-defense": { "titre": "Le programme : Défense", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/defense", "type": "parti" },
-    "ep-energie": { "titre": "Le programme : Énergie", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/energie", "type": "parti" },
-    "ep-adaptation": { "titre": "Le programme : Adaptation climatique", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique", "type": "parti" },
-    "ep-famille": { "titre": "Le programme : Famille", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/famille", "type": "parti" },
-    "ep-ecole": { "titre": "Le programme : École", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/ecole", "type": "parti" },
-    "ep-logement": { "titre": "Le programme : Logement", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-20", "consulte": "2026-11-23", "url": "https://www.edouardphilippe.fr/programme/logement", "type": "parti" },
+    "ep-comptes-publics": { "titre": "Le programme : Finances publiques", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/comptes-publics", "type": "parti" },
+    "ep-entreprises": { "titre": "Le programme : Entreprises et industrie", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/entreprises", "type": "parti" },
+    "ep-travail": { "titre": "Le programme : Travail et salaires", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/travail", "type": "parti" },
+    "ep-retraites": { "titre": "Le programme : Retraites", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/retraites", "type": "parti" },
+    "ep-securite": { "titre": "Le programme : Sécurité", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/securite", "type": "parti" },
+    "ep-justice": { "titre": "Le programme : Justice", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/justice", "type": "parti" },
+    "ep-immigration": { "titre": "Le programme : Immigration", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/immigration", "type": "parti" },
+    "ep-defense": { "titre": "Le programme : Défense", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/defense", "type": "parti" },
+    "ep-energie": { "titre": "Le programme : Énergie", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/energie", "type": "parti" },
+    "ep-adaptation": { "titre": "Le programme : Adaptation climatique", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique", "type": "parti" },
+    "ep-famille": { "titre": "Le programme : Famille", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/famille", "type": "parti" },
+    "ep-ecole": { "titre": "Le programme : École", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-18", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/ecole", "type": "parti" },
+    "ep-logement": { "titre": "Le programme : Logement", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-20", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/logement", "type": "parti" },
+    "ep-sante": { "titre": "Le programme : Santé", "editeur": "Avec Édouard 2027 (site de campagne)", "date": "2026-11-30", "consulte": "2026-12-17", "url": "https://www.edouardphilippe.fr/programme/sante", "type": "parti" },
+    "odoxa-2026-12": { "titre": "Baromètre politique, vague de décembre 2026 (terrain du 9 au 10 décembre 2026)", "editeur": "Odoxa avec Mascaret pour Public Sénat, la presse régionale et Le Nouvel Obs", "date": "2026-12-15", "consulte": "2026-12-17", "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Barometre-Politique-Odoxa-Decembre-2026.pdf", "type": "sondage" },
+    "elabe-observatoire-2026-12": { "titre": "L'Observatoire politique, décembre 2026 (terrain du 1er au 2 décembre 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-12-17", "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/", "type": "sondage" },
+    "c17-barometre-2026-12": { "titre": "Baromètre des personnalités Le Point / Cluster17, décembre 2026 (terrain du 30 novembre au 2 décembre 2026)", "editeur": "Cluster17 pour Le Point", "date": "2026-12-10", "consulte": "2026-12-17", "url": "https://cluster17.com/barometre-des-personnalites-le-point-cluster17-decembre-2026-david-lisnard-sur-le-podium-leger-rebond-pour-lexecutif/", "type": "sondage" },
+    "fi-livre-2026-12-09": { "titre": "Avec son livre, Edouard Philippe veut relancer sa campagne et prône un \"discours de vérité\"", "editeur": "franceinfo", "date": "2026-12-09", "consulte": "2026-12-17", "url": "https://www.franceinfo.fr/politique/edouard-philippe/avec-son-livre-edouard-philippe-veut-relancer-sa-campagne-et-prone-un-discours-de-verite_8321310.html", "type": "presse" },
+    "sud-livre-2026-12-09": { "titre": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature", "editeur": "Sud Radio", "auteur": "AFP", "date": "2026-12-09", "consulte": "2026-12-17", "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir", "type": "presse" },
+    "f3-havre-2026-11-24": { "titre": "Une nouvelle enquête pour des soupçons de détournements de fonds publics vise la Communauté urbaine du Havre dirigée par Edouard Philippe", "editeur": "France 3 Normandie", "date": "2026-11-24", "consulte": "2026-12-17", "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/une-nouvelle-enquete-pour-des-soupcons-de-detournements-de-fonds-publics-vise-la-communaute-urbaine-du-havre-dirigee-par-edouard-philippe-3455168.html", "type": "presse" },
+    "sud-havre-2026-11-24": { "titre": "Enquête pour détournement de fonds publics au Havre : Edouard Philippe dénonce une \"vendetta judiciaire\"", "editeur": "Sud Radio", "auteur": "AFP", "date": "2026-11-24", "consulte": "2026-12-17", "url": "https://www.sudradio.fr/societe/enquete-ouverte-pour-detournement-de-fonds-publics-a-lagglomeration-du-havre-presidee-par-edouard-philippe-2", "type": "presse" },
     "lcp-programme-2026-11-18": { "titre": "Présidentielle 2027: Édouard Philippe promet \"des réformes radicales\" pour relancer sa campagne, loin des discussions sur la primaire", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa", "type": "presse" },
-    "elabe-observatoire-2026-11": { "titre": "L'Observatoire politique, novembre 2026 (terrain du 3 au 4 novembre 2026)", "editeur": "Elabe pour Les Échos", "date": "2026-11-05", "consulte": "2026-11-23", "url": "https://elabe.fr/lobservatoire-politique-novembre-2026/", "type": "sondage" },
-    "c17-barometre-2026-11": { "titre": "Baromètre des personnalités Le Point / Cluster17 – Novembre 2026", "editeur": "Cluster17 pour Le Point", "date": "2026-11-09", "consulte": "2026-11-23", "url": "https://cluster17.com/barometre-des-personnalites-le-point-cluster17-novembre-2026-record-dimpopularite-pour-emmanuel-macron-david-lisnard-dans-le-top-5/", "type": "sondage" },
     "lcp-retraites65-2026-09-29": { "titre": "Retraites: Édouard Philippe veut porter l'âge de départ à 65 ans et la durée de cotisation à 45 ans", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-09-29", "consulte": "2026-10-26", "url": "https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de", "type": "presse" },
     "lcp-chomage-2026-08-27": { "titre": "Chômage: Édouard Philippe veut abaisser la durée d'indemnisation à douze mois maximum pour les moins de 50 ans", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-08-27", "consulte": "2026-10-26", "url": "https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum", "type": "presse" },
     "lcp-ecole-2026-08-24": { "titre": "Présidentielle: salaires des enseignants, sanctions pour les parents… Ce que propose Édouard Philippe pour l'école", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-08-24", "consulte": "2026-10-26", "url": "https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose", "type": "presse" },
@@ -220,7 +235,6 @@
     "bdt-nuances-2026": { "titre": "Municipales : les nuances politiques attribuées aux candidats dans les communes de 3.500 habitants et plus", "editeur": "Banque des Territoires", "date": null, "consulte": "2026-10-26", "url": "https://www.banquedesterritoires.fr/municipales-les-nuances-politiques-attribuees-aux-candidats-dans-les-communes-de-3500-habitants-et", "type": "presse" },
     "an-philippe": { "titre": "M. Édouard Philippe, mandat clos, Seine-Maritime (7e circonscription)", "editeur": "Assemblée nationale", "date": null, "consulte": "2026-10-26", "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA345619", "type": "officiel" },
     "an-groupes-2026": { "titre": "Modifications à la composition des groupes, 2026", "editeur": "Assemblée nationale", "date": null, "consulte": "2026-10-26", "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/modifications-a-la-composition-des-groupes/2026", "type": "officiel" },
-    "ps-odoxa-2026-09-29": { "titre": "Sondage : les cotes de popularité de Marine Le Pen et d'Edouard Philippe reculent fortement, Raphaël Glucksmann progresse légèrement", "editeur": "Public Sénat", "date": "2026-09-29", "consulte": "2026-10-26", "url": "https://www.publicsenat.fr/actualites/politique/sondage-les-cotes-de-popularite-de-marine-le-pen-et-dedouard-philippe-reculent-fortement-raphael-glucksmann-progresse", "type": "presse" },
     "lcp-temoin-assiste-2026-10-30": { "titre": "Soupçons de détournement de fonds publics: Édouard Philippe placé sous le statut de témoin assisté, une \"décision favorable\" réagit son avocat", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-10-30", "consulte": "2026-10-31", "url": "https://lcp.fr/actualites/soupcons-de-detournement-de-fonds-publics-edouard-philippe-place-sous-le-statut-de", "type": "presse" },
     "lcp-pnf-2026-05-20": { "titre": "Édouard Philippe visé par une enquête pour des soupçons de détournement de fonds publics", "editeur": "LCP", "auteur": "Soizic Bonvarlet", "date": "2026-05-20", "consulte": "2026-10-26", "url": "https://lcp.fr/actualites/edouard-philippe-vise-par-une-enquete-pour-des-soupcons-de-detournement-de-fonds-publics", "type": "presse" },
     "f3-pnf-2026": { "titre": "Soupçons de détournements de fonds au Havre : pourquoi Édouard Philippe est visé par une enquête du parquet national financier", "editeur": "France 3 Normandie", "date": null, "consulte": "2026-10-26", "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/un-juge-d-instruction-du-parquet-national-financier-va-enqueter-sur-edouard-philippe-candidat-a-la-presidentielle-2027-3353566.html", "type": "presse" },

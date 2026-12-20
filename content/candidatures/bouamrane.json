@@ -1,7 +1,7 @@
 {
   "id": "bouamrane",
   "nom": "Karim Bouamrane",
-  "maj": "2026-10-26",
+  "maj": "2026-12-17",
   "parti": {
     "nom": "La France humaine et forte",
     "sigle": null,
@@ -18,8 +18,8 @@
     }
   },
   "resume": {
-    "texte": "Maire socialiste de Saint-Ouen depuis 2020, réélu en 2026, Karim Bouamrane a annoncé sa candidature le 9 juin 2026 sur France Inter : « J'y vais pour gagner. » Il refuse de passer par la primaire socialiste, se présente comme « le recours à gauche » face à La France insoumise et au Rassemblement national, et défend « une France humaine, une France forte ». Son manifeste fixe des orientations sans mesures chiffrées.",
-    "sources": ["lcp-portrait-2026-06-09", "sudradio-recours-2026-08-31", "kb-manifeste"]
+    "texte": "Maire socialiste de Saint-Ouen depuis 2020, réélu en 2026, Karim Bouamrane a annoncé sa candidature le 9 juin 2026 sur France Inter : « J'y vais pour gagner. » Il refuse de passer par la primaire socialiste, se présente comme « le recours à gauche » face à La France insoumise et au Rassemblement national, et défend « une France humaine, une France forte ». Son manifeste fixe des orientations sans mesures chiffrées. Il a retiré sa candidature le 3 décembre 2026 et soutient Raphaël Glucksmann.",
+    "sources": ["lcp-portrait-2026-06-09", "sudradio-recours-2026-08-31", "kb-manifeste", "lcp-bouamrane-retrait-2026-12-03"]
   },
   "histoire": {
     "parti": [
@@ -30,7 +30,8 @@
       { "date": "1995", "titre": "Élu à Saint-Ouen", "texte": "Ancien cadre informatique, conseiller municipal de Saint-Ouen à partir de 1995, puis adjoint au maire au titre du Parti communiste, qu'il quitte pour rejoindre le Parti socialiste en 2014. Il devient porte-parole du PS en 2016.", "sources": ["lcp-portrait-2026-06-09", "brut-candidature-2026-06"] },
       { "date": "2020", "titre": "Maire de Saint-Ouen", "texte": "Battu en 2014, il est élu maire en 2020. Il développe la police municipale et instaure en juillet 2025 un couvre-feu pour les mineurs non accompagnés de moins de 16 ans.", "sources": ["lcp-portrait-2026-06-09"] },
       { "date": "2026-03", "titre": "Réélu maire", "texte": "Sa liste arrive en tête au premier tour des municipales avec 46,63 % des voix ; il est réélu au second tour, dans une triangulaire.", "sources": ["lcp-portrait-2026-06-09"] },
-      { "date": "2026-06-09", "titre": "Candidature pour 2027", "texte": "« J'y vais pour gagner », déclare-t-il sur France Inter, en se présentant comme un rempart à la fois contre LFI et contre le RN.", "sources": ["lcp-portrait-2026-06-09", "brut-candidature-2026-06"] }
+      { "date": "2026-06-09", "titre": "Candidature pour 2027", "texte": "« J'y vais pour gagner », déclare-t-il sur France Inter, en se présentant comme un rempart à la fois contre LFI et contre le RN.", "sources": ["lcp-portrait-2026-06-09", "brut-candidature-2026-06"] },
+      { "date": "2026-12-03", "titre": "Retrait de la candidature", "texte": "Annonce sur BFMTV qu'il se retire au profit de Raphaël Glucksmann, « le meilleur candidat pour incarner la social-démocratie ». Il affirme n'avoir « rien négocié du tout » et appelle François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne.", "sources": ["lcp-bouamrane-retrait-2026-12-03", "citoyens-bouamrane-2026-12-03"] }
     ]
   },
   "popularite": {
@@ -43,8 +44,8 @@
   "controverses": [],
   "programme": {
     "etat": {
-      "texte": "Pas de programme détaillé publié. Le candidat a publié un manifeste en cinq fondements (protéger, loger, soigner, éduquer, redonner de l'espoir) qui fixe des orientations sans mesures chiffrées. La grande majorité des questions de la grille restent donc sans réponse à ce stade.",
-      "sources": ["kb-manifeste"]
+      "texte": "Candidature retirée le 3 décembre 2026 : le programme reste affiché tel qu'il était à cette date. Pas de programme détaillé publié. Le candidat a publié un manifeste en cinq fondements (protéger, loger, soigner, éduquer, redonner de l'espoir) qui fixe des orientations sans mesures chiffrées. La grande majorité des questions de la grille restent donc sans réponse.",
+      "sources": ["kb-manifeste", "lcp-bouamrane-retrait-2026-12-03"]
     },
     "themes": {
       "economie": {
@@ -154,6 +155,8 @@
     "kb-accueil": { "titre": "Karim Bouamrane 2027 : La France humaine et forte", "editeur": "Campagne Karim Bouamrane 2027", "date": null, "consulte": "2026-10-26", "url": "https://www.karimbouamrane2027.org/", "type": "parti" },
     "kb-manifeste": { "titre": "Le manifeste de Karim Bouamrane : une France humaine, une France forte", "editeur": "Campagne Karim Bouamrane 2027", "auteur": "Karim Bouamrane", "date": null, "consulte": "2026-10-26", "url": "https://www.karimbouamrane2027.org/manifeste.html", "type": "parti" },
     "bdt-nuances-2026": { "titre": "Municipales : les nuances politiques attribuées aux candidats dans les communes de 3.500 habitants et plus", "editeur": "Banque des Territoires", "date": null, "consulte": "2026-10-26", "url": "https://www.banquedesterritoires.fr/municipales-les-nuances-politiques-attribuees-aux-candidats-dans-les-communes-de-3500-habitants-et", "type": "presse" },
+    "lcp-bouamrane-retrait-2026-12-03": { "titre": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann", "editeur": "LCP", "auteur": "Maxence Kagni", "date": "2026-12-03", "consulte": "2026-12-17", "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et", "type": "presse" },
+    "citoyens-bouamrane-2026-12-03": { "titre": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann", "editeur": "Citoyens.com", "date": "2026-12-03", "consulte": "2026-12-17", "url": "https://citoyens.com/2026/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann,03-12-2026.html", "type": "presse" },
     "lcp-portrait-2026-06-09": { "titre": "Présidentielle 2027 : qui est Karim Bouamrane, le maire socialiste de Saint-Ouen et nouveau candidat à l'élection ?", "editeur": "LCP", "auteur": "Soizic Bonvarlet", "date": "2026-06-09", "consulte": "2026-10-26", "url": "https://lcp.fr/actualites/presidentielle-2027-qui-est-karim-bouamrane-le-maire-socialiste-de-saint-ouen-et-nouveau", "type": "presse" },
     "brut-candidature-2026-06": { "titre": "Le maire de Saint-Ouen Karim Bouamrane (PS), \"candidat pour être le prochain président de la République\"", "editeur": "Brut (AFP)", "date": null, "consulte": "2026-10-26", "url": "https://www.brut.media/fr/articles/le-maire-de-saint-ouen-karim-bouamrane-ps-candidat-pour-etre-le-prochain-president-de-la-republique", "type": "presse" },
     "sudradio-recours-2026-08-31": { "titre": "Karim Bouamrane (PS) : « C'est moi le recours à gauche »", "editeur": "Sud Radio", "date": "2026-08-31", "consulte": "2026-10-26", "url": "https://www.sudradio.fr/sud-radio/karim-bouamrane-ps-cest-moi-le-recours-a-gauche", "type": "presse" }

@@ -1,0 +1,231 @@
+{
+  "id": "asselineau",
+  "nom": "François Asselineau",
+  "maj": "2026-12-18",
+  "parti": {
+    "nom": "Union populaire républicaine",
+    "sigle": "UPR",
+    "fondation": "2007-03-25",
+    "positionnement": {
+      "auto_definition": {
+        "texte": "L'UPR se présente comme « le mouvement de libération nationale fondé le 25 mars 2007 par François Asselineau pour rendre à la France son indépendance politique, économique et militaire, en proposant la sortie de l'Union européenne, de l'euro et de l'OTAN ». Elle se veut « un mouvement transpartisan » et affirme que son programme « met de côté le clivage droite-gauche ».",
+        "sources": ["upr-qui-sommes-nous", "upr-charte-fondatrice"]
+      },
+      "nuance_ministere": {
+        "texte": "Selon RCF, l'UPR est classée dans la catégorie « divers » par le ministère de l'Intérieur. Dans la grille des nuances des législatives de 2024, la nuance « DIV » (« Divers ») est définie comme « Candidats inclassables » ; la grille ne nomme pas l'UPR.",
+        "sources": ["rcf-2026-12-12", "grille-nuances-2024"]
+      }
+    }
+  },
+  "resume": {
+    "texte": "Ancien inspecteur général des finances, fondateur et président de l'Union populaire républicaine (UPR) depuis 2007, François Asselineau a été candidat à la présidentielle de 2017 (0,92 %) ; en 2022, il n'a pas réuni les 500 parrainages d'élus. Il a lancé formellement sa campagne pour 2027 le 21 mars 2026. Il propose la sortie de l'Union européenne, de l'euro et de l'OTAN. Son programme présidentiel 2027 n'est pas encore publié.",
+    "sources": ["upr-19ans-2026-03-22", "upr-qui-sommes-nous", "sudradio-bio-asselineau", "maire-info-parrainages-2022", "upr-notre-programme", "upr-rentree-2026-09-30"]
+  },
+  "histoire": {
+    "parti": [
+      { "date": "2007-03-25", "titre": "Fondation de l'UPR", "texte": "L'UPR est fondée à l'occasion du 50e anniversaire du traité de Rome ; sa Charte fondatrice est adoptée le jour même. Sa devise est « L'union du peuple pour rétablir la démocratie ».", "sources": ["upr-qui-sommes-nous", "upr-charte-fondatrice"] },
+      { "date": "2014", "titre": "Premières élections européennes", "texte": "Première participation de l'UPR à des élections européennes. François Asselineau conduit sa liste nationale en 2014, 2019 et 2024.", "sources": ["upr-qui-sommes-nous", "sudradio-bio-asselineau"] },
+      { "date": "2026-03-21", "titre": "19 ans de l'UPR", "texte": "À Paris, quelque 600 adhérents, sympathisants et curieux assistent à l'anniversaire du parti. Le président de l'UPR « a lancé formellement sa campagne pour l'élection présidentielle de 2027 ».", "sources": ["upr-19ans-2026-03-22"] },
+      { "date": "2026-09-30", "titre": "Discours de rentrée", "texte": "Discours de rentrée politique : annonce de mesures (article 50 du traité sur l'Union européenne, retrait de l'OTAN, emprunt national, contrôle des capitaux) et appel à réunir les 500 parrainages d'élus.", "sources": ["upr-rentree-2026-09-30"] }
+    ],
+    "candidat": [
+      { "date": "1957-09-14", "titre": "Naissance", "texte": "Naît à Paris. Diplômé de HEC en 1980.", "sources": ["sudradio-bio-asselineau"] },
+      { "date": "1985", "titre": "ENA et Inspection générale des finances", "texte": "Sort de l'ENA au deuxième rang de la promotion Léonard-de-Vinci et intègre l'Inspection générale des finances, dont il devient inspecteur général en 2001.", "sources": ["sudradio-bio-asselineau", "ps-portrait-2017"] },
+      { "date": "1993", "titre": "Cabinets ministériels", "texte": "Conseiller de Gérard Longuet, ministre de l'Industrie (1993-1994), pour les affaires internationales, puis directeur du cabinet de Françoise de Panafieu au Tourisme (1995) et d'Hervé de Charette aux Affaires étrangères (1996-1997).", "sources": ["ps-portrait-2017", "rcf-2026-12-12"] },
+      { "date": "1999", "titre": "Rassemblement pour la France", "texte": "Rejoint le RPF de Charles Pasqua et Philippe de Villiers : membre du bureau national, directeur des études et porte-parole. De 2001 à 2004, il dirige le cabinet de Charles Pasqua au conseil général des Hauts-de-Seine.", "sources": ["sudradio-bio-asselineau", "ps-portrait-2017"] },
+      { "date": "2001", "titre": "Conseiller de Paris", "texte": "Tête de liste dans le 19e arrondissement sur la liste de Jean Tiberi, il siège au Conseil de Paris de 2001 à 2008. Membre de l'UMP de 2004 à 2006, il est délégué général à l'intelligence économique au ministère de l'Économie et des Finances à partir d'octobre 2004.", "sources": ["sudradio-bio-asselineau", "rcf-2026-12-12"] },
+      { "date": "2017-04-23", "titre": "Candidat à la présidentielle de 2017", "texte": "Premier tour : 332 547 voix, soit 0,92 % des suffrages exprimés.", "sources": ["cc-2017", "sudradio-bio-asselineau"] },
+      { "date": "2022-03-07", "titre": "Absent de la présidentielle de 2022", "texte": "Avec 293 parrainages d'élus selon Maire info, contre 500 requis, il ne figure pas sur la liste des douze candidats arrêtée par le Conseil constitutionnel.", "sources": ["maire-info-parrainages-2022", "cc-2022-liste"] },
+      { "date": "2026-03-21", "titre": "Lancement de la campagne pour 2027", "texte": "Lors des 19 ans de l'UPR, à Paris, il prononce le discours destiné à « lancer officiellement sa campagne pour l'élection présidentielle de 2027 ». Il doit encore réunir 500 parrainages d'élus.", "sources": ["upr-19ans-discours-2026-03-22", "upr-19ans-2026-03-22", "upr-rentree-2026-09-30"] }
+    ]
+  },
+  "popularite": {
+    "chiffres_cles": [
+      { "libelle": "Score au premier tour de la présidentielle 2017", "valeur": "0,92 % (332 547 voix)", "date": "2017-04-23", "sources": ["cc-2017", "sudradio-bio-asselineau"] },
+      { "libelle": "Parrainages d'élus en 2022 (500 requis)", "valeur": "293", "date": "2022-03-07", "sources": ["maire-info-parrainages-2022"] },
+      { "libelle": "Intentions de vote (Cluster17 pour Politico, hypothèse à seize candidats)", "valeur": "1,5 %", "date": "2026-11-26", "sources": ["cds-10404-cluster17"] },
+      { "libelle": "Abonnés cumulés revendiqués sur les canaux numériques de l'UPR", "valeur": "plus de 630 000", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30"] }
+    ],
+    "series": []
+  },
+  "perception": [],
+  "controverses": [
+    {
+      "titre": "Plaintes de deux collaborateurs de l'UPR (harcèlement sexuel et agressions sexuelles)",
+      "date": "2026-05-13",
+      "faits": "Le 5 mai 2020, un collaborateur de François Asselineau dépose plainte pour harcèlement moral et sexuel et agressions sexuelles ; une seconde plainte, pour des faits similaires, suit le 25 juin 2020. Placé en garde à vue le 3 février 2021, il est mis en examen en 2021. Le parquet de Paris requiert son renvoi le 14 décembre 2023, mais les juges d'instruction rendent un non-lieu le 6 décembre 2024, dont le parquet fait appel. Par arrêt du 7 avril 2026, la chambre de l'instruction de la cour d'appel de Paris infirme ce non-lieu et ordonne son renvoi devant le tribunal correctionnel de Paris pour harcèlement sexuel, agressions sexuelles et tentative d'agression sexuelle, par personne abusant de l'autorité que lui confère sa fonction, au préjudice de deux collaborateurs. Le parquet de Paris l'annonce à franceinfo le 13 mai 2026. Les dates du procès n'étaient pas fixées le 19 mai ; aucune date d'audience n'a été trouvée au 18 décembre 2026. Un renvoi n'est pas une condamnation : la présomption d'innocence s'applique.",
+      "statut_judiciaire": "renvoi-tribunal",
+      "reponse": "Selon Brut, il a contesté les accusations en les qualifiant de « calomnies ». Après le renvoi, l'UPR écrit sur son site que le traitement médiatique s'est fait « au mépris total d'une ordonnance de non-lieu général rendue par deux juges d'instruction, et malgré l'absence de tout plaignant dans ce dossier ». Le 7 juillet 2026, l'UPR indique qu'il a rappelé avoir bénéficié d'un non-lieu général avant l'appel du parquet. Son avocat, Me Pierre Darkanian, s'est refusé à tout commentaire le 19 mai.",
+      "sources": ["fi-renvoi-2026-05-13", "cnews-renvoi-2026-05-19", "brut-renvoi-2026-05-19", "upr-anadolu-2026-06-09", "upr-tvfinance-2026-07-07"]
+    }
+  ],
+  "programme": {
+    "etat": {
+      "texte": "Le programme présidentiel 2027 n'est pas publié : le site de l'UPR indique « Notre programme présidentiel 2027 sera publié prochainement » (« En cours d'élaboration »). Les réponses viennent de ses positions exprimées en 2026 (discours de rentrée du 30 septembre, entretiens et réunions publiques relayés par l'UPR), des fondamentaux du parti (projet du parti) et, à défaut, du programme présidentiel 2022, signalé comme ancien programme. Beaucoup de questions restent sans réponse.",
+      "sources": ["upr-notre-programme", "upr-rentree-2026-09-30", "upr-fondamentaux", "upr-prog2022"]
+    },
+    "themes": {
+      "economie": {
+        "mesures": [
+          { "sous_theme": "finances-publiques", "intitule": "Suppression des régions et réduction du nombre d'élus", "detail": "Supprimer les conseils régionaux (1 758 élus) au profit de structures légères de coopération, réduire de moitié le nombre de conseillers départementaux par référendum, abroger les dispositions qui imposent le regroupement forcé des communes et auditer les subventions publiques. Il écarte toute réduction des effectifs de police, de gendarmerie, d'hôpitaux et d'écoles, et juge contre-productives les suppressions massives de postes de fonctionnaires.", "origine": "declaration", "date": "2026-12-09",
+            "chiffrages": [ { "auteur": "UPR", "montant": 5, "unite": "Md€ par an (suppression des régions)", "precision": "L'UPR évoquait 6 Md€ le 30 septembre 2026.", "sources": ["upr-courtoisie-2026-12-09", "upr-rentree-2026-09-30"] } ],
+            "sources": ["upr-courtoisie-2026-12-09", "upr-tvfinance-2026-11-30", "upr-rentree-2026-09-30"] },
+          { "sous_theme": "finances-publiques", "intitule": "Emprunt national et financement par la Banque de France", "detail": "Lancer un grand emprunt réservé aux Français pour racheter la dette publique détenue par des fonds étrangers ; rétablir la possibilité pour la Banque de France de financer directement le Trésor public.", "origine": "declaration", "date": "2026-12-12", "sources": ["upr-rentree-2026-09-30", "upr-praxis-2026-12-12"] },
+          { "sous_theme": "industrie-commerce", "intitule": "Contrôle des capitaux et maîtrise des droits de douane", "detail": "Remettre en cause l'article 63 du traité sur le fonctionnement de l'Union européenne pour contrôler les mouvements de capitaux, protéger les entreprises stratégiques contre les rachats étrangers et lutter contre l'évasion fiscale ; retrouver la maîtrise des droits de douane.", "origine": "declaration", "date": "2026-12-12", "sources": ["upr-praxis-2026-12-12", "upr-tvfinance-2026-11-30"] },
+          { "sous_theme": "travail-emploi", "intitule": "SMIC en hausse de 24 % et charges patronales des PME divisées par deux", "detail": "Augmenter le SMIC brut de 24 % sur le quinquennat (4,4 % par an en moyenne), diviser par deux les charges patronales des PME (moins de 50 millions d'euros de chiffre d'affaires) et supprimer le CICE pour les grandes entreprises ; le programme présente la sortie de l'euro comme la condition de cette hausse.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "impots-menages", "intitule": "Réforme de la fiscalité des ménages", "detail": "Baisser la TVA sur une large gamme de produits courants et la relever sur les produits de très grand luxe ; faire contribuer chaque ménage à l'impôt sur le revenu, même symboliquement ; créer deux tranches au-delà de 250 000 € et de 500 000 € par an ; baisser de 5 points les droits de succession sous 300 000 € par héritier ; annuler la hausse de la CSG.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "retraites", "intitule": "Retraite par répartition inscrite dans la Constitution", "detail": "Inscrire la répartition dans la Constitution, mettre fin au processus de réforme des retraites et instaurer une garantie d'État : pensions revalorisées chaque année d'au moins le taux d'inflation.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "pouvoir-achat", "intitule": "Services publics renationalisés et tarifs gelés", "detail": "Renationaliser ou stopper la privatisation du gaz, de l'eau, d'EDF, d'Enedis, de La Poste, des autoroutes, de la RATP et de la SNCF ; geler les tarifs de l'électricité et du gaz pendant au moins deux ans ; baisser de 10 % les tarifs autoroutiers.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] }
+        ],
+        "reponses": {
+          "cout-net-programme": { "non_communique": "2026-12-18", "precision": "Pas de coût net chiffré : le programme présidentiel 2027 n'est pas publié. Le programme 2022 annonçait « Plus 27 milliards d'économies par an », sans coût net global.", "sources": ["upr-notre-programme", "upr-prog2022"] },
+          "objectif-deficit": { "non_communique": "2026-12-18" },
+          "economies-depenses": { "valeur": 27, "origine": "ancien-programme", "date": "2022", "precision": "Programme 2022 : « Plus 27 milliards d'économies par an », dont 12 Md€ de coûts liés à l'appartenance à l'Union européenne, 5 Md€ par la suppression des conseils régionaux et 10 Md€ par la suppression du CICE des grandes entreprises. En 2026, il redit supprimer les régions (environ 5 Md€ par an) et juge contre-productives les suppressions massives de postes de fonctionnaires.", "sources": ["upr-prog2022", "upr-courtoisie-2026-12-09", "upr-tvfinance-2026-11-30"] },
+          "impot-revenu": { "valeur": "Refonte du barème", "origine": "ancien-programme", "date": "2022", "precision": "Contribution de chaque ménage à l'impôt sur le revenu, même symbolique, et deux nouvelles tranches pour les revenus supérieurs à 250 000 € et à 500 000 € par an ; taux des tranches moyennes revus à la baisse au fil du mandat.", "sources": ["upr-prog2022"] },
+          "impot-patrimoine": { "valeur": "Autre impôt sur le patrimoine", "origine": "ancien-programme", "date": "2022", "precision": "« Un impôt exceptionnel de solidarité pour les quelques dizaines de très grandes fortunes s'étant accrues pendant la crise de la Covid-19 » ; le programme 2022 ne mentionne pas l'IFI.", "sources": ["upr-prog2022"] },
+          "droits-succession": { "valeur": "Baisse", "origine": "ancien-programme", "date": "2022", "precision": "Baisse de 5 points de l'ensemble des droits de succession en dessous de 300 000 € par héritier.", "sources": ["upr-prog2022"] },
+          "taux-is": { "non_communique": "2026-12-18" },
+          "impots-production": { "non_communique": "2026-12-18", "precision": "Le programme 2022 porte sur les charges patronales (−50 % pour les PME) et le CICE (supprimé pour les grandes entreprises), non sur les impôts de production.", "sources": ["upr-prog2022"] },
+          "age-legal": { "non_communique": "2026-12-18", "precision": "Pas de seuil chiffré en 2026. Le programme 2022 veut mettre fin « au processus de réforme » des retraites ; le programme 2017 prévoyait « Arrêt immédiat de l'augmentation du nombre d'annuités (plafonné à 41) et du report de l'âge légal ».", "sources": ["upr-prog2022", "upr-prog2017"] },
+          "duree-cotisation": { "non_communique": "2026-12-18", "precision": "Programme 2017 : nombre d'annuités « plafonné à 41 » (en années, non en trimestres) ; pas de chiffre dans les textes plus récents.", "sources": ["upr-prog2017", "upr-prog2022"] },
+          "financement-retraites": { "valeur": "Maintien de la répartition, inscrite dans la Constitution : l'équilibre viendrait du « rebond d'activité » que doit créer le programme économique après la sortie de l'euro, sans réforme des retraites.", "origine": "ancien-programme", "date": "2022", "precision": "Garantie d'État : pensions revalorisées chaque année d'au moins le taux d'inflation ; retraite complémentaire par capitalisation laissée au choix de chacun.", "sources": ["upr-prog2022"] },
+          "smic": { "non_communique": "2026-12-18", "precision": "Programme 2022 : SMIC brut en hausse de 24 % sur le quinquennat, sans montant net visé.", "sources": ["upr-prog2022"] },
+          "duree-travail": { "non_communique": "2026-12-18" },
+          "assurance-chomage": { "valeur": "Conditions plus strictes", "origine": "ancien-programme", "date": "2022", "precision": "Dans les dernières années du quinquennat, une fois le marché du travail redevenu dynamique, allocations-chômage pouvant être supprimées après deux refus d'offres d'embauche correspondant aux critères géographiques du demandeur d'emploi.", "sources": ["upr-prog2022"] },
+          "prix-energie": { "valeur": "Geler les tarifs de l'électricité et du gaz pendant au moins les deux premières années du mandat, et mettre fin à la double taxation des carburants (TVA payée sur les prix déjà augmentés par la TICPE).", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          "encadrement-prix": { "non_communique": "2026-12-18", "precision": "Programme 2022 : gel des tarifs de l'électricité et du gaz pendant deux ans, baisse de 10 % des tarifs autoroutiers, encadrement des prix des lignes TGV et Intercités ; pas de position sur les produits de base.", "sources": ["upr-prog2022"] },
+          "libre-echange": { "valeur": "Opposition", "origine": "declaration", "date": "2026-11-30", "precision": "Cite l'accord UE-Mercosur et les négociations avec l'Australie et l'Indonésie comme exposant l'agriculture et l'industrie à une concurrence accrue ; en juin 2026, il passe en revue les 18 accords de libre-échange signés par l'Union européenne depuis 1995. Programme 2022 : dénoncer le CETA et cesser les négociations de traités de type TAFTA.", "sources": ["upr-tvfinance-2026-11-30", "upr-jeunes-agri-2026-06-19", "upr-prog2022"] },
+          "reindustrialisation": { "valeur": "Retrouver la maîtrise des droits de douane, de la monnaie et de la circulation des capitaux (sortie de l'Union européenne et de l'euro) ; contrôler les mouvements de capitaux et les investissements étrangers pour protéger les entreprises stratégiques et limiter les délocalisations.", "origine": "declaration", "date": "2026-12-12", "sources": ["upr-praxis-2026-12-12", "upr-tvfinance-2026-11-30", "upr-rentree-2026-09-30"] }
+        }
+      },
+      "ecologie": {
+        "mesures": [
+          { "sous_theme": "energie", "intitule": "Référendum sur le nucléaire", "detail": "Le nucléaire figure parmi les « grands référendums » du projet de l'UPR, avec l'immigration et la dette.", "origine": "projet-parti", "date": "2026-12", "sources": ["upr-fondamentaux"] },
+          { "sous_theme": "climat", "intitule": "Relocalisation écologique", "detail": "Relocaliser la production industrielle (les importations pèsent 57 % de l'empreinte écologique de la France, selon le programme), exempter de TVA les denrées en circuit court et les produits français biologiques, viser 70 % de part du rail sur trois axes de fret, créer une écotaxe sur les poids lourds étrangers et instaurer un moratoire de cinq ans sur les zones commerciales en périphérie des villes de moins de 30 000 habitants.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] }
+        ],
+        "reponses": {
+          "nucleaire": { "non_communique": "2026-12-18", "precision": "Pas de choix entre les options. « Grands référendums : immigration, dette, nucléaire » figure dans les fondamentaux du parti ; en août 2026, il reproche à la présidente de la Commission européenne d'avoir « poussé la France à l'abandon du nucléaire » ; le programme 2022 prévoit d'investir dans l'énergie propre par fusion nucléaire.", "sources": ["upr-fondamentaux", "upr-vdl-2026-08-27", "upr-prog2022"] },
+          "renouvelables": { "non_communique": "2026-12-18" },
+          "neutralite-2050": { "non_communique": "2026-12-18" },
+          "thermique-2035": { "non_communique": "2026-12-18", "precision": "En août 2026, il reproche à la présidente de la Commission européenne d'avoir fait adopter « l'interdiction des voitures thermiques à partir de 2035 », sans préciser la règle qu'il appliquerait.", "sources": ["upr-vdl-2026-08-27"] }
+        }
+      },
+      "social": {
+        "mesures": [
+          { "sous_theme": "sante", "intitule": "Hôpital public : 30 000 lits et budget en hausse de 15 %", "detail": "Rouvrir 30 000 lits (265 000 à la fin du quinquennat), augmenter de 15 % le budget de l'hôpital public dès le premier budget, créer un pôle public de recherche et de production de médicaments, décréter un moratoire sur la fermeture d'hôpitaux et de maternités et majorer de 20 % les actes des médecins dans les déserts médicaux.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "education", "intitule": "École : savoirs fondamentaux, notation et discipline", "detail": "Rétablir dès la première année le cadre national du baccalauréat, la notation et le classement ; consacrer au moins 80 % du temps scolaire du primaire aux savoirs fondamentaux ; réduire les écrans ; sanctionner la moindre agression ; interdire les téléphones portables en cours.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "logement", "intitule": "80 000 logements de plus par an", "detail": "Mettre en chantier 80 000 logements par an en plus de ceux déjà prévus, limiter les acquisitions immobilières étrangères dans les zones tendues et porter le délai de flagrance pour expulser les squatteurs de 48 heures à 7 jours.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "solidarite", "intitule": "Famille et handicap", "detail": "Verser les allocations familiales dès le premier enfant, construire 150 000 places de crèche en cinq ans, revaloriser de 20 % l'allocation adulte handicapé et la dé-conjugaliser.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] }
+        ],
+        "reponses": {
+          "acces-soins": { "valeur": "Majoration de 20 % des actes des médecins dans les déserts médicaux (prise en charge par la Sécurité sociale), moratoire sur la fermeture d'hôpitaux publics et de maternités, réouverture de 30 000 lits d'hôpital.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          "installation-medecins": { "non_communique": "2026-12-18", "precision": "Programme 2022 : majoration de 20 % des actes dans les déserts médicaux ; pas de position sur une obligation d'installation.", "sources": ["upr-prog2022"] },
+          "mesure-ecole": { "valeur": "Rétablir dès la première année le cadre national du baccalauréat, la notation et le classement ; consacrer au moins 80 % du temps scolaire du primaire aux savoirs fondamentaux ; réduire fortement le rôle des écrans.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          "remuneration-enseignants": { "valeur": "Revoir l'échelle des rémunérations des fonctionnaires de terrain, dont les enseignants, pour l'aligner sur la hausse de 24 % du SMIC brut prévue sur le quinquennat.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          "encadrement-loyers": { "non_communique": "2026-12-18" },
+          "logements-sociaux": { "valeur": 80000, "origine": "ancien-programme", "date": "2022", "precision": "80 000 logements par an en plus de ceux déjà prévus, en « programmes sociaux » dont une part significative serait vendue en accession à la propriété.", "sources": ["upr-prog2022"] },
+          "rsa": { "non_communique": "2026-12-18" }
+        }
+      },
+      "securite": {
+        "mesures": [
+          { "sous_theme": "police", "intitule": "Budgets de la police et de la justice en hausse de 20 %", "detail": "Augmenter de 20 % le budget de la police et de 20 % celui de la justice pour que toute condamnation soit exécutée ; rétablir une police de proximité dans les quartiers ; reconstituer un grand service de renseignement intérieur.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "justice", "intitule": "Peines planchers et exécution des peines", "detail": "Rétablir des peines planchers pour les récidivistes d'infractions violentes, supprimer l'aménagement automatique des peines de moins d'un an pour ces infractions et les crédits automatiques de peine, rendre obligatoire le travail ou la formation en prison.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] }
+        ],
+        "reponses": {
+          "effectifs-forces-ordre": { "non_communique": "2026-12-18", "precision": "Programme 2022 : budgets de la police et de la justice en hausse de 20 %, sans nombre de postes. En décembre 2026, il écarte toute réduction des effectifs de police et de gendarmerie.", "sources": ["upr-prog2022", "upr-courtoisie-2026-12-09"] },
+          "places-prison": { "non_communique": "2026-12-18", "precision": "Le 30 novembre 2026, il relève la surcharge des établissements pénitentiaires, sans objectif de places.", "sources": ["upr-tvfinance-2026-11-30"] },
+          "peines-minimales": { "valeur": "Pour", "origine": "ancien-programme", "date": "2022", "precision": "Rétablir les peines planchers pour les récidivistes d'infractions violentes, avec des planchers augmentant à chaque nouvelle récidive.", "sources": ["upr-prog2022"] },
+          "justice-mineurs": { "non_communique": "2026-12-18" },
+          "cannabis": { "non_communique": "2026-12-18" }
+        }
+      },
+      "immigration": {
+        "mesures": [
+          { "sous_theme": "immigration-legale", "intitule": "Rétablissement des contrôles aux frontières", "detail": "Rétablir les contrôles aux frontières pour les personnes, les marchandises et les capitaux.", "origine": "declaration", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30"] },
+          { "sous_theme": "asile", "intitule": "Sortie de Schengen, expulsions et CEDH", "detail": "Quitter l'espace Schengen, dénoncer le Pacte de Marrakech, porter à 75 % au moins le taux effectif des expulsions, sanctionner les pays qui refusent les reconduites et retirer la France de certains articles de la Convention européenne des droits de l'homme.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "nationalite-droits", "intitule": "Référendum sur l'immigration", "detail": "L'immigration figure parmi les « grands référendums » du projet de l'UPR ; le programme 2022 prévoyait un référendum sur le regroupement familial et le droit du sol.", "origine": "projet-parti", "date": "2026-12", "sources": ["upr-fondamentaux", "upr-prog2022"] }
+        ],
+        "reponses": {
+          "titres-sejour": { "non_communique": "2026-12-18", "precision": "Programme 2022 : « un coup d'arrêt à l'immigration subie », sortie de l'espace Schengen et contrôles à toutes les frontières, sans objectif chiffré de titres de séjour.", "sources": ["upr-prog2022"] },
+          "regularisations": { "non_communique": "2026-12-18" },
+          "demandes-asile": { "valeur": "Exiger que les États voisins des zones de conflit prennent leur part de l'accueil des réfugiés de guerre ; quitter l'espace Schengen ; retirer la France de certains articles de la Convention européenne des droits de l'homme ; sanctionner les pays d'origine qui refusent les reconduites à la frontière.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          "droit-du-sol": { "non_communique": "2026-12-18", "precision": "Programme 2022 : référendum sur les « modifications à apporter au droit du sol », sans choix annoncé entre extension, restriction ou suppression.", "sources": ["upr-prog2022"] },
+          "ame": { "non_communique": "2026-12-18" },
+          "priorite-nationale": { "non_communique": "2026-12-18" },
+          "referendum-immigration": { "valeur": "Pour", "origine": "projet-parti", "date": "2026-12", "precision": "« Grands référendums : immigration, dette, nucléaire » parmi les fondamentaux de l'UPR ; le programme 2022 prévoyait un référendum sur le regroupement familial et le droit du sol.", "sources": ["upr-fondamentaux", "upr-prog2022"] }
+        }
+      },
+      "institutions": {
+        "mesures": [
+          { "sous_theme": "democratie", "intitule": "RIC, primauté du peuple et réduction du nombre d'élus", "detail": "Instaurer le référendum d'initiative citoyenne, donner la primauté du peuple sur le Conseil constitutionnel, protéger la liberté d'expression dans la Constitution sur le modèle du premier amendement américain, inscrire la France comme « République laïque de tradition chrétienne » et réduire le nombre de députés et de sénateurs.", "origine": "declaration", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30"] },
+          { "sous_theme": "democratie", "intitule": "Train de vie de l'Élysée", "detail": "Diviser par deux le budget de la présidence de la République, revendre la majeure partie des avions présidentiels et mettre fin au statut non officiel de Première dame.", "origine": "declaration", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30"] }
+        ],
+        "reponses": {
+          "mode-scrutin": { "non_communique": "2026-12-18" },
+          "ric": { "valeur": "Pour", "origine": "declaration", "date": "2026-09-30", "precision": "Instaurer le RIC et donner la primauté du peuple sur le Conseil constitutionnel ; le RIC figurait déjà au programme 2022.", "sources": ["upr-rentree-2026-09-30", "upr-prog2022"] },
+          "constitution": { "valeur": "Révisions ciblées", "origine": "declaration", "date": "2026-09-30", "precision": "Inscription dans la Constitution du RIC, de la liberté d'expression et de la France comme « République laïque de tradition chrétienne », avec une réduction du nombre de parlementaires. Programme 2022 : référendum obligatoire pour toute révision et suppression des références à la construction européenne.", "sources": ["upr-rentree-2026-09-30", "upr-prog2022"] },
+          "mandat-presidentiel": { "non_communique": "2026-12-18", "precision": "Pas de durée ni de nombre de mandats annoncés ; il souhaite que le chef de l'État engage sa responsabilité devant le peuple par référendum et démissionne en cas de désaveu populaire.", "sources": ["upr-praxis-2026-12-12"] }
+        }
+      },
+      "international": {
+        "mesures": [
+          { "sous_theme": "europe", "intitule": "Frexit et sortie de l'euro", "detail": "Notifier l'activation de l'article 50 du traité sur l'Union européenne dès la première semaine du mandat, pour une sortie en deux ans et sans référendum préalable ; abandonner l'euro pour retrouver une souveraineté monétaire nationale.", "origine": "declaration", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30", "upr-praxis-2026-12-12"] },
+          { "sous_theme": "defense", "intitule": "Sortie de l'OTAN", "detail": "Notifier la sortie par l'article 13 pour quitter l'alliance sous un an, afin de renouer avec une diplomatie de non-alignement.", "origine": "declaration", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30", "upr-praxis-2026-12-12"] },
+          { "sous_theme": "defense", "intitule": "Budget de la défense à 3 % du PIB", "detail": "Porter le budget de la défense à au moins 3 % du PIB sur la durée du quinquennat (1,9 % en 2019), revaloriser les soldes et refondre le Livre blanc.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] },
+          { "sous_theme": "diplomatie", "intitule": "Arrêt des versements à l'Ukraine", "detail": "Cesser tout versement financier et toute livraison d'armes à l'Ukraine dès l'élection, et rechercher une reprise des relations diplomatiques avec Moscou.", "origine": "declaration", "date": "2026-11-30", "sources": ["upr-rentree-2026-09-30", "upr-tvfinance-2026-11-30"] }
+        ],
+        "reponses": {
+          "relation-ue": { "valeur": "Quitter l'UE", "origine": "declaration", "date": "2026-09-30", "precision": "Notifier l'activation de l'article 50 du traité sur l'Union européenne dès la première semaine du mandat, pour une sortie en deux ans, sans référendum préalable : il estime que son élection vaudra mandat.", "sources": ["upr-rentree-2026-09-30", "upr-praxis-2026-12-12"] },
+          "euro": { "valeur": "Quitter l'euro", "origine": "declaration", "date": "2026-12-12", "precision": "Abandon de la monnaie unique pour retrouver une souveraineté monétaire nationale ; conversion à parité (un nouveau franc pour un euro), avec une dépréciation de l'ordre de 15 % face au dollar selon lui ; le programme 2022 évoque la création d'un nouveau franc.", "sources": ["upr-praxis-2026-12-12", "upr-gptv-2026-10-01", "upr-prog2022"] },
+          "budget-defense": { "valeur": 3.0, "origine": "ancien-programme", "date": "2022", "precision": "Au moins 3 % du PIB sur la durée du quinquennat, contre 1,9 % en 2019. En 2026, il parle de réorienter les dépenses publiques vers la défense, sans nouveau chiffre.", "sources": ["upr-prog2022", "upr-praxis-2026-12-12"] },
+          "otan": { "valeur": "En sortir", "origine": "declaration", "date": "2026-09-30", "precision": "Notification via l'article 13 pour une sortie de l'alliance sous un an.", "sources": ["upr-rentree-2026-09-30", "upr-praxis-2026-12-12"] },
+          "service-national": { "non_communique": "2026-12-18" },
+          "ukraine": { "valeur": "Arrêt immédiat de tout versement financier et de toute livraison d'armes à l'Ukraine dès son élection, et reprise des relations diplomatiques avec Moscou.", "origine": "declaration", "date": "2026-11-30", "sources": ["upr-tvfinance-2026-11-30", "upr-rentree-2026-09-30"] },
+          "proche-orient": { "valeur": "Condamne les attentats du 7 octobre et dénonce l'ampleur des victimes civiles à Gaza ; demande le respect du droit international et la solution à deux États ; approuve la reconnaissance de l'État palestinien par la France, tout en reprochant à Israël de ne pas appliquer les résolutions du Conseil de sécurité de l'ONU.", "origine": "declaration", "date": "2026-11-30", "sources": ["upr-tvfinance-2026-11-30", "upr-hellokance-2026-11-28"] }
+        }
+      },
+      "agriculture": {
+        "mesures": [
+          { "sous_theme": "agriculture", "intitule": "Politique agricole nationale à la place de la PAC", "detail": "Garantir les revenus par une politique agricole nationale : hausse de 25 % des revenus des agriculteurs (retraités compris) sur le quinquennat, arrêt des négociations de traités transcontinentaux, interdiction des élevages industriels de type « ferme de 1 000 vaches » et des pesticides nocifs comme le glyphosate.", "origine": "ancien-programme", "date": "2022", "sources": ["upr-prog2022"] }
+        ],
+        "reponses": {
+          "revenu-agricole": { "valeur": "Sortir de l'Union européenne pour verser directement aux agriculteurs les subventions de la PAC (9,4 Md€ selon lui) et reprendre la maîtrise des droits de douane et des normes alimentaires.", "origine": "declaration", "date": "2026-06", "precision": "Programme 2022 : politique agricole nationale visant une hausse de 25 % des revenus des agriculteurs sur le quinquennat.", "sources": ["upr-jeunes-agri-2026-06-19"] },
+          "pesticides": { "valeur": "Plus strictes", "origine": "ancien-programme", "date": "2022", "precision": "Interdiction des pesticides nocifs pour la santé humaine et la biodiversité, tels que le glyphosate, sans perte de revenus pour les agriculteurs.", "sources": ["upr-prog2022"] },
+          "pac": { "valeur": "Remplacer la PAC par une politique agricole nationale qui garantirait les revenus des agriculteurs.", "origine": "ancien-programme", "date": "2022", "precision": "Juin 2026 : la France verse environ 27 Md€ à l'Union européenne et en reçoit 18, dont 9,4 Md€ via la PAC.", "sources": ["upr-prog2022", "upr-jeunes-agri-2026-06-19"] }
+        }
+      }
+    }
+  },
+  "sources": {
+    "upr-qui-sommes-nous": { "titre": "Qui sommes-nous ?", "editeur": "UPR", "date": null, "consulte": "2026-12-18", "url": "https://upr.fr/qui-sommes-nous", "type": "parti" },
+    "upr-charte-fondatrice": { "titre": "Charte fondatrice de l'UPR (texte adopté le 25 mars 2007)", "editeur": "UPR", "date": "2007-03-25", "consulte": "2026-12-18", "url": "https://upr.fr/charte-fondatrice", "type": "parti" },
+    "upr-fondamentaux": { "titre": "Nos fondamentaux", "editeur": "UPR", "date": null, "consulte": "2026-12-18", "url": "https://upr.fr/nos-fondamentaux", "type": "parti" },
+    "upr-notre-programme": { "titre": "Notre programme", "editeur": "UPR", "date": null, "consulte": "2026-12-18", "url": "https://upr.fr/notre-programme", "type": "parti" },
+    "upr-prog2022": { "titre": "Programme 2022 : notre programme de libération nationale pour 2022", "editeur": "UPR", "date": null, "consulte": "2026-12-18", "url": "https://upr.fr/notre-programme/programme-2022", "type": "parti" },
+    "upr-prog2017": { "titre": "Programme 2017", "editeur": "UPR", "date": null, "consulte": "2026-12-18", "url": "https://upr.fr/notre-programme/programme-2017", "type": "parti" },
+    "upr-19ans-2026-03-22": { "titre": "19 ans de l'UPR : François Asselineau lance sa campagne présidentielle 2027", "editeur": "UPR", "date": "2026-03-22", "consulte": "2026-12-18", "url": "https://upr.fr/militantisme/19-ans-de-lupr-francois-asselineau-lance-sa-campagne-presidentielle-2027-et-nomme-marc-parigot-directeur-de-campagne", "type": "parti" },
+    "upr-19ans-discours-2026-03-22": { "titre": "Les 19 ans de l'UPR – Discours de François Asselineau", "editeur": "UPR", "date": "2026-03-22", "consulte": "2026-12-18", "url": "https://upr.fr/drp/les-19-ans-de-lupr-discours-de-francois-asselineau", "type": "parti" },
+    "upr-rentree-2026-09-30": { "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !", "editeur": "UPR", "date": "2026-09-30", "consulte": "2026-12-18", "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale", "type": "parti" },
+    "upr-jeunes-agri-2026-06-19": { "titre": "Réunion publique à l'invitation des Jeunes Agriculteurs 08", "editeur": "UPR", "date": "2026-06-19", "consulte": "2026-12-18", "url": "https://upr.fr/drp/reunion-publique-a-linvitation-des-jeunes-agriculteurs-08", "type": "parti" },
+    "upr-vdl-2026-08-27": { "titre": "Ursula von der Leyen : l'invité surprise du MEDEF à son débat pour 2027", "editeur": "UPR", "date": "2026-08-27", "consulte": "2026-12-18", "url": "https://upr.fr/analyses/ursula-von-der-leyen-linvite-surprise-du-medef-a-son-debat-pour-2027", "type": "parti" },
+    "upr-gptv-2026-10-01": { "titre": "François Asselineau invité de Nicolas Stoquer sur GP-TV – 01/10/2026", "editeur": "UPR", "date": "2026-10-03", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026", "type": "parti" },
+    "upr-hellokance-2026-11-28": { "titre": "François Asselineau reçoit Issame Benkhajjou de Hellokance – 22/11/2026", "editeur": "UPR", "date": "2026-11-28", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-recoit-issame-benkhajjou-de-hellokance-22-11-2016", "type": "parti" },
+    "upr-tvfinance-2026-11-30": { "titre": "François Asselineau invité de F. Lissak & J. Delamorte sur TV Finance – 30/11/2026", "editeur": "UPR", "date": "2026-11-30", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026", "type": "parti" },
+    "upr-courtoisie-2026-12-09": { "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie – 09/12/2026", "editeur": "UPR", "date": "2026-12-09", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026", "type": "parti" },
+    "upr-praxis-2026-12-12": { "titre": "François Asselineau invité de François Boulo sur Praxis – 12/12/2026", "editeur": "UPR", "date": "2026-12-12", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026", "type": "parti" },
+    "upr-anadolu-2026-06-09": { "titre": "François Asselineau interrogé par l'agence Anadolu – 09/06/2026", "editeur": "UPR", "date": "2026-06-09", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-interroge-par-lagence-anadolu-09-06-2026", "type": "parti" },
+    "upr-tvfinance-2026-07-07": { "titre": "François Asselineau invité de L.-A. Michelet sur TV Finance – 07/07/2026", "editeur": "UPR", "date": "2026-07-07", "consulte": "2026-12-18", "url": "https://upr.fr/medias/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise", "type": "parti" },
+    "rcf-2026-12-12": { "titre": "François Asselineau, président de l'Union populaire républicaine (UPR) | Une heure avec un politique", "editeur": "RCF", "date": "2026-12-12", "consulte": "2026-12-18", "url": "https://www.rcf.fr/actualite/une-heure-avec-un-politique?episode=738315", "type": "presse" },
+    "sudradio-bio-asselineau": { "titre": "François Asselineau : biographie et CV politique", "editeur": "Sud Radio", "date": null, "consulte": "2026-12-18", "url": "https://www.sudradio.fr/la-biographie-et-le-cv-de-francois-asselineau", "type": "presse" },
+    "ps-portrait-2017": { "titre": "Asselineau, partisan du « Frexit » et candidat inattendu à l'élection", "editeur": "Public Sénat", "auteur": "Lina Trabelsi", "date": "2017-03-10", "consulte": "2026-12-18", "url": "https://www.publicsenat.fr/actualites/politique/asselineau-partisan-du-frexit-et-candidat-inattendu-a-l-election-56898", "type": "presse" },
+    "cc-2017": { "titre": "Déclaration du 26 avril 2017 relative aux résultats du premier tour de scrutin de l'élection du Président de la République", "editeur": "Conseil constitutionnel", "date": "2017-04-26", "consulte": "2026-12-18", "url": "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm", "type": "officiel" },
+    "cc-2022-liste": { "titre": "Décision n° 2022-187 PDR du 7 mars 2022 (liste des candidats à l'élection présidentielle)", "editeur": "Conseil constitutionnel", "date": "2022-03-07", "consulte": "2026-12-18", "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022187PDR.htm", "type": "officiel" },
+    "maire-info-parrainages-2022": { "titre": "Parrainages : les maires représentent près de 70 % des parrains", "editeur": "Maire info", "date": "2022-03-10", "consulte": "2026-12-18", "url": "https://www.maire-info.com/imprimer2.php?param=26198", "type": "presse" },
+    "grille-nuances-2024": { "titre": "Annexe 1 : Grille des nuances individuelles, élections législatives 2024", "editeur": "Préfecture du Calvados (ministère de l'Intérieur)", "date": null, "consulte": "2026-12-18", "url": "https://calvados.gouv.fr/contenu/telechargement/24610/181062/file/Annexe%201-Grille%20nuance%20-l%C3%A9gislatives%202024.pdf", "type": "officiel" },
+    "cds-10404-cluster17": { "titre": "Notice n° 10404 - Cluster17 pour Politico (terrain du 24 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-30", "consulte": "2026-12-18", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf", "type": "sondage" },
+    "fi-renvoi-2026-05-13": { "titre": "INFO FRANCEINFO. François Asselineau finalement renvoyé devant le tribunal correctionnel, notamment pour \"harcèlement sexuel\" et \"agressions sexuelles\" sur deux collaborateurs", "editeur": "franceinfo", "auteur": "franceinfo, Agence Radio France", "date": "2026-05-13", "consulte": "2026-12-18", "url": "https://www.franceinfo.fr/politique/francois-asselineau/info-franceinfo-francois-asselineau-finalement-renvoye-devant-le-tribunal-correctionnel-notamment-pour-harcelement-sexuel-et-agressions-sexuelles-sur-deux-collaborateurs_8002061.html", "type": "presse" },
+    "cnews-renvoi-2026-05-19": { "titre": "Agression et harcèlement sexuels : le candidat à la présidentielle 2027, François Asselineau, renvoyé en correctionnelle", "editeur": "CNews", "date": "2026-05-19", "consulte": "2026-12-18", "url": "https://www.cnews.fr/france/2026-05-19/agression-et-harcelement-sexuels-le-candidat-la-presidentielle-2027-francois", "type": "presse" },
+    "brut-renvoi-2026-05-19": { "titre": "Agression et harcèlement sexuels: François Asselineau renvoyé en procès", "editeur": "Brut", "auteur": "Brut avec AFP", "date": "2026-05-19", "consulte": "2026-12-18", "url": "https://www.brut.media/fr/articles/france/justice-faits-divers/agression-et-harcelement-sexuels-francois-asselineau-renvoye-en-proces", "type": "presse" }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "polony",
   "nom": "Natacha Polony",
-  "maj": "2026-10-26",
+  "maj": "2026-12-18",
   "parti": {
     "nom": "Nous sommes la France",
     "sigle": null,
@@ -18,141 +18,202 @@
     }
   },
   "resume": {
-    "texte": "Essayiste et journaliste, ancienne directrice de la rédaction de Marianne (2018-2024), Natacha Polony a lancé fin août 2026 le mouvement Nous sommes la France, puis annoncé sa candidature le 14 octobre 2026 sur France Inter : « Je ne peux pas continuer à regarder mon pays s'effondrer. » Elle défend une « politique de production » et la souveraineté économique, énergétique et alimentaire. Son programme n'est pas encore détaillé.",
-    "sources": ["lcp-candidature-2026-10-14", "euronews-2026-10-14", "afp-candidature-2026-10-14"]
+    "texte": "Essayiste et journaliste, ancienne directrice de la rédaction de Marianne (2018-2024), Natacha Polony a lancé le mouvement Nous sommes la France, puis annoncé sa candidature le 14 octobre 2026 sur France Inter : « Je ne peux pas continuer à regarder mon pays s'effondrer. » Elle défend une « politique de production » et l'indépendance économique, énergétique et alimentaire de la France. Le 12 décembre 2026, elle a tenu son premier meeting à Paris ; ses 15 premières mesures sont publiées, et son programme chiffré est annoncé pour janvier 2027.",
+    "sources": ["lcp-candidature-2026-10-14", "afp-candidature-2026-10-14", "npolony-mesures-2026-12", "npolony-discours-2026-12-12"]
   },
   "histoire": {
     "parti": [
-      { "date": "2026-08", "titre": "Lancement de Nous sommes la France", "texte": "Natacha Polony lance son mouvement, destiné à « tous les orphelins de la politique ». Elle revendique 60 000 sympathisants en octobre 2026.", "sources": ["euronews-2026-10-14", "afp-candidature-2026-10-14"] }
+      { "date": "2026-08", "titre": "Lancement de Nous sommes la France", "texte": "Natacha Polony lance son mouvement, destiné à « tous les orphelins de la politique ». Elle revendique 60 000 sympathisants en octobre 2026.", "sources": ["euronews-2026-10-14", "afp-candidature-2026-10-14"] },
+      { "date": "2026-12", "titre": "Plus de 61 500 inscrits revendiqués", "texte": "Le site de campagne annonce plus de 61 500 inscrits dans le mouvement, 108 comités ouverts en France et plus de 170 animateurs sur le terrain.", "sources": ["npolony-campagne-2026-12"] }
     ],
     "candidat": [
       { "date": "2002", "titre": "Engagement aux côtés de Jean-Pierre Chevènement", "texte": "Agrégée de lettres modernes, brièvement enseignante, elle se présente aux législatives de 2002 à Paris aux côtés de Jean-Pierre Chevènement et obtient 2,24 %.", "sources": ["afp-candidature-2026-10-14"] },
       { "date": "2002", "titre": "Journaliste", "texte": "Journaliste à la rubrique éducation de Marianne de 2002 à 2009, puis au Figaro. Elle fonde le Comité Orwell en 2015 et dirige la revue L'Audace !.", "sources": ["afp-candidature-2026-10-14"] },
       { "date": "2018", "titre": "Directrice de la rédaction de Marianne", "texte": "Prend la tête de la rédaction de l'hebdomadaire en 2018 ; elle est remplacée par Frédéric Taddeï fin 2024.", "sources": ["afp-candidature-2026-10-14", "lcp-candidature-2026-10-14"] },
-      { "date": "2026-10-14", "titre": "Candidature pour 2027", "texte": "« Oui, je suis candidate à la présidentielle », annonce-t-elle sur France Inter, présentant « une candidature de rassemblement ». Elle doit encore réunir 500 parrainages, une règle qu'elle juge « aberrante ».", "sources": ["lcp-candidature-2026-10-14"] }
+      { "date": "2026-10-14", "titre": "Candidature pour 2027", "texte": "« Oui, je suis candidate à la présidentielle », annonce-t-elle sur France Inter, présentant « une candidature de rassemblement ». Elle doit encore réunir 500 parrainages, une règle qu'elle juge « aberrante ».", "sources": ["lcp-candidature-2026-10-14"] },
+      { "date": "2026-12-12", "titre": "Premier meeting à Paris", "texte": "Premier meeting de campagne à l'espace Charenton (Paris 12e) : « Je suis la candidate, avec vous, de cette civilisation à la française. » Son équipe revendique plus de 1 500 participants. Elle y défend une hausse de 250 euros nets des salaires, un fonds souverain d'au moins 400 milliards d'euros et le référendum d'initiative citoyenne. Son programme présidentiel chiffré est annoncé pour janvier 2027.", "sources": ["fi-meeting-polony-2026-12-12", "npolony-discours-2026-12-12", "npolony-mesures-2026-12"] }
     ]
   },
   "popularite": {
     "chiffres_cles": [
-      { "libelle": "Sympathisants revendiqués par Nous sommes la France", "valeur": "60 000", "date": "2026-10-14", "sources": ["afp-candidature-2026-10-14"] }
+      { "libelle": "Cote d'adhésion (Odoxa pour Public Sénat)", "valeur": "15 % (−1 point)", "date": "2026-12", "sources": ["odoxa-2026-12"] },
+      { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "17 % (−2 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+      { "libelle": "Inscrits dans Nous sommes la France (chiffre revendiqué)", "valeur": "plus de 61 500", "date": "2026-12", "sources": ["npolony-campagne-2026-12"] }
     ],
     "series": []
   },
-  "perception": [],
+  "perception": [
+    { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "17 % des Français ont une bonne image de Natacha Polony (−2 points). Auprès des électeurs de gauche, elle recueille 26 % (−1 point).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
+    { "type": "sondage", "auteur": "Odoxa pour Public Sénat", "texte": "15 % d'adhésion (−1 point).", "date": "2026-12", "sources": ["odoxa-2026-12"] }
+  ],
   "controverses": [],
   "programme": {
     "etat": {
-      "texte": "Pas de programme publié. Candidate depuis le 14 octobre 2026, Natacha Polony a présenté ses premières orientations sur France Inter : « politique de production », hausse des salaires, souveraineté économique, énergétique et alimentaire, agriculture. La plupart des questions de la grille restent donc sans réponse à ce stade.",
-      "sources": ["lcp-candidature-2026-10-14", "euronews-2026-10-14", "pleinchamp-2026-10-14"]
+      "texte": "Programme partiel. Natacha Polony a publié 15 premières mesures en décembre 2026, un plan handicap, un livre Outre-mer et des propositions thématiques (santé, école, carburants, monnaie, agriculture, production), puis prononcé son premier discours de meeting le 12 décembre. Deux des quatorze livres de son projet sont publiés ; les autres sont « en rédaction ». Le programme présidentiel, « intégralement chiffré », avec sa trajectoire budgétaire, est annoncé pour janvier 2027. Plusieurs questions de la grille restent sans réponse.",
+      "sources": ["npolony-mesures-2026-12", "npolony-projet-2026-12", "npolony-discours-2026-12-12"]
     },
     "themes": {
       "economie": {
         "mesures": [
-          { "sous_theme": "industrie-commerce", "intitule": "Une « politique de production »", "detail": "Créer un « état d'urgence de la production », donner la priorité aux productions françaises dans la commande publique et supprimer les aides aux entreprises qui ne sont pas conditionnées à la production sur le sol français : « Il faut produire chez nous, selon nos conditions. »", "origine": "declaration", "date": "2026-10", "sources": ["lcp-candidature-2026-10-14", "euronews-2026-10-14"] },
-          { "sous_theme": "travail-emploi", "intitule": "Augmenter les salaires de 20 à 30 %", "detail": "Hausse des salaires de 20 à 30 %, sans précision publiée sur les modalités ni sur le financement.", "origine": "declaration", "date": "2026-10", "sources": ["lcp-candidature-2026-10-14"] }
+          { "sous_theme": "finances-publiques", "intitule": "Cadre budgétaire et premiers financements", "detail": "Ramener le déficit public sous les 3 % du PIB d'ici 2032 et retrouver une balance commerciale à l'équilibre d'ici 2035. Leviers cités : 30 milliards d'euros d'économies sur les niches fiscales, 5 milliards d'euros de recettes supplémentaires venant de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, une réforme de l'État et une contribution sur les gains de l'intelligence artificielle. Le programme « intégralement chiffré » et sa trajectoire budgétaire sont annoncés pour janvier 2027.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "impots-menages", "intitule": "Réforme de la fiscalité des très hauts patrimoines et des héritages", "detail": "Réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, « en préservant les actifs industriels et productifs », pour 5 milliards d'euros de recettes supplémentaires.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "impots-menages", "intitule": "De nouvelles tranches d'impôt sur le revenu", "detail": "Elle propose d'« amplifier la progressivité de l'impôt sur le revenu en ajoutant de nouvelles tranches » et de revoir en profondeur les niches fiscales, avec un objectif de 30 milliards d'euros d'économies. Elle annonce une réforme d'ensemble de la fiscalité, le « Grand Soir fiscal », dont elle reparlera « dans quelques semaines ».", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "impots-entreprises", "intitule": "Contribution sur les gains de l'intelligence artificielle et de la robotisation", "detail": "Contribution sociale sur les gains issus de l'automatisation lorsqu'ils alimentent les dividendes, pour contribuer au financement des retraites, à la réduction des prélèvements sur le travail et à la reconversion professionnelle des salariés concernés, « sans pénaliser l'innovation ni l'investissement productif ».", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "retraites", "intitule": "Désindexation des pensions supérieures à 2 500 euros", "detail": "Désindexation des pensions de retraite supérieures à 2 500 euros par mois, « afin de préserver le pouvoir d'achat des retraités les plus modestes ».", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "travail-emploi", "intitule": "Augmenter les salaires nets de 250 euros par mois", "detail": "Hausse de 250 euros du salaire net mensuel jusqu'à 4 500 euros brut, grâce à une refonte du financement de la protection sociale : un basculement d'une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie, pour « moins taxer le travail et mieux taxer la richesse ».", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "travail-emploi", "intitule": "Plateformes, sous-traitance et participation", "detail": "Présomption de salariat pour les travailleurs des plateformes lorsqu'il existe un lien de subordination ; mêmes droits et protections pour les salariés de la sous-traitance que pour ceux des donneurs d'ordres ; ouverture du chantier d'un « pacte gaullien de Participation » (aux résultats, au capital et aux responsabilités).", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "pouvoir-achat", "intitule": "Une TICPE flottante sur les carburants", "detail": "Remettre en place une « TICPE flottante » (la taxe sur les carburants), « un outil souple qui suit les fluctuations » des prix. Elle reconnaît que « l'État y perdrait des rentrées fiscales » et veut préparer le temps long par le fret ferroviaire et « une vraie politique de production sur notre sol ».", "origine": "programme-2027", "date": "2026-09", "sources": ["npolony-carburants-2026-09-23"] },
+          { "sous_theme": "industrie-commerce", "intitule": "Un fonds souverain de 400 milliards d'euros", "detail": "Fonds souverain doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales ; loi de programmation industrielle et technologique sur sept filières stratégiques ; objectif d'un million d'emplois industriels directs. Le texte des 15 mesures cite 27 milliards d'euros par an pendant 15 ans et l'horizon 2040 ; le discours du 12 décembre cite 40 milliards d'euros par an pendant dix ans et l'horizon 2037.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12", "npolony-discours-2026-12-12"] },
+          { "sous_theme": "industrie-commerce", "intitule": "Priorité à la production française dans la commande publique", "detail": "Priorité à la production française, puis européenne, dans les achats publics de l'État, des collectivités et des établissements publics, pour offrir des débouchés durables aux entreprises qui produisent sur le territoire.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "industrie-commerce", "intitule": "Planification industrielle et contreparties aux aides publiques", "detail": "Juger chaque grande politique économique selon son effet sur les compétences et l'indépendance du pays ; « une véritable planification industrielle avec quelques priorités assumées » (énergie, nucléaire, électronique, médicaments, machine-outil, intelligence artificielle, agriculture, défense, transport) ; « pas un euro d'aide publique sans contrepartie productive ».", "origine": "programme-2027", "date": "2026-08", "sources": ["npolony-produire-2026-08-23"] },
+          { "sous_theme": "industrie-commerce", "intitule": "Réciprocité commerciale et taxe carbone aux frontières", "detail": "Instaurer « la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis ».", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "industrie-commerce", "intitule": "Banque publique, Commissariat au Plan et recherche", "detail": "Création d'une banque publique ouverte à tous les Français, sans frais de gestion, dont les fonds alimenteraient le fonds souverain ; séparation des banques de dépôt et des banques d'investissement ; effort national de recherche et développement porté à 3 % du PIB au cours du quinquennat ; Commissariat au Plan refait en « véritable instrument de planification stratégique ».", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] }
         ],
         "reponses": {
-          "cout-net-programme": { "non_communique": "2026-10-26" },
-          "objectif-deficit": { "non_communique": "2026-10-26" },
-          "economies-depenses": { "non_communique": "2026-10-26" },
-          "impot-revenu": { "non_communique": "2026-10-26" },
-          "impot-patrimoine": { "non_communique": "2026-10-26" },
-          "droits-succession": { "non_communique": "2026-10-26" },
-          "taux-is": { "non_communique": "2026-10-26" },
-          "impots-production": { "non_communique": "2026-10-26" },
-          "age-legal": { "non_communique": "2026-10-26" },
-          "duree-cotisation": { "non_communique": "2026-10-26" },
-          "financement-retraites": { "non_communique": "2026-10-26" },
-          "smic": { "non_communique": "2026-10-26", "precision": "Propose d'augmenter les salaires de 20 à 30 %, sans montant de SMIC précisé.", "sources": ["lcp-candidature-2026-10-14"] },
-          "duree-travail": { "non_communique": "2026-10-26" },
-          "assurance-chomage": { "non_communique": "2026-10-26" },
-          "prix-energie": { "non_communique": "2026-10-26" },
-          "encadrement-prix": { "non_communique": "2026-10-26" },
-          "libre-echange": { "non_communique": "2026-10-26", "precision": "Dénonce la mise en concurrence des agriculteurs avec des pays à faibles coûts et veut des clauses miroirs, sans position publiée sur les accords en cours.", "sources": ["pleinchamp-2026-10-14"] },
-          "reindustrialisation": { "valeur": "Priorité aux productions françaises dans la commande publique, suppression des aides aux entreprises non conditionnées à la production en France et « état d'urgence de la production ».", "origine": "declaration", "date": "2026-10", "sources": ["lcp-candidature-2026-10-14"] }
+          "cout-net-programme": { "non_communique": "2026-12-18", "precision": "Le programme « intégralement chiffré » est annoncé pour janvier 2027 ; aucun coût net n'est publié à ce stade.", "sources": ["npolony-mesures-2026-12"] },
+          "objectif-deficit": { "valeur": 3.0, "origine": "programme-2027", "date": "2026-12", "precision": "« Ramener le déficit public sous les 3 % du PIB d'ici 2032 », avec une balance commerciale à l'équilibre d'ici 2035.", "sources": ["npolony-mesures-2026-12", "npolony-discours-2026-12-12"] },
+          "economies-depenses": { "non_communique": "2026-12-18", "precision": "Annonce 30 milliards d'euros d'économies sur les niches fiscales et une « réforme en profondeur de l'État », sans montant d'économies de dépenses publiques.", "sources": ["npolony-mesures-2026-12"] },
+          "impot-revenu": { "valeur": "Refonte du barème", "origine": "declaration", "date": "2026-12-12", "precision": "« Amplifier la progressivité de l'impôt sur le revenu en ajoutant de nouvelles tranches ».", "sources": ["npolony-discours-2026-12-12"] },
+          "impot-patrimoine": { "valeur": "Autre", "origine": "programme-2027", "date": "2026-12", "precision": "Réforme de la fiscalité des très hauts patrimoines, « en préservant les actifs industriels et productifs », pour 5 milliards d'euros de recettes supplémentaires ; la forme de l'impôt n'est pas précisée.", "sources": ["npolony-mesures-2026-12"] },
+          "droits-succession": { "valeur": "Hausse", "origine": "programme-2027", "date": "2026-12", "precision": "Porte sur les héritages de plusieurs millions d'euros : « réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros », pour 5 milliards d'euros de recettes supplémentaires.", "sources": ["npolony-mesures-2026-12"] },
+          "taux-is": { "non_communique": "2026-12-18" },
+          "impots-production": { "non_communique": "2026-12-18", "precision": "Veut « moins taxer le travail et la production » par un basculement progressif des cotisations sociales vers une CSG à assiette élargie, sans position sur les impôts de production eux-mêmes.", "sources": ["npolony-mesures-2026-12"] },
+          "age-legal": { "non_communique": "2026-12-18" },
+          "duree-cotisation": { "non_communique": "2026-12-18" },
+          "financement-retraites": { "valeur": "Contribution sur les gains de l'intelligence artificielle et de la robotisation, qui « contribuera au financement de nos retraites », CSG à assiette élargie et désindexation des pensions supérieures à 2 500 euros par mois.", "origine": "programme-2027", "date": "2026-12", "precision": "La CSG « aura vocation, à terme, à financer l'ensemble de notre protection sociale ».", "sources": ["npolony-mesures-2026-12"] },
+          "smic": { "non_communique": "2026-12-18", "precision": "Propose d'augmenter de 250 euros le salaire net mensuel jusqu'à 4 500 euros brut, sans montant de SMIC précisé.", "sources": ["npolony-mesures-2026-12"] },
+          "duree-travail": { "non_communique": "2026-12-18" },
+          "assurance-chomage": { "non_communique": "2026-12-18" },
+          "prix-energie": { "valeur": "Une « TICPE flottante » : la taxe sur les carburants suit les fluctuations des prix pour les amortir à la pompe.", "origine": "programme-2027", "date": "2026-09", "precision": "Le 12 décembre 2026, elle veut aussi rendre à EDF « sa vocation de grand service public national monopolistique ».", "sources": ["npolony-carburants-2026-09-23", "npolony-discours-2026-12-12"] },
+          "encadrement-prix": { "non_communique": "2026-12-18" },
+          "libre-echange": { "non_communique": "2026-12-18", "precision": "Dénonce la mise en concurrence des agriculteurs avec des pays à faibles coûts (octobre 2026) et veut « la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales » (12 décembre 2026), sans position publiée sur les accords en cours.", "sources": ["pleinchamp-2026-10-14", "npolony-discours-2026-12-12"] },
+          "reindustrialisation": { "valeur": "Fonds souverain d'au moins 400 milliards d'euros alimenté par l'épargne des Français, loi de programmation industrielle sur sept filières stratégiques et priorité à la production française dans la commande publique.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] }
         }
       },
       "ecologie": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "energie", "intitule": "Relance du programme nucléaire", "detail": "« Je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion. » Elle veut rendre à EDF « sa vocation de grand service public national monopolistique » et lancer un programme industriel de navires marchands à propulsion nucléaire.", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "climat", "intitule": "Grand Plan Eau", "detail": "Rénovation des canalisations et des infrastructures contre le gaspillage, réutilisation des eaux usées traitées multipliée par dix d'ici 2030, protection renforcée des nappes phréatiques et des écosystèmes aquatiques ; plan d'urgence financé par l'État pour garantir l'accès à l'eau potable 24 heures sur 24 à tous les Français d'outre-mer d'ici 2032.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] }
+        ],
         "reponses": {
-          "nucleaire": { "non_communique": "2026-10-26" },
-          "renouvelables": { "non_communique": "2026-10-26" },
-          "neutralite-2050": { "non_communique": "2026-10-26" },
-          "thermique-2035": { "non_communique": "2026-10-26" }
+          "nucleaire": { "valeur": "Autre", "origine": "declaration", "date": "2026-12-12", "precision": "« Je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion » ; aucun nombre de réacteurs annoncé.", "sources": ["npolony-discours-2026-12-12"] },
+          "renouvelables": { "non_communique": "2026-12-18" },
+          "neutralite-2050": { "non_communique": "2026-12-18" },
+          "thermique-2035": { "non_communique": "2026-12-18" }
         }
       },
       "social": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "sante", "intitule": "20 000 médecins dans les déserts médicaux", "detail": "Service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension, pour déployer 10 000 généralistes et 10 000 spécialistes dans les territoires sous-dotés ; 4 000 places supplémentaires par an en médecine ; rémunération des internes revalorisée de 2 500 à 3 000 euros nets par mois, ainsi que celle des médecins généralistes.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "sante", "intitule": "Un médecin ou une équipe traitante sous six mois, 500 maisons de santé", "detail": "Garantir aux patients les plus fragiles « un médecin ou une équipe traitante sous 6 mois », créer ou labelliser 500 maisons de santé et agir « en redonnant de l'air à l'hôpital public » : mieux orienter les soins non urgents, fidéliser les soignants, supprimer la paperasse inutile.", "origine": "programme-2027", "date": "2026-11", "sources": ["npolony-medecin-2026-11-23"] },
+          { "sous_theme": "sante", "intitule": "Infirmières en pratique avancée, centres publics de santé, plan médicament", "detail": "Déployer des infirmières en pratique avancée sur tout le territoire ; développer les centres publics de santé, où les médecins pourraient exercer comme salariés ; lancer un grand plan « médicament » s'appuyant sur la Pharmacie centrale des armées, avec le rétablissement de l'EPRUS (établissement de préparation et de réponse aux urgences sanitaires).", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "education", "intitule": "Recréer les Écoles normales et augmenter la rémunération des enseignants", "detail": "Formation initiale et continue des professeurs aux méthodes pédagogiques efficaces, intégrée à leur service (objectif : 100 heures annuelles), dans des Écoles normales ; augmentation de leur rémunération de 20 % au moins, avec un effort particulier sur les milieux de carrière.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "education", "intitule": "Certifications nationales anonymes de la sixième à la terminale", "detail": "Certifications nationales anonymes des compétences fondamentales (lecture, écriture, calcul), dont les épreuves seraient conçues par un organisme public indépendant, présentées quand l'élève est prêt et autant de fois qu'il le souhaite ; tutorat ou groupes à effectifs réduits ; niveaux atteints servant de repères pour l'accès au supérieur.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "education", "intitule": "Adapter les places de formation aux besoins de la Nation", "detail": "Ne conserver dans les lycées professionnels que les formations qui insèrent vraiment, développer l'apprentissage sous statut scolaire, supprimer les voies technologiques du baccalauréat au profit de l'accès de tous les lycéens à leurs disciplines ; dans le supérieur, ouvrir en priorité des places pour les métiers les plus nécessaires, dans une loi de programmation à 15 ans.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "education", "intitule": "Priorité au primaire et au collège, loi de programmation sur dix ans", "detail": "Maîtrise de la lecture, de l'écriture, du calcul et des bases du raisonnement scientifique à la sortie du primaire ; méthodes évaluées (« l'enseignement explicite », « la méthode syllabique pour la lecture ») ; « une loi de programmation de l'école sur 10 ans » avec des moyens garantis et « un moratoire sur les fermetures d'écoles rurales ».", "origine": "programme-2027", "date": "2026-09", "sources": ["npolony-ecoliers-2026-09-04"] },
+          { "sous_theme": "logement", "intitule": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans", "detail": "Système national de points, inspiré du modèle néerlandais, pour fixer le loyer maximal selon les caractéristiques et la qualité du logement ; loyers plafonnés gelés pendant cinq ans, sauf amélioration du logement ; grand plan national pour accélérer la construction de logements neufs ; contrôle strict des locations de type Airbnb, mobilisation des bureaux vides, taxation importante des multipropriétaires en zone tendue.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "logement", "intitule": "Plus aucun enfant à la rue à la rentrée 2027", "detail": "Mobiliser l'État, les collectivités et les associations pour que « à la rentrée 2027, plus aucun enfant ne soit contraint de dormir dans la rue en France », avec un grand plan national de construction de logements, « notamment sociaux et familiaux ».", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "solidarite", "intitule": "Plan handicap : dix promesses présidentielles", "detail": "Dont une solution scolaire adaptée à chaque enfant handicapé, des AESH fonctionnaires, le cumul d'un salaire et d'une allocation pour le handicap, un congé handicap rémunéré de 16 semaines, le remboursement à 100 % des bilans de dépistage, un plan d'urgence pour installer des psychiatres dans les territoires qui en manquent, un Fonds national handicap de plusieurs centaines de millions d'euros pour l'accessibilité des communes, et un droit au répit financé pour les aidants familiaux.", "origine": "programme-2027", "date": "2026-12-01", "sources": ["npolony-handicap-2026-12-01"] },
+          { "sous_theme": "solidarite", "intitule": "Un droit opposable à une solution de garde dès six mois", "detail": "Nouveau droit national et opposable à une solution de garde pour chaque enfant dès l'âge de six mois ; 200 000 places d'accueil supplémentaires d'ici 2032, avec une priorité aux familles monoparentales.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] }
+        ],
         "reponses": {
-          "acces-soins": { "non_communique": "2026-10-26" },
-          "installation-medecins": { "non_communique": "2026-10-26" },
-          "mesure-ecole": { "non_communique": "2026-10-26" },
-          "remuneration-enseignants": { "non_communique": "2026-10-26" },
-          "encadrement-loyers": { "non_communique": "2026-10-26" },
-          "logements-sociaux": { "non_communique": "2026-10-26" },
-          "rsa": { "non_communique": "2026-10-26" }
+          "acces-soins": { "valeur": "Service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension (20 000 médecins dans les déserts médicaux), 4 000 places supplémentaires par an en médecine et 500 maisons de santé créées ou labellisées.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12", "npolony-medecin-2026-11-23"] },
+          "installation-medecins": { "valeur": "Obligation", "origine": "programme-2027", "date": "2026-12", "precision": "Service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension, dans les territoires sous-dotés.", "sources": ["npolony-mesures-2026-12"] },
+          "mesure-ecole": { "valeur": "Recréer les Écoles normales (100 heures de formation par an dans le service des enseignants) et instaurer des certifications nationales anonymes de la sixième à la terminale.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          "remuneration-enseignants": { "valeur": "Augmentation de 20 % au moins, avec un effort particulier sur les milieux de carrière.", "origine": "programme-2027", "date": "2026-12", "precision": "Le 12 décembre 2026, elle parle d'une revalorisation « de 20 à 30 % pendant mon quinquennat ».", "sources": ["npolony-mesures-2026-12", "npolony-discours-2026-12-12"] },
+          "encadrement-loyers": { "valeur": "Généralisation", "origine": "programme-2027", "date": "2026-12", "precision": "Système national de points, inspiré du modèle néerlandais, fixant le loyer maximal ; loyers plafonnés gelés pendant cinq ans, sauf amélioration du logement.", "sources": ["npolony-mesures-2026-12"] },
+          "logements-sociaux": { "non_communique": "2026-12-18", "precision": "Annonce un grand plan national de construction de logements, « notamment sociaux et familiaux », sans objectif chiffré.", "sources": ["npolony-discours-2026-12-12"] },
+          "rsa": { "non_communique": "2026-12-18" }
         }
       },
       "securite": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "justice", "intitule": "Prison immédiate dès la première condamnation pour violence ou narcotrafic", "detail": "Peines planchers de prison ferme, courtes, immédiates et incompressibles dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "justice", "intitule": "Lutte contre la pédocriminalité et l'inceste", "detail": "Viols et agressions sexuelles sur mineurs rendus imprescriptibles ; ordonnance de sûreté de l'enfant pour protéger les enfants en danger dans les vingt-quatre heures ; interdiction de travailler au contact d'enfants pour toute personne condamnée pour violences sexuelles sur mineurs ; contrôle systématique des antécédents judiciaires des professionnels et bénévoles ; doublement des unités d'accueil pédiatrique de l'enfance en danger ; soins psychotraumatiques et avocat spécialisé gratuits pour chaque enfant victime.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] }
+        ],
         "reponses": {
-          "effectifs-forces-ordre": { "non_communique": "2026-10-26" },
-          "places-prison": { "non_communique": "2026-10-26" },
-          "peines-minimales": { "non_communique": "2026-10-26" },
-          "justice-mineurs": { "non_communique": "2026-10-26" },
-          "cannabis": { "non_communique": "2026-10-26" }
+          "effectifs-forces-ordre": { "non_communique": "2026-12-18" },
+          "places-prison": { "non_communique": "2026-12-18" },
+          "peines-minimales": { "valeur": "Pour", "origine": "programme-2027", "date": "2026-12", "precision": "Peines planchers de prison ferme dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.", "sources": ["npolony-mesures-2026-12"] },
+          "justice-mineurs": { "non_communique": "2026-12-18" },
+          "cannabis": { "non_communique": "2026-12-18" }
         }
       },
       "immigration": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "immigration-legale", "intitule": "Un Grand Plan immigration", "detail": "Plan « inspiré de la méthode danoise » : regroupement familial conditionné à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts ; externalisation des demandes d'asile ; immigration étudiante adaptée aux besoins économiques et stratégiques de la Nation ; délit de séjour irrégulier rétabli ; visas et aide publique au développement conditionnés à la coopération des pays d'origine dans l'exécution des OQTF ; renégociation des accords de Schengen ; lutte contre la constitution de ghettos urbains.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] }
+        ],
         "reponses": {
-          "titres-sejour": { "non_communique": "2026-10-26" },
-          "regularisations": { "non_communique": "2026-10-26" },
-          "demandes-asile": { "non_communique": "2026-10-26" },
-          "droit-du-sol": { "non_communique": "2026-10-26" },
-          "ame": { "non_communique": "2026-10-26" },
-          "priorite-nationale": { "non_communique": "2026-10-26" },
-          "referendum-immigration": { "non_communique": "2026-10-26" }
+          "titres-sejour": { "non_communique": "2026-12-18", "precision": "Annonce un Grand Plan immigration pour « maîtriser les flux migratoires » et adapter l'immigration étudiante aux besoins économiques et stratégiques de la Nation, sans objectif chiffré.", "sources": ["npolony-mesures-2026-12"] },
+          "regularisations": { "non_communique": "2026-12-18", "precision": "Prévoit de rétablir le délit de séjour irrégulier ; pas de position publiée sur les régularisations.", "sources": ["npolony-mesures-2026-12"] },
+          "demandes-asile": { "valeur": "Externalisation des demandes d'asile, dans un Grand Plan immigration inspiré de la méthode danoise.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          "droit-du-sol": { "non_communique": "2026-12-18" },
+          "ame": { "non_communique": "2026-12-18" },
+          "priorite-nationale": { "non_communique": "2026-12-18", "precision": "Emploie l'expression « priorité nationale dans la production et les achats » pour l'économie ; pas de position publiée sur la réserve de prestations, d'emplois ou de logements sociaux aux Français.", "sources": ["npolony-produire-2026-08-23"] },
+          "referendum-immigration": { "non_communique": "2026-12-18" }
         }
       },
       "institutions": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "democratie", "intitule": "Instaurer le référendum d'initiative citoyenne", "detail": "Inspiré du modèle suisse : un million de signatures en dix-huit mois pour proposer une modification de la Constitution, 500 000 signatures en un an pour proposer une loi, 500 000 signatures en cent jours pour demander l'abrogation d'une loi nouvellement votée. Les lois budgétaires sont exclues du dispositif.", "origine": "programme-2027", "date": "2026-12", "sources": ["npolony-mesures-2026-12"] },
+          { "sous_theme": "democratie", "intitule": "Lutte contre la corruption et les conflits d'intérêts", "detail": "Lutter contre la corruption et les conflits d'intérêts, encadrer strictement le pantouflage et protéger les lanceurs d'alerte.", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] }
+        ],
         "reponses": {
-          "mode-scrutin": { "non_communique": "2026-10-26" },
-          "ric": { "non_communique": "2026-10-26" },
-          "constitution": { "non_communique": "2026-10-26" },
-          "mandat-presidentiel": { "non_communique": "2026-10-26" }
+          "mode-scrutin": { "non_communique": "2026-12-18" },
+          "ric": { "valeur": "Pour", "origine": "programme-2027", "date": "2026-12", "precision": "Un million de signatures en dix-huit mois pour proposer une modification de la Constitution, 500 000 signatures en un an pour proposer une loi, 500 000 en cent jours pour demander l'abrogation d'une loi nouvellement votée ; lois budgétaires exclues.", "sources": ["npolony-mesures-2026-12"] },
+          "constitution": { "non_communique": "2026-12-18", "precision": "Pas de position publiée sur une nouvelle Constitution ; le référendum d'initiative citoyenne permettrait de proposer une modification de la Constitution avec un million de signatures.", "sources": ["npolony-mesures-2026-12"] },
+          "mandat-presidentiel": { "non_communique": "2026-12-18" }
         }
       },
       "international": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "europe", "intitule": "Une vision française de la politique monétaire", "detail": "« Il ne s'agit surtout pas de sortir de l'euro. » Le président devrait considérer la politique monétaire comme un sujet stratégique, obtenir un mandat clair pour construire des majorités avec les pays qui partagent les préoccupations de la France et demander à la Banque de France de porter « une véritable vision française au sein de la Banque centrale européenne, dans le respect des traités ».", "origine": "programme-2027", "date": "2026-07", "sources": ["npolony-monnaie-2026-07-04"] },
+          { "sous_theme": "europe", "intitule": "Recettes douanières et ressources propres de l'Union", "detail": "Exiger une réforme de la décision européenne sur les ressources propres : 90 % de la part nationale des recettes douanières reviendraient au pays de destination finale des marchandises et 10 % resteraient au pays d'entrée pour couvrir les frais portuaires.", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] },
+          { "sous_theme": "diplomatie", "intitule": "Indépendance diplomatique", "detail": "Renouer avec « la tradition française d'indépendance diplomatique, de dialogue entre les nations et de recherche de la paix », dans « une vision gaullienne de la nation ».", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] }
+        ],
         "reponses": {
-          "relation-ue": { "non_communique": "2026-10-26", "precision": "Reproche au gouvernement de « fantasmer » sur l'unité européenne au risque de sacrifier des intérêts français, sans proposition publiée sur les traités.", "sources": ["euronews-2026-10-14"] },
-          "euro": { "non_communique": "2026-10-26" },
-          "budget-defense": { "non_communique": "2026-10-26" },
-          "otan": { "non_communique": "2026-10-26" },
-          "service-national": { "non_communique": "2026-10-26" },
-          "ukraine": { "non_communique": "2026-10-26" },
-          "proche-orient": { "non_communique": "2026-10-26" }
+          "relation-ue": { "non_communique": "2026-12-18", "precision": "Veut que la Banque de France porte « une véritable vision française au sein de la Banque centrale européenne, dans le respect des traités », prévoit une renégociation des accords de Schengen et une réforme des ressources propres de l'Union, sans proposition publiée sur les traités.", "sources": ["npolony-monnaie-2026-07-04", "npolony-mesures-2026-12", "npolony-discours-2026-12-12"] },
+          "euro": { "valeur": "Rester dans l'euro", "origine": "programme-2027", "date": "2026-07", "precision": "« Il ne s'agit surtout pas de sortir de l'euro. »", "sources": ["npolony-monnaie-2026-07-04"] },
+          "budget-defense": { "non_communique": "2026-12-18" },
+          "otan": { "non_communique": "2026-12-18" },
+          "service-national": { "non_communique": "2026-12-18" },
+          "ukraine": { "non_communique": "2026-12-18" },
+          "proche-orient": { "non_communique": "2026-12-18" }
         }
       },
       "agriculture": {
         "mesures": [
-          { "sous_theme": "agriculture", "intitule": "Souveraineté alimentaire et clauses miroirs", "detail": "Refuser la renationalisation de la PAC, une « ligne rouge » ; appliquer aux produits importés les normes environnementales françaises plutôt que les assouplir, par des clauses miroirs, une traçabilité obligatoire dans les plats préparés et des contrôles aux frontières ; plan de soutien aux revenus et rapport de force avec les centrales d'achat ; planification publique de la gestion de l'eau.", "origine": "declaration", "date": "2026-10", "sources": ["pleinchamp-2026-10-14"] }
+          { "sous_theme": "agriculture", "intitule": "Souveraineté alimentaire et clauses miroirs", "detail": "Refuser la renationalisation de la PAC, une « ligne rouge » ; appliquer aux produits importés les normes environnementales françaises plutôt que les assouplir, par des clauses miroirs, une traçabilité obligatoire dans les plats préparés et des contrôles aux frontières ; plan de soutien aux revenus et rapport de force avec les centrales d'achat ; planification publique de la gestion de l'eau.", "origine": "declaration", "date": "2026-10", "sources": ["pleinchamp-2026-10-14"] },
+          { "sous_theme": "agriculture", "intitule": "Revenu agricole minimum garanti, simplification et achat français", "detail": "Loi sur un revenu agricole minimum garanti : « Aucun agriculteur travaillant à temps plein ne doit gagner moins que le SMIC » ; une partie des aides de la PAC « pourrait être réorientée vers un complément de revenu ciblé sur les exploitations familiales et les petites et moyennes fermes ». Un « choc de simplification agricole » : « lorsqu'une nouvelle norme est créée, deux anciennes doivent disparaître ». Un « Buy French Act » alimentaire pour les cantines publiques, hôpitaux, casernes, administrations, prisons et universités. Un plan « transformer sur place » pour les outre-mer.", "origine": "programme-2027", "date": "2026-05", "sources": ["npolony-paysans-2026-05-30"] },
+          { "sous_theme": "agriculture", "intitule": "Un plan décennal pour la souveraineté agricole et alimentaire", "detail": "« Un plan décennal de reconstruction de notre souveraineté agricole et alimentaire » : rééquilibrer les rapports de force entre producteurs, transformateurs et distributeurs, examiner la formation des prix et les marges, imposer la réciprocité des normes pour les produits agricoles importés, donner la priorité aux productions françaises dans la restauration collective publique, faciliter la transmission des exploitations et l'installation des jeunes agriculteurs, investir dans les industries agroalimentaires.", "origine": "declaration", "date": "2026-12-12", "sources": ["npolony-discours-2026-12-12"] }
         ],
         "reponses": {
-          "revenu-agricole": { "valeur": "Plan de soutien aux revenus et rapport de force avec les grandes centrales d'achat, les lois Egalim étant jugées insuffisantes.", "origine": "declaration", "date": "2026-10", "sources": ["pleinchamp-2026-10-14"] },
+          "revenu-agricole": { "valeur": "Loi sur un revenu agricole minimum garanti : « Aucun agriculteur travaillant à temps plein ne doit gagner moins que le SMIC ».", "origine": "programme-2027", "date": "2026-05", "precision": "Le 12 décembre 2026, elle ajoute vouloir « rééquilibrer les rapports de force entre producteurs, transformateurs et distributeurs ».", "sources": ["npolony-paysans-2026-05-30", "npolony-discours-2026-12-12"] },
           "pesticides": { "valeur": "Inchangées", "origine": "declaration", "date": "2026-10", "precision": "Ne pas assouplir les normes environnementales, mais les appliquer aux produits importés.", "sources": ["pleinchamp-2026-10-14"] },
-          "pac": { "valeur": "S'opposer à la renationalisation de la PAC, une « ligne rouge », et défendre plus fermement les intérêts français à Bruxelles.", "origine": "declaration", "date": "2026-10", "sources": ["pleinchamp-2026-10-14"] }
+          "pac": { "valeur": "S'opposer à la renationalisation de la PAC, une « ligne rouge », et défendre plus fermement les intérêts français à Bruxelles.", "origine": "declaration", "date": "2026-10", "precision": "Une partie des aides de la PAC « pourrait être réorientée vers un complément de revenu ciblé sur les exploitations familiales et les petites et moyennes fermes » (page « Paysans » de son projet).", "sources": ["pleinchamp-2026-10-14", "npolony-paysans-2026-05-30"] }
         }
       }
     }
   },
   "sources": {
-    "lcp-candidature-2026-10-14": { "titre": "Natacha Polony annonce sa candidature à l'élection présidentielle", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-10-14", "consulte": "2026-10-26", "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808", "type": "presse" },
+    "lcp-candidature-2026-10-14": { "titre": "Natacha Polony annonce sa candidature à l'élection présidentielle", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-10-14", "consulte": "2026-12-18", "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808", "type": "presse" },
     "euronews-2026-10-14": { "titre": "France : Natacha Polony officialise sa candidature à la présidentielle", "editeur": "Euronews", "auteur": "Alexander Kazakevich et Jean-Philippe Liabot", "date": "2026-10-14", "consulte": "2026-10-26", "url": "https://fr.euronews.com/2026/10/14/france-natacha-polony-officialise-sa-candidature-a-la-presidentielle", "type": "presse" },
-    "afp-candidature-2026-10-14": { "titre": "L'essayiste Natacha Polony se lance dans la course à l'Elysée", "editeur": "La Gazette France (AFP)", "date": "2026-10-14", "consulte": "2026-10-26", "url": "https://www.lagazettefrance.fr/article/l-essayiste-natacha-polony-se-lance-dans-la-course-a-l-elysee", "type": "presse" },
-    "pleinchamp-2026-10-14": { "titre": "Natacha Polony candidate à l'Élysée avec l'agriculture comme champ de bataille", "editeur": "Pleinchamp", "auteur": "Louise Delaroa", "date": "2026-10-14", "consulte": "2026-10-26", "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille", "type": "presse" },
-    "ce-nuances-2026-02-27": { "titre": "Décision n° 512694 sur la circulaire relative aux nuances politiques des élections municipales de 2026", "editeur": "Conseil d'État", "date": "2026-02-27", "consulte": "2026-10-26", "url": "https://conseil-etat.fr/Media/actualites/documents/2026/fevrier-2026/512694.pdf", "type": "justice" }
+    "afp-candidature-2026-10-14": { "titre": "L'essayiste Natacha Polony se lance dans la course à l'Elysée", "editeur": "La Gazette France (AFP)", "date": "2026-10-14", "consulte": "2026-12-18", "url": "https://www.lagazettefrance.fr/article/l-essayiste-natacha-polony-se-lance-dans-la-course-a-l-elysee", "type": "presse" },
+    "pleinchamp-2026-10-14": { "titre": "Natacha Polony candidate à l'Élysée avec l'agriculture comme champ de bataille", "editeur": "Pleinchamp", "auteur": "Louise Delaroa", "date": "2026-10-14", "consulte": "2026-12-18", "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille", "type": "presse" },
+    "ce-nuances-2026-02-27": { "titre": "Décision n° 512694 sur la circulaire relative aux nuances politiques des élections municipales de 2026", "editeur": "Conseil d'État", "date": "2026-02-27", "consulte": "2026-10-26", "url": "https://conseil-etat.fr/Media/actualites/documents/2026/fevrier-2026/512694.pdf", "type": "justice" },
+    "npolony-projet-2026-12": { "titre": "Le projet « Nous sommes la France »", "editeur": "Natacha Polony 2027 (site de campagne)", "date": null, "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet", "type": "parti" },
+    "npolony-mesures-2026-12": { "titre": "15 mesures pour changer la France", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": null, "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/mesures", "type": "parti" },
+    "npolony-discours-2026-12-12": { "titre": "Discours de Natacha Polony, premier meeting, 12 décembre 2026", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-12-12", "consulte": "2026-12-18", "url": "https://www.npolony.fr/discours/premier-meeting", "type": "parti" },
+    "npolony-campagne-2026-12": { "titre": "La campagne en mouvement", "editeur": "Natacha Polony 2027 (site de campagne)", "date": null, "consulte": "2026-12-18", "url": "https://www.npolony.fr/actualites", "type": "parti" },
+    "npolony-handicap-2026-12-01": { "titre": "Handicap : une France qui n'oublie personne (version 4)", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-12-01", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/handicap", "type": "parti" },
+    "npolony-medecin-2026-11-23": { "titre": "Arrêter de laisser chaque patient chercher seul sa solution", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-11-23", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/medecin", "type": "parti" },
+    "npolony-carburants-2026-09-23": { "titre": "Une taxe flottante sur les carburants", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-09-23", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/carburants", "type": "parti" },
+    "npolony-monnaie-2026-07-04": { "titre": "Une France qui retrouve sa place à la table", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-07-04", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/monnaie", "type": "parti" },
+    "npolony-paysans-2026-05-30": { "titre": "Sans paysan, il y a moins de France", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-05-30", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/paysans", "type": "parti" },
+    "npolony-produire-2026-08-23": { "titre": "La France doit recommencer à produire", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-08-23", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/produire", "type": "parti" },
+    "npolony-ecoliers-2026-09-04": { "titre": "Ton avenir n'est pas écrit à ta naissance", "editeur": "Natacha Polony 2027 (site de campagne)", "auteur": "Natacha Polony", "date": "2026-09-04", "consulte": "2026-12-18", "url": "https://www.npolony.fr/projet/ecoliers", "type": "parti" },
+    "fi-meeting-polony-2026-12-12": { "titre": "Présidentielle 2027 : « Je suis la candidate de cette civilisation à la française », lance Natacha Polony lors de son premier meeting de campagne", "editeur": "franceinfo", "auteur": "Fabien Jannic-Cherbonnel, Pierre Godon", "date": "2026-12-12", "consulte": "2026-12-18", "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html", "type": "presse" },
+    "odoxa-2026-12": { "titre": "Baromètre politique, vague de décembre 2026 (terrain du 9 au 10 décembre 2026)", "editeur": "Odoxa avec Mascaret pour Public Sénat, la presse régionale et Le Nouvel Obs", "date": "2026-12-15", "consulte": "2026-12-17", "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Barometre-Politique-Odoxa-Decembre-2026.pdf", "type": "sondage" },
+    "elabe-observatoire-2026-12": { "titre": "L'Observatoire politique, décembre 2026 (terrain du 1er au 2 décembre 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-12-17", "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/", "type": "sondage" }
   }
 }
