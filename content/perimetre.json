@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18",
+  "maj": "2026-12-21",
   "regle": "Fiche si la personne a formellement déclaré sa candidature (ou a été désignée par son parti) ET a été testée dans au moins un sondage de premier tour réalisé dans les 60 derniers jours, dont la notice est publiée par la Commission des sondages.",
   "fenetre_sondages_jours": 60,
   "scrutin": {
@@ -15,7 +15,7 @@
       "statut": "declare",
       "precision": "Candidate pour la quatrième fois ; candidature annoncée en décembre 2025.",
       "sources_candidature": ["f3-arthaud-2026-10-21"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "asselineau",
@@ -33,7 +33,7 @@
       "statut": "declare",
       "precision": "Candidature officialisée le 22 mai 2026.",
       "sources_candidature": ["lcp-attal-2026-05-22"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "bouamrane",
@@ -51,7 +51,7 @@
       "statut": "declare",
       "precision": "Candidature déclarée le 20 novembre 2026 lors d'une conférence de presse à Paris ; il annonçait le 23 octobre avoir dépassé 300 des 500 parrainages nécessaires.",
       "sources_candidature": ["lcp-villepin-2026-11-20", "lcp-villepin-2026-10-23"],
-      "sources_sondage": ["cds-10430-elabe", "cds-10414-harris"]
+      "sources_sondage": ["cds-10434-ifop", "cds-10414-harris"]
     },
     {
       "id": "dupont-aignan",
@@ -60,7 +60,7 @@
       "statut": "declare",
       "precision": "Candidat à une quatrième élection présidentielle.",
       "sources_candidature": ["ps-candidats-2026-10-14"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "glucksmann",
@@ -69,7 +69,7 @@
       "statut": "investi",
       "precision": "Désigné par la primaire sociale-démocrate du 11 octobre 2026, avec 66,17 % des suffrages exprimés.",
       "sources_candidature": ["lcp-primaire-2026-10-11"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "le-pen",
@@ -78,7 +78,7 @@
       "statut": "declare",
       "precision": "Candidature confirmée après l'arrêt de la cour d'appel de Paris du 7 juillet 2026.",
       "sources_candidature": ["ps-candidats-2026-10-14", "ps-lepen-appel-2026-07-07"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "lisnard",
@@ -87,7 +87,7 @@
       "statut": "declare",
       "precision": "Candidat après avoir quitté Les Républicains.",
       "sources_candidature": ["ps-candidats-2026-10-14"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "melenchon",
@@ -96,7 +96,7 @@
       "statut": "declare",
       "precision": "Candidat pour la quatrième fois.",
       "sources_candidature": ["ps-candidats-2026-10-14"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "philippe",
@@ -105,7 +105,7 @@
       "statut": "declare",
       "precision": "Candidature annoncée le 3 septembre 2024 dans Le Point.",
       "sources_candidature": ["f3-philippe-2024-09-03"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "polony",
@@ -114,7 +114,7 @@
       "statut": "declare",
       "precision": "Candidature déclarée le 14 octobre 2026 sur France Inter.",
       "sources_candidature": ["ps-candidats-2026-10-14"],
-      "sources_sondage": ["cds-10405-ifop"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "retailleau",
@@ -123,7 +123,7 @@
       "statut": "investi",
       "precision": "Désigné candidat par les militants LR en avril 2026.",
       "sources_candidature": ["ps-candidats-2026-10-14"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "riner",
@@ -132,7 +132,7 @@
       "statut": "declare",
       "precision": "Candidature annoncée le 9 novembre 2026 dans Le Parisien et sur les réseaux sociaux, sans parti.",
       "sources_candidature": ["lcp-riner-2026-11-09"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "roussel",
@@ -141,7 +141,7 @@
       "statut": "declare",
       "precision": "Candidature annoncée le 6 septembre 2026.",
       "sources_candidature": ["ps-candidats-2026-10-14"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     },
     {
       "id": "ruffin",
@@ -159,7 +159,7 @@
       "statut": "retire",
       "precision": "Investie par Les Écologistes ; a retiré sa candidature le 13 décembre 2026, après l'approbation par les adhérents (67 %) de l'accord avec LFI, au profit de Jean-Luc Mélenchon. Sa fiche reste consultable en archive.",
       "sources_candidature": ["ps-ecologistes-2026-09-21", "lcp-tondelier-lfi-2026-11-30", "lcp-eco-vote-2026-12-13", "ps-eco-vote-2026-12-13"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10436-yougov"]
     },
     {
       "id": "zemmour",
@@ -168,7 +168,7 @@
       "statut": "declare",
       "precision": "Candidature annoncée le 17 septembre 2026, officialisée le 10 novembre 2026 au journal de 20 heures de TF1.",
       "sources_candidature": ["ps-candidats-2026-10-14", "fi-candidature-2026-11-10", "ici-candidature-2026-11-10"],
-      "sources_sondage": ["cds-10430-elabe"]
+      "sources_sondage": ["cds-10434-ifop"]
     }
   ],
   "testes_sans_fiche": [
@@ -250,9 +250,9 @@
     "cds-10384-ifop": {"titre": "Notice n° 10384 - Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (terrain du 13 au 16 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-18", "consulte": "2026-11-23", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf", "type": "sondage", "auteur": null},
     "cds-10400-opinionway": {"titre": "Notice n° 10400 - OpinionWay pour CNews (terrain du 25 au 26 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-11-26", "consulte": "2026-11-30", "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", "type": "sondage", "auteur": null},
     "lcp-villepin-2026-11-20": {"titre": "Présidentielle 2027: Dominique de Villepin officiellement candidat à l'Élysée", "editeur": "LCP", "auteur": "Anne-Charlotte Dusseaulx", "date": "2026-11-20", "consulte": "2026-12-07", "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372", "type": "presse"},
-    "cds-10405-ifop": {"titre": "Notice n° 10405 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 27 au 30 novembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-01", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf", "type": "sondage", "auteur": null},
     "lcp-tondelier-lfi-2026-11-30": {"titre": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon", "editeur": "LCP", "auteur": null, "date": "2026-11-30", "consulte": "2026-12-07", "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean", "type": "presse"},
     "cds-10414-harris": {"titre": "Notice n° 10414 - Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 2 au 3 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-06", "consulte": "2026-12-07", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", "type": "sondage", "auteur": null},
-    "cds-10430-elabe": {"titre": "Notice n° 10430 - Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-12", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", "type": "sondage"}
+    "cds-10434-ifop": { "titre": "Notice n° 10434 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 14 au 16 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-16", "consulte": "2026-12-21", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf", "type": "sondage" },
+    "cds-10436-yougov": { "titre": "Notice n° 10436 - YouGov pour Le HuffPost (terrain du 9 au 15 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-17", "consulte": "2026-12-21", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf", "type": "sondage" }
   }
 }

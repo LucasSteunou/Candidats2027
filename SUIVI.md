@@ -2,12 +2,14 @@
 
 Tenu à jour par la passe hebdomadaire (`/maj-hebdo`) et par chaque mise à jour de fiche (`/maj-fiche`).
 
-Dernière veille : 2026-12-19 (reprise de toutes les fiches du 16 au 19 décembre, sites de campagne et de partis compris). Veille précédente : 2026-12-14 (passe hebdomadaire).
+Dernière veille : 2026-12-21 (passe hebdomadaire : une recherche web par candidat ou groupe de candidats, sans consulter les sites de partis ; veille partielle). Veille précédente : 2026-12-19 (reprise de toutes les fiches du 16 au 19 décembre, sites de campagne et de partis compris).
 
 ## Échéances connues
 
 - 2027-01-31 · toutes · les dates du scrutin (18 avril et 2 mai) peuvent passer aux 11 et 25 avril. Retailleau a saisi le Conseil constitutionnel le 4 décembre ; le ministre de l'Intérieur a consulté les partis le 15 décembre et annonce une décision « fin janvier ou tout début février » ([FranceMag](https://www.francemag.fr/article/4429/presidentielle-2027-laurent-nunez-recoit-partis-dates-scrutin)). Si les dates changent, mettre à jour `perimetre.json` (`scrutin`), `METHODOLOGIE.md` et le décompte de l'accueil.
 - 2027-01 · glucksmann, polony · programme complet ou chiffrage annoncé pour janvier 2027 : reprendre les deux fiches à la publication.
+- 2026-12-25 · attal · « jusqu'à Noël pour décider » de la primaire de la droite et du centre, rendez-vous donné en janvier ([LCP](https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne)) ; aucune décision à reprendre tant qu'une primaire n'est pas actée.
+- 2027-03-12 · toutes · fin annoncée de la période de recueil des parrainages, selon [Public Sénat](https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il) (date à confirmer auprès du Conseil constitutionnel).
 - 2027-01-24 · philippe · réunion publique à Arras ; le « volume 2 » du programme est annoncé d'ici début 2027.
 - 2027-01-25 · asselineau · dernier sondage qui le teste : Cluster17, terrain clos le 26 novembre. Sans nouveau test d'ici là, il sort de la fenêtre de 60 jours du périmètre.
 - 2027-03-04 · le-pen · audience de la Cour de cassation sur le pourvoi au fond ; le 16 décembre, la Cour a refusé de transmettre les QPC au Conseil constitutionnel ([ICI](https://www.ici.fr/infos/faits-divers-justice/marine-le-pen-la-cour-de-cassation-refuse-de-transmettre-sa-qpc-son-pourvoi-examine-le-4-mars-7258090)). Arrêt attendu environ quatre semaines après, avant le premier tour. La fiche est à jour ; la reprendre à l'arrêt.
@@ -18,6 +20,8 @@ Dernière veille : 2026-12-19 (reprise de toutes les fiches du 16 au 19 décembr
 - philippe · le plan de redressement des finances publiques annoncé le 18 novembre « dans quelques jours » et le « volume 2 » du programme restent introuvables au 17 décembre ([LCP](https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa)) : à leur publication, reprendre `cout-net-programme` et `economies-depenses`.
 - riner · programme d'« à peu près 500 mesures » annoncé, non publié.
 - asselineau · programme 2027 non publié (réponses tirées du programme 2022 et de ses déclarations de 2026) ; date du procès inconnue.
+- riner · lettre aux Français du 15 décembre (dette, voix de la France en Europe et dans le monde ; programme dit « prêt » par son entourage, non publié), rapportée par [La Nouvelle Tribune](https://lanouvelletribune.info/2026/12/presidentielle-2027-teddy-riner-expose-ses-priorites-dans-une-lettre-adressee-aux-francais/) : source unique et de qualité à vérifier ; retrouver la lettre sur le site de campagne avant `/maj-fiche riner`.
+- polony · 15 mesures annoncées au meeting du 13 décembre (rapportées par [Stéphane Larue](https://stephanelarue.com/natacha-polony-revendique-1-300-personnes-a-paris-et-devoile-ses-15-mesures/), source à recouper) et financement de la hausse de 250 € nets par la CSG ([Économie Matin](https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg)) : vérifier si la fiche (maj 18 décembre) les reprend ; le programme chiffré reste annoncé pour janvier.
 
 Créées le 2026-12-18 : villepin (candidature du 20 novembre, 25/55) et asselineau (candidat de l'UPR, testé en novembre, 27/55).
 
@@ -52,6 +56,9 @@ Programme absent ou partiel ; le nombre indique les questions clés renseignées
 
 ## Points à vérifier
 
+- sondages · passe du 21 décembre : deux notices d'intentions de vote ajoutées : Ifop-Fiducial n° 10434 pour LCI, Le Figaro et Sud Radio (14-16 décembre, 4 hypothèses, « résultats publiés » ; Arthaud « - » dans deux hypothèses : non saisie) et YouGov n° 10436 pour Le HuffPost (9-15 décembre, 6 hypothèses, colonne « pondérés » ; totaux de 99 à 101 en raison des arrondis). Totaux de 100 pour l'Ifop. Non ajoutée : Odoxa n° 10419 (notice sans résultats). La notice n° 10433 (OpinionWay) était déjà saisie ; les notices n° 10435, 10438, 10439 et autres ne portent pas sur des intentions de vote au premier tour. Périmètre : source sondage de chaque candidature passée à la notice n° 10434 (n° 10436 pour Tondelier, archivée, testée par YouGov seulement ; Asselineau reste sur la n° 10404, sa fenêtre de 60 jours court jusqu'au 25 janvier ; Bouamrane et Ruffin inchangés). Aucune fiche créée ni supprimée ; aucune nouvelle personne testée.
+- liens · vérification du 21 décembre : 484 liens sur 495 répondent. Les 11 échecs sont des 403 de robots (`blog.landot-avocats.net`, `reporterre.net` 3 pages), des réponses 202 (`europarl.europa.eu`, 5 fiches de députés) ou des délais dépassés (`banquedesterritoires.fr`, 2 pages), sans changement d'adresse constaté ; aucun lien corrigé. À rouvrir dans un navigateur.
+- veille · passe du 21 décembre (une recherche par candidat ou groupe, résultats parfois issus de sites d'agrégation peu fiables, non repris). Rien de nouveau trouvé pour le-pen, philippe, melenchon, retailleau, zemmour, roussel, villepin, glucksmann (200 milliards déjà dans la fiche), lisnard (« L'Heure de vérité » du 13 décembre, fiche reprise le 17), dupont-aignan, arthaud, asselineau. Voir fiches à reprendre pour riner et polony.
 - zemmour · signalement à l'Arcom du 3 novembre non repris (une seule source).
 - villepin · Clearstream : l'absence d'appel n'est confirmée que par le cabinet Kohen Avocats (attribué dans le texte) ; chercher une source de presse.
 - asselineau · la nuance « divers » du ministère n'est connue que par RCF ; chercher le document officiel.

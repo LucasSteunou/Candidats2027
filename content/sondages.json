@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16",
+  "maj": "2026-12-21",
   "note": "Intentions de vote au premier tour, en % des suffrages exprimés, telles que publiées par l'institut (YouGov : colonne « pondérés »). Toutes les hypothèses testées sont reprises. Un score publié « <1 % » est affiché tel quel et compte pour 0,5 point dans les moyennes.",
   "noms": {
     "arthaud": "Nathalie Arthaud",
@@ -435,6 +435,36 @@
         { "nom": "Hypothèse unique", "scores": { "arthaud": "<1", "melenchon": 19, "roussel": 1, "glucksmann": 12, "villepin": 2, "attal": 2, "philippe": 7, "riner": 1, "retailleau": 3, "lisnard": 18, "dupont-aignan": 1, "zemmour": 2, "le-pen": 32 } }
       ],
       "sources": ["cds-10433-opinionway"]
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institut": "YouGov",
+      "commanditaires": ["Le HuffPost"],
+      "terrain": ["2026-12-09", "2026-12-15"],
+      "echantillon": "1 045 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 135 personnes",
+      "hypotheses": [
+        { "nom": "Hypothèse 1 : G. Attal, É. Philippe, B. Retailleau et D. Lisnard", "scores": { "arthaud": 2, "melenchon": 15, "roussel": 3, "tondelier": 2, "glucksmann": 12, "attal": 4, "philippe": 5, "villepin": 2, "retailleau": 4, "lisnard": 15, "dupont-aignan": 3, "le-pen": 31, "zemmour": 3 } },
+        { "nom": "Hypothèse 2 : G. Attal et D. Lisnard", "scores": { "arthaud": 1, "melenchon": 15, "roussel": 3, "tondelier": 3, "glucksmann": 12, "attal": 5, "villepin": 3, "lisnard": 18, "dupont-aignan": 2, "le-pen": 34, "zemmour": 4 } },
+        { "nom": "Hypothèse 3 : É. Philippe et D. Lisnard", "scores": { "arthaud": 2, "melenchon": 14, "roussel": 3, "tondelier": 2, "glucksmann": 12, "philippe": 7, "villepin": 4, "lisnard": 17, "dupont-aignan": 2, "le-pen": 33, "zemmour": 4 } },
+        { "nom": "Hypothèse 4 : D. Lisnard seul candidat de la droite et du centre", "scores": { "arthaud": 1, "melenchon": 16, "roussel": 3, "glucksmann": 14, "villepin": 5, "lisnard": 20, "dupont-aignan": 3, "le-pen": 35, "zemmour": 4 } },
+        { "nom": "Hypothèse 5 : É. Philippe seul candidat de la droite et du centre", "scores": { "arthaud": 2, "melenchon": 16, "roussel": 3, "glucksmann": 15, "philippe": 12, "villepin": 5, "dupont-aignan": 4, "le-pen": 39, "zemmour": 5 } },
+        { "nom": "Hypothèse 6 : G. Attal, É. Philippe, B. Retailleau et D. Lisnard, avec N. Polony et T. Riner", "scores": { "arthaud": 1, "melenchon": 13, "roussel": 2, "tondelier": 2, "glucksmann": 12, "attal": 3, "philippe": 6, "villepin": 2, "retailleau": 4, "lisnard": 14, "dupont-aignan": 2, "le-pen": 32, "zemmour": 4, "polony": 1, "riner": 1 } }
+      ],
+      "sources": ["cds-10436-yougov"]
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institut": "Ifop-Fiducial",
+      "commanditaires": ["LCI", "Le Figaro", "Sud Radio"],
+      "terrain": ["2026-12-14", "2026-12-16"],
+      "echantillon": "1 605 personnes inscrites sur les listes électorales, extrait d'un échantillon de 1 703 personnes",
+      "hypotheses": [
+        { "nom": "Hypothèse offre élargie", "scores": { "arthaud": 0.5, "melenchon": 19, "roussel": 2, "glucksmann": 11.5, "attal": 3, "philippe": 6, "villepin": 1.5, "retailleau": 2.5, "lisnard": 17, "dupont-aignan": 1, "le-pen": 31.5, "zemmour": 2.5, "polony": 1, "riner": 1 } },
+        { "nom": "Hypothèse É. Philippe et D. Lisnard", "scores": { "melenchon": 20, "roussel": 2.5, "glucksmann": 12, "philippe": 8, "villepin": 2, "lisnard": 18.5, "dupont-aignan": 1, "le-pen": 33, "zemmour": 3 } },
+        { "nom": "Hypothèse É. Philippe candidat unique de la droite et du centre", "scores": { "arthaud": 0.5, "melenchon": 21.5, "roussel": 3, "glucksmann": 15.5, "philippe": 16.5, "dupont-aignan": 2.5, "le-pen": 35.5, "zemmour": 5 } },
+        { "nom": "Hypothèse D. Lisnard candidat unique de la droite et du centre", "scores": { "melenchon": 21.5, "roussel": 3, "glucksmann": 15, "lisnard": 23, "dupont-aignan": 2, "le-pen": 33, "zemmour": 2.5 } }
+      ],
+      "sources": ["cds-10434-ifop"]
     }
   ],
   "sources": {
@@ -465,6 +495,8 @@
     "cds-10423-ifop": { "titre": "Notice n° 10423 - Ifop-Fiducial pour LCI et Sud Radio (terrain du 7 au 9 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-10", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf", "type": "sondage" },
     "cds-10424-opinionway": { "titre": "Notice n° 10424 - OpinionWay pour Les Echos et Radio Classique (terrain du 8 au 9 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-10", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf", "type": "sondage" },
     "cds-10430-elabe": { "titre": "Notice n° 10430 - Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-12", "consulte": "2026-12-14", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", "type": "sondage" },
-    "cds-10433-opinionway": { "titre": "Notice n° 10433 - OpinionWay pour CNews (terrain du 14 au 15 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-15", "consulte": "2026-12-16", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf", "type": "sondage" }
+    "cds-10433-opinionway": { "titre": "Notice n° 10433 - OpinionWay pour CNews (terrain du 14 au 15 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-15", "consulte": "2026-12-16", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf", "type": "sondage" },
+    "cds-10434-ifop": { "titre": "Notice n° 10434 - Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 14 au 16 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-16", "consulte": "2026-12-21", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf", "type": "sondage" },
+    "cds-10436-yougov": { "titre": "Notice n° 10436 - YouGov pour Le HuffPost (terrain du 9 au 15 décembre 2026)", "editeur": "Commission des sondages", "date": "2026-12-17", "consulte": "2026-12-21", "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf", "type": "sondage" }
   }
 }
