@@ -43,8 +43,7 @@
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "18 % (stable)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Score au premier tour de la présidentielle 2022", "valeur": "7,07 %", "date": "2022-04-10", "sources": ["cc-2022"] },
       { "libelle": "Liste Reconquête aux européennes de 2024", "valeur": "5,47 %", "date": "2024-06-09", "sources": ["ps-marechal-2024-06-12"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "16 % des personnes interrogées ont une bonne image d'Éric Zemmour (−1 point). Auprès des électeurs de Marine Le Pen et d'Éric Zemmour, il obtient 51 % (−2 points), quatrième derrière Jordan Bardella (88 %), Marine Le Pen (87 %) et Marion Maréchal (63 %).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },

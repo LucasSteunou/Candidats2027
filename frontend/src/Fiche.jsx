@@ -1,11 +1,15 @@
 import { ArrowLeft } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { use, useEffect, useRef } from "react";
 
-import { CandidateTrend } from "./Sondages.jsx";
-import { WINDOW_DAYS, fmtDate, fmtNumber, themes } from "./content.js";
-import { Card, ClampText, Fold, OrigineBadge, ReportLink, STATUT_CANDIDATURE, SourceChips, SourceDetails, go } from "./ui.jsx";
+import TrendChart from "./TrendChart.jsx";
+import { QUESTION_COUNT, isActive, journal, loadFiche, themes } from "./content.js";
+import { fmtDate, fmtNumber, fmtPct, plural } from "./format.js";
+import { Journal } from "./Methodo.jsx";
+import { WINDOW_DAYS, candidatePolls } from "./polls.js";
+import { Link, href, useTopOnChange } from "./router.jsx";
+import { Fold, OrigineBadge, Prose, Refs, ReportLink, STATUT_CANDIDATURE, Section, SourceDetails, TabBar, Texte } from "./ui.jsx";
 
-const TABS = [
+export const TABS = [
   ["programme", "Programme"],
   ["popularite", "Popularité"],
   ["histoire", "Histoire"],
@@ -31,157 +35,168 @@ const AVIS_TYPE = { sondage: "Sondage", organisation: "Organisation", presse: "P
 
 export function answerText(question, reponse) {
   if (reponse.non_communique) return null;
-  return question.type === "nombre" && reponse.valeur !== "Autre" ? `${fmtNumber(reponse.valeur)}\u00A0${question.unite}` : String(reponse.valeur);
+  return question.type === "nombre" && reponse.valeur !== "Autre" ? `${fmtNumber(reponse.valeur)} ${question.unite}` : reponse.valeur;
 }
 
 /** One answer to a key question; shared with the comparator. */
-export function AnswerValue({ question, reponse, registry }) {
+export function Answer({ question, reponse, registry }) {
   const text = answerText(question, reponse);
   return (
     <div className="answer">
-      {text ? (
-        <p className="answer-value">{text}</p>
+      {/* A free-text answer is prose; a figure or a choice stands on its own. */}
+      {text === null ? (
+        <p className="answer-none">Non communiqué à ce jour (vérifié le {fmtDate(reponse.non_communique)})</p>
+      ) : question.type === "texte" ? (
+        <Prose text={text} limit={200} sources={reponse.precision ? null : reponse.sources} registry={registry} />
       ) : (
-        <p className="answer-value is-empty">Non communiqué à ce jour (vérifié le {fmtDate(reponse.non_communique)})</p>
+        <p className="answer-value">{text}</p>
+      )}
+      {reponse.precision ? (
+        <Prose text={reponse.precision} limit={160} sources={reponse.sources} registry={registry} />
+      ) : question.type === "texte" ? null : (
+        <Refs ids={reponse.sources} registry={registry} />
       )}
       {reponse.origine ? <OrigineBadge origine={reponse.origine} date={reponse.date} /> : null}
-      {reponse.precision ? (
-        <ClampText text={reponse.precision} limit={160} after={<SourceChips ids={reponse.sources} registry={registry} />} />
-      ) : (
-        <SourceChips ids={reponse.sources} registry={registry} />
-      )}
     </div>
   );
 }
 
-function Texte({ texte, registry }) {
+function Mesure({ mesure: m, registry }) {
   return (
-    <div className="texte">
-      <ClampText text={texte.texte} after={<SourceChips ids={texte.sources} registry={registry} />} />
-      {texte.citation ? <blockquote>{texte.citation}</blockquote> : null}
-    </div>
+    <article className="mesure">
+      <h4>{m.intitule}</h4>
+      <Prose text={m.detail} sources={m.sources} registry={registry} />
+      {m.citation ? <blockquote>{m.citation}</blockquote> : null}
+      {(m.chiffrages ?? []).map((ch) => (
+        <p key={`${ch.auteur}-${ch.unite}`} className="chiffrage">
+          <strong>
+            {fmtNumber(ch.montant)} {ch.unite}
+          </strong>{" "}
+          selon {ch.auteur}
+          {ch.precision ? ` (${ch.precision})` : ""} <Refs ids={ch.sources} registry={registry} />
+        </p>
+      ))}
+      <OrigineBadge origine={m.origine} date={m.date} />
+    </article>
   );
 }
 
-function Programme({ fiche }) {
+function SousTheme({ sousTheme, prog, registry }) {
+  const mesures = prog.mesures.filter((m) => m.sous_theme === sousTheme.id);
+  // A question left open but with a sourced remark keeps its own row; the others are listed together, never dropped.
+  const silent = sousTheme.questions.filter((q) => prog.reponses[q.id].non_communique && !prog.reponses[q.id].precision);
+  const spoken = sousTheme.questions.filter((q) => !silent.includes(q));
+  return (
+    <section className="sous-theme">
+      <h3>{sousTheme.titre}</h3>
+      <div className="sous-theme-body">
+        {spoken.length ? (
+          <dl className="answers">
+            {spoken.map((q) => (
+              <div key={q.id}>
+                <dt>{q.intitule}</dt>
+                <dd>
+                  <Answer question={q} reponse={prog.reponses[q.id]} registry={registry} />
+                </dd>
+              </div>
+            ))}
+          </dl>
+        ) : null}
+        {silent.length ? (
+          <p className="silent">
+            {/* One date for all of them: the oldest check. */}
+            <strong>Non communiqué à ce jour :</strong> {silent.map((q) => q.intitule).join(" ; ")}. Vérifié le{" "}
+            {fmtDate(silent.map((q) => prog.reponses[q.id].non_communique).sort()[0])}.
+          </p>
+        ) : null}
+        {mesures.map((m) => (
+          <Mesure key={m.intitule} mesure={m} registry={registry} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Programme({ fiche, themeId }) {
   const registry = fiche.sources;
+  useEffect(() => {
+    if (themeId) document.getElementById(themeId)?.scrollIntoView({ block: "start" });
+  }, [themeId]);
   return (
     <>
-      <Card title="État du programme">
+      <Section title="État du programme">
         <Texte texte={fiche.programme.etat} registry={registry} />
-      </Card>
-      <div className="fold-list">
-        {themes.map((theme) => {
-          const prog = { mesures: [], ...fiche.programme.themes[theme.id] };
-          const questions = theme.sous_themes.flatMap((st) => st.questions);
-          const answered = questions.filter((q) => !prog.reponses[q.id].non_communique).length;
-          return (
-            <Fold
-              key={theme.id}
-              title={theme.titre}
-              note={`${answered}/${questions.length} questions renseignées, ${prog.mesures.length} mesure${prog.mesures.length > 1 ? "s" : ""}`}
-            >
-              {prog.resume ? <Texte texte={prog.resume} registry={registry} /> : null}
-              {theme.sous_themes.map((st) => (
-                <section key={st.id} className="sous-theme">
-                  <h3>{st.titre}</h3>
-                  {prog.mesures
-                    .filter((m) => m.sous_theme === st.id)
-                    .map((m) => (
-                      <article key={m.intitule} className="mesure">
-                        <OrigineBadge origine={m.origine} date={m.date} />
-                        <h4>{m.intitule}</h4>
-                        <ClampText text={m.detail} after={<SourceChips ids={m.sources} registry={registry} />} />
-                        {m.citation ? <blockquote>{m.citation}</blockquote> : null}
-                        {(m.chiffrages ?? []).map((ch) => (
-                          <p key={`${ch.auteur}-${ch.unite}`} className="chiffrage">
-                            <strong>
-                              {fmtNumber(ch.montant)} {ch.unite}
-                            </strong>{" "}
-                            selon {ch.auteur}
-                            {ch.precision ? ` (${ch.precision})` : ""} <SourceChips ids={ch.sources} registry={registry} />
-                          </p>
-                        ))}
-                      </article>
-                    ))}
-                  <dl className="questions">
-                    {st.questions.map((q) => (
-                      <div key={q.id} className="question">
-                        <dt>
-                          <span className="question-index">
-                            {questions.indexOf(q) + 1}/{questions.length}
-                          </span>
-                          {q.intitule}
-                        </dt>
-                        <dd>
-                          <AnswerValue question={q} reponse={prog.reponses[q.id]} registry={registry} />
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                </section>
-              ))}
-            </Fold>
-          );
-        })}
-      </div>
+      </Section>
+      <Section title="Positions par thème">
+        <div className="folds">
+          {themes.map((theme) => {
+            const prog = { mesures: [], ...fiche.programme.themes[theme.id] };
+            const questions = theme.sous_themes.flatMap((st) => st.questions);
+            const answered = questions.filter((q) => !prog.reponses[q.id].non_communique).length;
+            return (
+              <Fold
+                key={theme.id}
+                id={theme.id}
+                level="h3"
+                open={theme.id === themeId}
+                title={theme.titre}
+                note={`${answered}/${questions.length} réponses${prog.mesures.length ? `, ${plural(prog.mesures.length, "mesure")}` : ""}`}
+              >
+                {prog.resume ? <Texte texte={prog.resume} registry={registry} /> : null}
+                {theme.sous_themes.map((st) => (
+                  <SousTheme key={st.id} sousTheme={st} prog={prog} registry={registry} />
+                ))}
+              </Fold>
+            );
+          })}
+        </div>
+      </Section>
     </>
   );
 }
 
 function Popularite({ fiche }) {
-  const { chiffres_cles: chiffres, series } = fiche.popularite;
   return (
     <>
-      <div className="stat-grid">
-        {chiffres.map((c) => (
-          <div key={c.libelle} className="stat">
-            <p className="stat-value">{c.valeur}</p>
-            <p className="stat-label">{c.libelle}</p>
-            <p className="muted">
-              {fmtDate(c.date)} <SourceChips ids={c.sources} registry={fiche.sources} />
-            </p>
-          </div>
-        ))}
-      </div>
-      <Card title="Intentions de vote au 1er tour">
-        <p className="muted">
-          Point : un sondage (moyenne de ses hypothèses) ; le trait va de son score le plus bas au plus haut. Ligne : moyenne
-          sur {WINDOW_DAYS} jours.{" "}
-          <button type="button" className="text-link" onClick={() => go("/sondages")}>
-            Tous les sondages
-          </button>
+      <Section title="Chiffres clés">
+        <dl className="figures">
+          {fiche.popularite.chiffres_cles.map((c) => (
+            <div key={c.libelle}>
+              <dt>{c.libelle}</dt>
+              <dd>{c.valeur}</dd>
+              <dd className="note">
+                {fmtDate(c.date)} <Refs ids={c.sources} registry={fiche.sources} />
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+      <Section title="Intentions de vote au 1er tour">
+        <p className="note">
+          Ligne : moyenne sur {WINDOW_DAYS} jours. Point : un sondage, avec un trait de son score le plus bas au plus haut.{" "}
+          <Link to="/sondages">Tous les sondages</Link>
         </p>
-        <CandidateTrend id={fiche.id} />
-      </Card>
-      {series.map((s) => (
-        <Card key={s.titre} title={s.titre}>
-          <ul className="plain-list">
-            {s.points.map((p) => (
-              <li key={p.date}>
-                {fmtDate(p.date)} : {fmtNumber(p.valeur)} {s.unite} <SourceChips ids={p.sources} registry={fiche.sources} />
-              </li>
-            ))}
-          </ul>
-        </Card>
-      ))}
+        <TrendChart id={fiche.id} />
+      </Section>
     </>
   );
 }
 
 function Timeline({ title, events, registry }) {
   return (
-    <Card title={title}>
+    <Section title={title}>
       <ol className="timeline">
         {events.map((e) => (
           <li key={`${e.date}-${e.titre}`}>
             <p className="timeline-date">{fmtDate(e.date)}</p>
-            <p className="timeline-title">{e.titre}</p>
-            <ClampText text={e.texte} limit={200} after={<SourceChips ids={e.sources} registry={registry} />} />
+            <div>
+              <h3>{e.titre}</h3>
+              <Prose text={e.texte} limit={200} sources={e.sources} registry={registry} />
+            </div>
           </li>
         ))}
       </ol>
-    </Card>
+    </Section>
   );
 }
 
@@ -189,117 +204,128 @@ function Histoire({ fiche }) {
   const { parti } = fiche;
   return (
     <>
-      <Card title="Positionnement">
-        <p className="label">Comment le parti se définit</p>
+      <Section title="Positionnement">
+        <h3>Comment le parti se définit</h3>
         <Texte texte={parti.positionnement.auto_definition} registry={fiche.sources} />
-        <p className="label">Classement par le ministère de l’Intérieur</p>
+        <h3>Classement par le ministère de l’Intérieur</h3>
         <Texte texte={parti.positionnement.nuance_ministere} registry={fiche.sources} />
-      </Card>
+      </Section>
+      <Timeline title={`Le parcours : ${fiche.nom}`} events={fiche.histoire.candidat} registry={fiche.sources} />
       <Timeline title={`Le parti : ${parti.nom}`} events={fiche.histoire.parti} registry={fiche.sources} />
-      <Timeline title={`Le candidat : ${fiche.nom}`} events={fiche.histoire.candidat} registry={fiche.sources} />
     </>
   );
 }
 
 function Perception({ fiche }) {
-  if (!fiche.perception.length) return <Card>Aucun élément recensé à ce jour.</Card>;
+  if (!fiche.perception.length) return <p>Aucun baromètre ni avis recensé à ce jour.</p>;
   return fiche.perception.map((a) => (
-    <Card key={`${a.auteur}-${a.date}`} className="item">
-      <h2 className="item-title">{a.auteur}</h2>
-      <p className="meta">
-        {AVIS_TYPE[a.type]}, {fmtDate(a.date)}
-      </p>
-      <ClampText text={a.texte} after={<SourceChips ids={a.sources} registry={fiche.sources} />} />
-      {a.citation ? <blockquote>{a.citation}</blockquote> : null}
-    </Card>
+    <Section key={`${a.auteur}-${a.date}`} title={a.auteur} aside={`${AVIS_TYPE[a.type]}, ${fmtDate(a.date)}`}>
+      <Texte texte={a} registry={fiche.sources} />
+    </Section>
   ));
 }
 
 function Controverses({ fiche }) {
   return (
     <>
-      <p className="muted">
-        Même règle pour tous : une affaire figure ici si au moins deux médias d’éditeurs différents l’ont rapportée. La
-        présomption d’innocence s’applique tant qu’il n’y a pas de condamnation définitive.
+      <p className="note">
+        Même règle pour tous : une affaire figure ici si au moins deux médias d’éditeurs différents l’ont rapportée. La présomption
+        d’innocence s’applique tant qu’il n’y a pas de condamnation définitive.
       </p>
-      {fiche.controverses.length ? null : <Card>Aucune controverse retenue à ce jour.</Card>}
+      {fiche.controverses.length ? null : <p>Aucune controverse retenue à ce jour.</p>}
       {fiche.controverses.map((c) => (
-        <Card key={c.titre} className="item">
-          <h2 className="item-title">{c.titre}</h2>
-          <p className="meta">{fmtDate(c.date)}</p>
-          <span className="badge">{STATUT_JUDICIAIRE[c.statut_judiciaire]}</span>
-          <ClampText text={c.faits} after={<SourceChips ids={c.sources} registry={fiche.sources} />} />
-          <p className="label">Réponse</p>
-          <ClampText text={c.reponse} limit={200} />
+        <Section key={c.titre} title={c.titre} aside={fmtDate(c.date)}>
+          <p className="status">{STATUT_JUDICIAIRE[c.statut_judiciaire]}</p>
+          <Prose text={c.faits} sources={c.sources} registry={fiche.sources} />
+          <h3>Sa réponse</h3>
+          <Prose text={c.reponse} />
           {c.citation ? <blockquote>{c.citation}</blockquote> : null}
-        </Card>
+        </Section>
       ))}
     </>
   );
 }
 
 function Sources({ fiche }) {
+  const sources = Object.values(fiche.sources);
   return (
-    <Card title={`${Object.keys(fiche.sources).length} sources`}>
-      <ol className="source-list">
-        {Object.entries(fiche.sources).map(([id, s]) => (
-          <li key={id}>
+    <Section title={plural(sources.length, "source")}>
+      <ul className="source-list">
+        {sources.map((s) => (
+          <li key={s.url}>
             <SourceDetails source={s} />
-            <a href={s.url} target="_blank" rel="noreferrer">
-              Ouvrir
-            </a>
           </li>
         ))}
-      </ol>
-    </Card>
+      </ul>
+    </Section>
   );
 }
 
 const PANELS = { programme: Programme, popularite: Popularite, histoire: Histoire, perception: Perception, controverses: Controverses, sources: Sources };
 
-export default function Fiche({ candidature, tab }) {
-  const fiche = candidature.fiche;
-  const active = PANELS[tab] ? tab : "programme";
-  const Panel = PANELS[active];
-  const tabsRef = useRef(null);
-  // On a phone the tab row scrolls sideways: bring the open tab into view, without moving the page.
-  useEffect(() => {
-    const row = tabsRef.current;
-    const current = row?.querySelector("[aria-current]");
-    if (current) row.scrollLeft = current.offsetLeft - (row.clientWidth - current.offsetWidth) / 2;
-  }, [active]);
+export default function Fiche({ candidature: c, tab, themeId }) {
+  const fiche = use(loadFiche(c.id));
+  const Panel = PANELS[tab];
+  const body = useRef(null);
+  useTopOnChange(body, tab);
+  const { latest } = candidatePolls(c.id);
+  const changes = journal.filter((e) => e.candidats?.includes(c.id)).slice(0, 3);
+
   return (
     <article className="page">
-      <button className="back-button" type="button" onClick={() => go("/")}>
-        <ArrowLeft size={18} aria-hidden="true" />
-        Candidats
-      </button>
       <header className="fiche-head">
+        <Link to="/" className="back">
+          <ArrowLeft size={18} aria-hidden="true" /> Candidats
+        </Link>
         <h1>{fiche.nom}</h1>
         <p className="fiche-party">
           {fiche.parti.nom}
           {fiche.parti.sigle ? ` (${fiche.parti.sigle})` : ""}
         </p>
-        <p className="meta">
-          {STATUT_CANDIDATURE[candidature.statut]}. Fiche mise à jour le {fmtDate(fiche.maj)}.
-        </p>
+        {isActive(c) ? null : <p className="status">Candidature retirée : cette fiche est une archive.</p>}
         <Texte texte={fiche.resume} registry={fiche.sources} />
+        <dl className="facts is-grid">
+          <div>
+            <dt>Questions renseignées</dt>
+            <dd className="num">
+              {c.resume.reponses}/{QUESTION_COUNT}
+            </dd>
+          </div>
+          {latest ? (
+            <div>
+              <dt>Sondages, {WINDOW_DAYS} jours</dt>
+              <dd className="num">{fmtPct(latest.value)}</dd>
+            </div>
+          ) : null}
+          <div>
+            <dt>Statut</dt>
+            <dd>{STATUT_CANDIDATURE[c.statut]}</dd>
+          </div>
+          <div>
+            <dt>Fiche mise à jour</dt>
+            <dd>{fmtDate(fiche.maj)}</dd>
+          </div>
+        </dl>
+        {isActive(c) ? (
+          <Link to="/comparer" query={{ avec: c.id }} className="compare-link">
+            Comparer avec un autre candidat
+          </Link>
+        ) : null}
       </header>
-      <nav ref={tabsRef} className="tabs" aria-label="Rubriques de la fiche">
-        {TABS.map(([id, label]) => (
-          <button
-            key={id}
-            type="button"
-            className={id === active ? "is-active" : ""}
-            aria-current={id === active ? "page" : undefined}
-            onClick={() => go(`/c/${fiche.id}/${id}`)}
-          >
-            {label}
-          </button>
-        ))}
-      </nav>
-      <Panel fiche={fiche} />
-      <ReportLink subject={`${fiche.nom}, ${TABS.find(([id]) => id === active)[1]}`} />
+      <div ref={body} className="fiche-body">
+        <TabBar label="Rubriques de la fiche" items={TABS.map(([key, label]) => ({ href: href(`/c/${fiche.id}/${key}`), label, current: key === tab }))} />
+        <div className="fiche-panel">
+          <Panel fiche={fiche} themeId={themeId} />
+        </div>
+      </div>
+      <footer className="fiche-foot">
+        {changes.length ? (
+          <Section title="Ce qui a changé dans cette fiche">
+            <Journal entries={changes} />
+          </Section>
+        ) : null}
+        <ReportLink subject={`${fiche.nom}, ${TABS.find(([key]) => key === tab)[1]}`} />
+      </footer>
     </article>
   );
 }

@@ -2,7 +2,7 @@
 
 Tenu à jour par la passe hebdomadaire (`/maj-hebdo`) et par chaque mise à jour de fiche (`/maj-fiche`).
 
-Dernière veille : 2026-12-21 (passe hebdomadaire : une recherche web par candidat ou groupe de candidats, sans consulter les sites de partis ; veille partielle). Veille précédente : 2026-12-19 (reprise de toutes les fiches du 16 au 19 décembre, sites de campagne et de partis compris).
+Dernière veille : 2026-12-22 (refonte du site ; citations des 18 fiches relues avec `tools/check_quotes.py` ; pages de campagne de Riner et de Polony consultées ; actualité des autres candidats par recherche web, veille partielle). Veille précédente : 2026-12-21 (passe hebdomadaire, une recherche par candidat ou groupe de candidats).
 
 ## Échéances connues
 
@@ -18,10 +18,8 @@ Dernière veille : 2026-12-21 (passe hebdomadaire : une recherche web par candid
 ## Fiches à reprendre
 
 - philippe · le plan de redressement des finances publiques annoncé le 18 novembre « dans quelques jours » et le « volume 2 » du programme restent introuvables au 17 décembre ([LCP](https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa)) : à leur publication, reprendre `cout-net-programme` et `economies-depenses`.
-- riner · programme d'« à peu près 500 mesures » annoncé, non publié.
+- riner · programme d'« à peu près 500 mesures » annoncé, non publié ; les dix « engagements prioritaires » du [site de campagne](https://www.riner2027.fr/) sont dans la fiche depuis le 22 décembre.
 - asselineau · programme 2027 non publié (réponses tirées du programme 2022 et de ses déclarations de 2026) ; date du procès inconnue.
-- riner · lettre aux Français du 15 décembre (dette, voix de la France en Europe et dans le monde ; programme dit « prêt » par son entourage, non publié), rapportée par [La Nouvelle Tribune](https://lanouvelletribune.info/2026/12/presidentielle-2027-teddy-riner-expose-ses-priorites-dans-une-lettre-adressee-aux-francais/) : source unique et de qualité à vérifier ; retrouver la lettre sur le site de campagne avant `/maj-fiche riner`.
-- polony · 15 mesures annoncées au meeting du 13 décembre (rapportées par [Stéphane Larue](https://stephanelarue.com/natacha-polony-revendique-1-300-personnes-a-paris-et-devoile-ses-15-mesures/), source à recouper) et financement de la hausse de 250 € nets par la CSG ([Économie Matin](https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg)) : vérifier si la fiche (maj 18 décembre) les reprend ; le programme chiffré reste annoncé pour janvier.
 
 Créées le 2026-12-18 : villepin (candidature du 20 novembre, 25/55) et asselineau (candidat de l'UPR, testé en novembre, 27/55).
 
@@ -45,7 +43,7 @@ Reprises le 2026-10-31 : philippe (témoin assisté du 29 octobre), attal (« gr
 
 Programme absent ou partiel ; le nombre indique les questions clés renseignées sur 55.
 
-- riner · programme en préparation (2/55).
+- riner · dix engagements d'une phrase chacun, sans chiffrage (4/55).
 - arthaud · Lutte ouvrière ne publie pas de programme de gouvernement (8/55).
 - polony · programme complet annoncé pour janvier 2027 (20/55).
 - villepin · 25/55.
@@ -56,7 +54,13 @@ Programme absent ou partiel ; le nombre indique les questions clés renseignées
 
 ## Points à vérifier
 
+- riner · Le Canard enchaîné affirme, à l'aide d'un détecteur, que la lettre d'accueil de son site a été écrite par une IA (article du 1er décembre, repris par [Jean-Marc Morandini](https://www.jeanmarcmorandini.com/article-658838-la-lettre-du-candidat-a-la-presidentielle-teddy-riner-adressee-aux-francais-a-ete-entierement-ecrite-a-l-aide-de-l-intelligence-artificielle-revele-le-canard-enchaine.html)). Non ajouté aux controverses : la reprise n'est pas une seconde enquête, et ces détecteurs ne prouvent rien. À revoir si un autre média enquête.
+- citations · passe du 22 décembre avec `tools/check_quotes.py` : toutes les citations dont la source est lisible par un script sont retrouvées mot pour mot. Pour roussel, le titre du cahier du PCF est mal extrait du PDF (mots collés) : citation correcte. À relire à la main : riner (3), le-pen (3), tondelier, attal, philippe et dupont-aignan (1 chacun).
+- sondages · passe du 22 décembre : Toluna Harris Interactive n° 10442 pour M6, RTL et L'Express (15-17 décembre, 3 hypothèses) ajouté, totaux de 100. Dernière notice publiée ce jour : n° 10443 ; les n° 10435, 10438 à 10441 et 10443 ne portent pas sur des intentions de vote.
+- repères · `themes.json` : le nombre de détenus et de places de prison reste à ajouter (`securite`, `reperes` vide). Le site justice.gouv.fr était en maintenance le 22 décembre ; [mesure mensuelle de l'incarcération](https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf).
+
 - sondages · passe du 21 décembre : deux notices d'intentions de vote ajoutées : Ifop-Fiducial n° 10434 pour LCI, Le Figaro et Sud Radio (14-16 décembre, 4 hypothèses, « résultats publiés » ; Arthaud « - » dans deux hypothèses : non saisie) et YouGov n° 10436 pour Le HuffPost (9-15 décembre, 6 hypothèses, colonne « pondérés » ; totaux de 99 à 101 en raison des arrondis). Totaux de 100 pour l'Ifop. Non ajoutée : Odoxa n° 10419 (notice sans résultats). La notice n° 10433 (OpinionWay) était déjà saisie ; les notices n° 10435, 10438, 10439 et autres ne portent pas sur des intentions de vote au premier tour. Périmètre : source sondage de chaque candidature passée à la notice n° 10434 (n° 10436 pour Tondelier, archivée, testée par YouGov seulement ; Asselineau reste sur la n° 10404, sa fenêtre de 60 jours court jusqu'au 25 janvier ; Bouamrane et Ruffin inchangés). Aucune fiche créée ni supprimée ; aucune nouvelle personne testée.
+- liens · vérification du 22 décembre : 503 liens sur 514 répondent (un délai dépassé a répondu au second essai). Les 11 autres sont des blocages de robots déjà connus, sans changement d'adresse constaté : `blog.landot-avocats.net` (403), `reporterre.net` (3 pages, 403 ou 503), `rassemblementnational.fr` (2 pages, 307), `europarl.europa.eu` (5 pages, 202). `check_links` vérifie désormais aussi les sources de `themes.json` (15 liens, tous bons).
 - liens · vérification du 21 décembre : 484 liens sur 495 répondent. Les 11 échecs sont des 403 de robots (`blog.landot-avocats.net`, `reporterre.net` 3 pages), des réponses 202 (`europarl.europa.eu`, 5 fiches de députés) ou des délais dépassés (`banquedesterritoires.fr`, 2 pages), sans changement d'adresse constaté ; aucun lien corrigé. À rouvrir dans un navigateur.
 - veille · passe du 21 décembre (une recherche par candidat ou groupe, résultats parfois issus de sites d'agrégation peu fiables, non repris). Rien de nouveau trouvé pour le-pen, philippe, melenchon, retailleau, zemmour, roussel, villepin, glucksmann (200 milliards déjà dans la fiche), lisnard (« L'Heure de vérité » du 13 décembre, fiche reprise le 17), dupont-aignan, arthaud, asselineau. Voir fiches à reprendre pour riner et polony.
 - zemmour · signalement à l'Arcom du 3 novembre non repris (une seule source).

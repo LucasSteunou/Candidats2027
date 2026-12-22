@@ -1,124 +1,189 @@
-import { useState } from "react";
+import { use, useEffect, useRef } from "react";
 
-import { AnswerValue } from "./Fiche.jsx";
-import { activeCandidatures, fmtNumber, themes } from "./content.js";
-import { Card, Fold, PageTitle, go } from "./ui.jsx";
+import { Answer, answerText } from "./Fiche.jsx";
+import { activeCandidatures, loadActiveFiches, reperesSources, themes } from "./content.js";
+import { fmtNumber, plural } from "./format.js";
+import { groupAnswers } from "./positions.js";
+import { Link, href, replaceRoute, useTopOnChange } from "./router.jsx";
+import { Fold, PageTitle, Prose, Refs, ReportLink, Section, TabBar } from "./ui.jsx";
 
-const WITH_FICHE = activeCandidatures.filter((c) => c.fiche);
+const SIDE_BY_SIDE = 3; // up to three candidates, full answers fit next to each other
 
-/** Numeric answers on one shared axis; the rows below carry every value as text. A touch names the nearest dot(s). */
-function DotStrip({ question, rows }) {
-  const [active, setActive] = useState(null);
-  const values = rows.map((r) => r.reponse.valeur);
-  const lo = Math.min(0, ...values);
-  const hi = Math.max(...values);
-  const pos = (v) => (hi === lo ? 50 : ((v - lo) / (hi - lo)) * 100);
-
-  const pick = (e) => {
-    const box = e.currentTarget.firstChild.getBoundingClientRect();
-    if (!box.width) return;
-    const at = ((e.clientX - box.left) / box.width) * 100;
-    setActive(values.reduce((best, v) => (Math.abs(pos(v) - at) < Math.abs(pos(best) - at) ? v : best)));
-  };
-  const named = rows.filter((r) => r.reponse.valeur === active).map((r) => r.c.nom);
-
+/** Where things stand today, from an official source: the reference a proposal is read against. */
+function Repere({ repere: r }) {
   return (
-    <div className="dotstrip" role="img" aria-label={`${question.intitule} : ${rows.map((r) => `${r.c.nom} ${fmtNumber(r.reponse.valeur)}`).join(", ")}`} onPointerDown={pick} onPointerMove={pick}>
-      <div className="dotstrip-axis">
-        {rows.map((r) => (
-          <span key={r.c.id} className={`dotstrip-dot ${r.reponse.valeur === active ? "is-active" : ""}`} style={{ left: `${pos(r.reponse.valeur)}%` }} />
-        ))}
-      </div>
-      <div className="dotstrip-scale">
-        <span>{fmtNumber(lo)}</span>
-        <span>
-          {fmtNumber(hi)} {question.unite}
-        </span>
-      </div>
-      <p className="dotstrip-readout" aria-hidden="true">
-        {named.length ? `${named.join(", ")} : ${fmtNumber(active)} ${question.unite}` : ""}
-      </p>
-    </div>
+    <p className="repere">
+      <span>{r.question ? "Aujourd’hui" : r.titre}</span>{" "}
+      <strong>
+        {r.affichage ?? fmtNumber(r.valeur)} {r.unite}
+      </strong>{" "}
+      <span className="note">
+        {r.periode}. {r.precision} <Refs ids={r.sources} registry={reperesSources} />
+      </span>
+    </p>
   );
 }
 
-export default function Comparer({ themeId }) {
-  const theme = themes.find((t) => t.id === themeId) ?? themes[0];
-  const [selected, setSelected] = useState(() => new Set(WITH_FICHE.map((c) => c.id)));
-  const shown = WITH_FICHE.filter((c) => selected.has(c.id));
+function Names({ rows, themeId }) {
+  return (
+    <ul className="names">
+      {rows.map(({ c }) => (
+        <li key={c.id}>
+          <Link to={`/c/${c.id}/programme/${themeId}`}>{c.nom}</Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
-  function toggle(id) {
-    const next = new Set(selected);
-    if (next.has(id)) next.delete(id);
-    else next.add(id);
-    setSelected(next);
-  }
+/** All the candidates: who holds which position, then the details in a fold. */
+function Positions({ question, rows, themeId }) {
+  const { groups, texts, silent } = groupAnswers(question, rows);
+  const detailed = rows.filter((r) => !r.reponse.non_communique || r.reponse.precision);
+  return (
+    <>
+      {groups.length ? (
+        <dl className="positions">
+          {groups.map(({ valeur, rows: members }) => (
+            <div key={valeur} className={members.length ? undefined : "is-empty"}>
+              <dt>{answerText(question, { valeur })}</dt>
+              <dd>{members.length ? <Names rows={members} themeId={themeId} /> : "Aucun candidat"}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : null}
+      {texts.length ? (
+        <dl className="positions is-text">
+          {texts.map(({ c, reponse, registry }) => (
+            <div key={c.id}>
+              <dt>
+                <Link to={`/c/${c.id}/programme/${themeId}`}>{c.nom}</Link>
+              </dt>
+              <dd>
+                <Prose text={reponse.valeur} limit={160} sources={reponse.sources} registry={registry} />
+              </dd>
+            </div>
+          ))}
+        </dl>
+      ) : null}
+      {silent.length ? (
+        <p className="silent">
+          <strong>Non communiqué à ce jour :</strong> {silent.map((r) => r.c.nom).join(", ")}.
+        </p>
+      ) : null}
+      {detailed.length ? (
+        <Fold title="Précisions, origine et sources" note={plural(detailed.length, "candidat")} className="is-quiet">
+          <dl className="answers">
+            {detailed.map(({ c, reponse, registry }) => (
+              <div key={c.id}>
+                <dt>{c.nom}</dt>
+                <dd>
+                  <Answer question={question} reponse={reponse} registry={registry} />
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Fold>
+      ) : null}
+    </>
+  );
+}
+
+function SideBySide({ question, rows }) {
+  return (
+    <dl className="side-by-side" style={{ "--columns": rows.length }}>
+      {rows.map(({ c, reponse, registry }) => (
+        <div key={c.id}>
+          <dt>{c.nom}</dt>
+          <dd>
+            <Answer question={question} reponse={reponse} registry={registry} />
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+export default function Comparer({ theme, questionId, avec }) {
+  const fiches = use(loadActiveFiches());
+  const body = useRef(null);
+  useTopOnChange(body, theme.id);
+  useEffect(() => {
+    if (questionId) document.getElementById(questionId)?.scrollIntoView({ block: "start" });
+  }, [questionId]);
+
+  const wanted = (avec ?? "").split(",");
+  const selected = activeCandidatures.filter((c) => wanted.includes(c.id));
+  const shown = selected.length ? selected : activeCandidatures;
+  const select = (list) => replaceRoute(`/comparer/${theme.id}`, { avec: list.map((c) => c.id).join(",") });
+  const toggle = (c) => select(selected.includes(c) ? selected.filter((s) => s !== c) : [...selected, c]);
+  const general = theme.reperes.filter((r) => !r.question);
 
   return (
-    <section className="page">
-      <PageTitle title="Les positions, question par question">
-        <p className="lead">
-          {WITH_FICHE.length} fiche{WITH_FICHE.length > 1 ? "s" : ""} disponible{WITH_FICHE.length > 1 ? "s" : ""} sur{" "}
-          {activeCandidatures.length} candidatures. Le comparateur se complète au fil des fiches.
-        </p>
+    <div className="page">
+      <PageTitle title="Comparer les positions">
+        <p className="lead">Qui propose quoi, question par question.</p>
       </PageTitle>
-
-      <div className="filter-row" role="group" aria-label="Thème">
-        {themes.map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            className={`chip-toggle ${t.id === theme.id ? "is-active" : ""}`}
-            aria-pressed={t.id === theme.id}
-            onClick={() => go(`/comparer/${t.id}`)}
-          >
-            {t.titre}
+      <Fold
+        title="Candidats comparés"
+        note={selected.length ? selected.map((c) => c.nom).join(", ") : `Tous (${activeCandidatures.length})`}
+        open={selected.length === 1}
+        className="picker"
+      >
+        <p className="note">
+          {selected.length === 1 ? "Ajoutez un ou deux candidats pour comparer." : `Jusqu’à ${SIDE_BY_SIDE} candidats, les réponses s’affichent côte à côte.`}
+        </p>
+        <div className="chips" role="group" aria-label="Candidats comparés">
+          <button type="button" className="chip" aria-pressed={!selected.length} onClick={() => select([])}>
+            Tous
           </button>
-        ))}
-      </div>
-      <Fold title="Candidats affichés" note={`${shown.length} sur ${WITH_FICHE.length}`} className="filter-fold">
-        <div className="filter-wrap" role="group" aria-label="Candidats affichés">
-          {WITH_FICHE.map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              className={`chip-toggle ${selected.has(c.id) ? "is-active" : ""}`}
-              aria-pressed={selected.has(c.id)}
-              onClick={() => toggle(c.id)}
-            >
+          {activeCandidatures.map((c) => (
+            <button key={c.id} type="button" className="chip" aria-pressed={selected.includes(c)} onClick={() => toggle(c)}>
               {c.nom}
             </button>
           ))}
         </div>
       </Fold>
-
-      <div className="fold-list">
-        {theme.sous_themes.map((st) => (
-          <Fold key={st.id} title={st.titre} level="h2" note={`${st.questions.length} question${st.questions.length > 1 ? "s" : ""}`}>
-            <div className="sous-theme">
+      <div ref={body} className="compare-body">
+        <TabBar
+          label="Thèmes"
+          items={themes.map((t) => ({ href: href(`/comparer/${t.id}`, { avec }), label: t.court, current: t.id === theme.id }))}
+        />
+        <div className="compare-panel">
+          <h2 className="theme-title">{theme.titre}</h2>
+          {general.length ? (
+            <section className="reperes" aria-label="Repères chiffrés">
+              {general.map((r) => (
+                <Repere key={r.id} repere={r} />
+              ))}
+            </section>
+          ) : null}
+          {theme.sous_themes.map((st) => (
+            <Section key={st.id} title={st.titre} level="h3">
               {st.questions.map((q) => {
-                const rows = shown.map((c) => ({ c, reponse: c.fiche.programme.themes[theme.id].reponses[q.id] }));
-                const numeric = q.type === "nombre" ? rows.filter((r) => typeof r.reponse.valeur === "number") : [];
+                const rows = shown.map((c) => {
+                  const fiche = fiches.get(c.id);
+                  return { c, reponse: fiche.programme.themes[theme.id].reponses[q.id], registry: fiche.sources };
+                });
+                const repere = theme.reperes.find((r) => r.question === q.id);
                 return (
-                  <Card key={q.id} title={q.intitule} level="h3" className="question-card">
-                    {numeric.length > 1 ? <DotStrip question={q} rows={numeric} /> : null}
-                    <ul className="compare-rows">
-                      {rows.map(({ c, reponse }) => (
-                        <li key={c.id} className={reponse.non_communique && !reponse.precision ? "is-empty" : undefined}>
-                          <button type="button" className="text-link compare-name" onClick={() => go(`/c/${c.id}/programme`)}>
-                            {c.nom}
-                          </button>
-                          <AnswerValue question={q} reponse={reponse} registry={c.fiche.sources} />
-                        </li>
-                      ))}
-                    </ul>
-                  </Card>
+                  <article key={q.id} id={q.id} className="question">
+                    <h4>{q.intitule}</h4>
+                    {q.aide ? <p className="note">{q.aide}</p> : null}
+                    {repere ? <Repere repere={repere} /> : null}
+                    {shown.length <= SIDE_BY_SIDE ? (
+                      <SideBySide question={q} rows={rows} />
+                    ) : (
+                      <Positions question={q} rows={rows} themeId={theme.id} />
+                    )}
+                  </article>
                 );
               })}
-            </div>
-          </Fold>
-        ))}
+            </Section>
+          ))}
+          <ReportLink subject={`Comparateur, ${theme.titre}`} />
+        </div>
       </div>
-    </section>
+    </div>
   );
 }

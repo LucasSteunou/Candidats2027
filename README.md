@@ -4,10 +4,13 @@ Mobile app (static PWA) presenting the 2027 French presidential candidacies on a
 
 ## Layout
 
-- `content/`: the data, as JSON. `perimetre.json` (who has a fiche and why), `themes.json` (the shared grid of themes and key questions), `sondages.json` (polls), `candidatures/<id>.json` (one fiche per candidate).
-- `tools/content.py`: pydantic models and the charter checks. `tools/check_links.py` checks that cited URLs still answer.
+- `content/`: the data, as JSON. `perimetre.json` (who has a fiche and why), `themes.json` (the shared grid of themes and key questions), `sondages.json` (polls), `journal.json` (the change log shown in the app), `candidatures/<id>.json` (one fiche per candidate).
+- `tools/content.py`: pydantic models and the charter checks. `tools/check_links.py` checks that cited URLs still answer. `tools/check_quotes.py` checks that every « quote » of a fiche appears word for word in one of its cited sources.
 - `tests/`: runs the charter checks on the real content, plus one failing case per rule.
 - `frontend/`: Vite + React PWA. It imports `content/` directly at build time, so there is no API and no export step.
+  - `vite.config.js` computes a light summary of every fiche for the lists (`virtual:fiches`), and writes the list of built files into the service worker, so the whole site works offline after one visit. The fiches themselves are loaded on demand.
+  - `src/content.js` (data), `polls.js`, `positions.js`, `search.js`, `format.js` (logic, tested in `logic.test.js`), `router.jsx` (addresses after `#`), one file per screen, `ui.jsx` (shared components).
+  - Design tokens are in `src/tokens.css`. The only accent is violet: no party colour is used anywhere.
 - `RETOURS.md`: log of error reports and what was done about them.
 
 ## Setup
@@ -22,17 +25,20 @@ cd frontend && npm ci
 ```bash
 .venv/bin/python -m pytest              # charter checks on content/
 .venv/bin/python -m tools.check_links   # dead links (slow on purpose: 2 s per host)
+.venv/bin/python -m tools.check_quotes le-pen   # quotes of one fiche against its sources (cached in .cache/)
 cd frontend && npm run dev              # app at http://localhost:5173
 cd frontend && npm test && npm run build
 ```
 
-Pushing to `main` deploys `frontend/dist` to GitHub Pages (`.github/workflows/deploy.yml`).
+Every push and pull request runs both test suites and the build. Pushing to `main` then deploys `frontend/dist` to GitHub Pages, only if they pass (`.github/workflows/deploy.yml`).
 
 ## Adding or updating a fiche
 
 1. Write `content/candidatures/<id>.json`. The `id` must exist in `perimetre.json`.
 2. Run `pytest` until it passes. It rejects unsourced claims, missing questions, evaluative wording outside quotes, and controversies with fewer than two independent sources.
-3. Review the fiche in the app (`npm run dev`).
+3. Run `check_quotes` on it and fix every quote reported as « introuvable ».
+4. Add a line at the top of `content/journal.json`.
+5. Review the fiche in the app (`npm run dev`).
 
 ## Weekly updates
 

@@ -1,15 +1,15 @@
 {
   "id": "attal",
   "nom": "Gabriel Attal",
-  "maj": "2026-12-18",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Renaissance",
     "sigle": null,
     "fondation": "2016-04-06",
     "positionnement": {
       "auto_definition": {
-        "texte": "Le parti se présente sous le triptyque « Progrès, Europe, République ». Son programme des législatives de 2024 s'adresse aux « progressistes, travaillistes, démocrates, républicains ».",
-        "sources": ["re-site", "ga-programme-2024"]
+        "texte": "Le parti se présente sous le triptyque « Progrès, Europe, République ». Ses statuts le définissent comme un « rassemblement politique » attaché aux « valeurs humanistes, républicaines, progressistes, européennes ».",
+        "sources": ["re-site", "re-statuts-2022"]
       },
       "nuance_ministere": {
         "texte": "Pour les municipales de 2026, le ministère de l'Intérieur classe les candidats rattachés à Renaissance dans le bloc « centre », avec le MoDem, Horizons, le Parti radical et l'UDI.",
@@ -45,8 +45,7 @@
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "21 % (−1 point)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "16 % (−2 points)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Groupe Ensemble pour la République à l'Assemblée nationale", "valeur": "74 membres", "date": "2026-09-25", "sources": ["an-groupes-2026"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "21 % des Français ont une bonne image de Gabriel Attal (−1 point), au douzième rang. Auprès des électeurs d'Emmanuel Macron, il obtient 50 % (−4 points), deuxième derrière Édouard Philippe (54 %).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
@@ -65,7 +64,7 @@
   "programme": {
     "etat": {
       "texte": "Programme 2027 publié le 2 décembre 2026 : « Prenons un temps d'avance », 72 pages et 74 engagements en quatre parties (les urgences, une France forte et indépendante, des vies meilleures, une autre présidence). Le site de campagne le présente comme un « Programme en construction, complété au fil de la campagne ». Quelques réponses reposent encore sur les projets de Renaissance de 2025 (badge Projet du parti) ou sur le programme des législatives de 2024, qu'il conduisait comme Premier ministre (badge Ancien programme).",
-      "sources": ["ga-programme-2026-12", "ga-site-programme-2026-12", "re-regalien-2025", "re-nouvelle-donne-2025", "ga-programme-2024"]
+      "sources": ["ga-programme-2026-12", "ga-site-programme-2026-12", "re-regalien-2025", "re-nouvelle-donne-2025", "ensemble-2024"]
     },
     "themes": {
       "economie": {
@@ -203,7 +202,7 @@
     "re-site": { "titre": "Renaissance, parti politique français : Progrès, Europe, République", "editeur": "Renaissance", "date": null, "consulte": "2026-10-26", "url": "https://parti-renaissance.fr/", "type": "parti" },
     "re-regalien-2025": { "titre": "Une République ferme, une France apaisée (convention thématique)", "editeur": "Renaissance", "date": "2025-05-26", "consulte": "2026-10-26", "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf", "type": "parti" },
     "re-nouvelle-donne-2025": { "titre": "Pour une nouvelle donne économique et climatique (conventions thématiques)", "editeur": "Renaissance", "date": "2025-07-21", "consulte": "2026-10-26", "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf", "type": "parti" },
-    "ga-programme-2024": { "titre": "Programme (législatives de 2024)", "editeur": "Gabriel Attal (site officiel)", "date": null, "consulte": "2026-10-26", "url": "https://gabrielattal.fr/pages/1FEfzGXN5ynz28wiZ1970b/programme", "type": "parti" },
+    "re-statuts-2022": { "titre": "Statuts de Renaissance (17 septembre 2022), article 3", "editeur": "Renaissance", "date": "2022-09-17", "consulte": "2026-12-22", "url": "https://utilisateur.parti-renaissance.fr/assets/static/Statuts-Renaissance.pdf", "type": "parti" },
     "ensemble-2024": { "titre": "Ensemble pour la République, élections législatives du 30 juin et du 7 juillet 2024", "editeur": "Ensemble pour la République", "date": null, "consulte": "2026-10-26", "url": "https://ensemble-2024.fr/", "type": "parti" },
     "bdt-nuances-2026": { "titre": "Municipales : les nuances politiques attribuées aux candidats dans les communes de 3.500 habitants et plus", "editeur": "Banque des Territoires", "date": null, "consulte": "2026-10-26", "url": "https://www.banquedesterritoires.fr/municipales-les-nuances-politiques-attribuees-aux-candidats-dans-les-communes-de-3500-habitants-et", "type": "presse" },
     "an-attal": { "titre": "M. Gabriel Attal, Hauts-de-Seine (10e circonscription)", "editeur": "Assemblée nationale", "date": null, "consulte": "2026-10-26", "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA722190", "type": "officiel" },

@@ -45,7 +45,7 @@ def check_host(urls: list[str]) -> int:
 
 
 def main() -> int:
-    docs = [Path(arg) for arg in sys.argv[1:]] or [CONTENT_DIR / "perimetre.json", CONTENT_DIR / "sondages.json", *fiche_paths()]
+    docs = [Path(arg) for arg in sys.argv[1:]] or [*(CONTENT_DIR / f"{name}.json" for name in ("perimetre", "sondages", "themes")), *fiche_paths()]
     urls = sorted({s["url"] for path in docs for s in load_json(path)["sources"].values()})
     by_host: dict[str, list[str]] = {}
     for url in urls:

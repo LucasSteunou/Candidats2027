@@ -1,7 +1,7 @@
 {
   "id": "roussel",
   "nom": "Fabien Roussel",
-  "maj": "2026-12-18",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Parti communiste français",
     "sigle": "PCF",
@@ -25,7 +25,7 @@
     "parti": [
       { "date": "2018-11", "titre": "Fabien Roussel secrétaire national", "texte": "Élu secrétaire national du PCF en novembre 2018, réélu en 2023 et reconduit au congrès de juillet 2026.", "sources": ["sudradio-bio-roussel"] },
       { "date": "2022-04-10", "titre": "Présidentielle de 2022", "texte": "Fabien Roussel obtient 2,28 % des suffrages exprimés, soit un peu plus de 800 000 voix.", "sources": ["cc-2022", "lcp-candidature-2026-09-06"] },
-      { "date": "2026-05", "titre": "Cahier « Paix et défense nationale »", "texte": "Le PCF publie, dans sa série de « cahiers thématiques des Jours heureux », ses propositions de politique étrangère et de défense.", "sources": ["pcf-cahier-paix-2026"] },
+      { "date": "2026-05", "titre": "Cahier « Paix & défense nationale »", "texte": "Le PCF publie, dans sa série de « cahiers thématiques des Jours heureux », ses propositions de politique étrangère et de défense.", "sources": ["pcf-cahier-paix-2026"] },
       { "date": "2026-09-06", "titre": "Vote des militants", "texte": "Consultés du 3 au 6 septembre, les militants approuvent à 72 % la candidature de Fabien Roussel, après un texte en faveur d'une candidature communiste adopté à 61,4 % en juin.", "sources": ["lcp-candidature-2026-09-06"] }
     ],
     "candidat": [
@@ -42,8 +42,7 @@
       { "libelle": "Cote d'adhésion (Odoxa pour Public Sénat)", "valeur": "15 % (−2 points)", "date": "2026-12", "sources": ["odoxa-2026-12"] },
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "20 % (+3 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "18 % (stable)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "20 % des personnes interrogées ont une bonne image de Fabien Roussel (+3 points). Auprès des électeurs de gauche, il obtient 42 % (+7 points), derrière Jean-Luc Mélenchon (52 %) et François Ruffin (48 %), à égalité avec Raphaël Glucksmann (42 %).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },

@@ -1,177 +1,79 @@
 import { useState } from "react";
 
-import {
-  WINDOW_DAYS,
-  candidatePolls,
-  candidatures,
-  fmtDate,
-  fmtNumber,
-  fmtPct,
-  fmtTimestamp,
-  isActive,
-  lastName,
-  latestPollDate,
-  pollDomain,
-  scoreValue,
-  sondages,
-} from "./content.js";
-import { ClampText, Fold, PageTitle, SourceChips, go } from "./ui.jsx";
+import TrendChart from "./TrendChart.jsx";
+import { activeCandidatures, sondages } from "./content.js";
+import { fmtDate, fmtPct, fmtScore, fmtTimestamp, lastName, plural } from "./format.js";
+import { WINDOW_DAYS, candidatePolls, latestPollDate, scoreValue } from "./polls.js";
+import { Link } from "./router.jsx";
+import { Fold, PageTitle, Prose, Refs, Section } from "./ui.jsx";
 
 // A candidate not on the ballot of a hypothesis: shown in the tables and named in the reading note.
 const ABSENT = "–";
+const FIRST_POLLS = 6;
+const LIST = new Intl.ListFormat("fr");
 
-const W = 320;
-const H = 140;
-const M = { top: 10, right: 46, bottom: 22, left: 26 };
-const MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+const RANKED = activeCandidatures
+  .map((c) => ({ c, latest: candidatePolls(c.id).latest }))
+  .filter((r) => r.latest)
+  .sort((a, b) => b.latest.value - a.latest.value);
+const UNTESTED = activeCandidatures.filter((c) => !candidatePolls(c.id).latest);
+const TESTED = activeCandidatures.filter((c) => candidatePolls(c.id).points.length);
+const POLLS = [...sondages.sondages].sort((a, b) => b.terrain[1].localeCompare(a.terrain[1]));
 
-const ROWS = candidatures.map((c) => ({ c, ...candidatePolls(c.id) }));
-// The ranking and the trend list show active candidatures; a withdrawn one keeps its chart on its fiche.
-const ACTIVE_ROWS = ROWS.filter((r) => isActive(r.c));
-const Y_MAX = Math.ceil(Math.max(...ROWS.flatMap((r) => r.points.flatMap((p) => p.scores))) / 10) * 10;
-
-function monthTicks([start, end]) {
-  const ticks = [];
-  const d = new Date(start);
-  d.setUTCDate(1);
-  d.setUTCMonth(d.getUTCMonth() + 1);
-  for (; d.getTime() <= end; d.setUTCMonth(d.getUTCMonth() + 1)) ticks.push(d.getTime());
-  return ticks;
-}
-
-/** Small time chart: one dot per poll (its scores span a vertical bar), the rolling average as a line. */
-export function TrendChart({ points, line, yMax, xDomain, label, describe }) {
-  const [active, setActive] = useState(null);
-  const x = (d) => M.left + ((d - xDomain[0]) / (xDomain[1] - xDomain[0])) * (W - M.left - M.right);
-  const y = (v) => H - M.bottom - (v / yMax) * (H - M.top - M.bottom);
-
-  // Any touch or drag on the chart selects the poll nearest in time (then in height, for polls ending the same day),
-  // so a fingertip never has to land on a dot.
-  const pick = (e) => {
-    const box = e.currentTarget.getBoundingClientRect();
-    if (!box.width) return;
-    const px = ((e.clientX - box.left) * W) / box.width;
-    const py = ((e.clientY - box.top) * H) / box.height;
-    const distance = (p) => Math.abs(x(p.date) - px) * 100 + Math.abs(y(p.value) - py);
-    setActive(points.reduce((best, p) => (distance(p) < distance(best) ? p : best)));
-  };
-  const step = yMax > 20 ? 10 : 5;
-  const yTicks = Array.from({ length: yMax / step + 1 }, (_, i) => i * step);
-  const last = line.at(-1);
-  const path = line.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p.value).toFixed(1)}`).join("");
-
+function Averages() {
+  const max = Math.ceil(Math.max(...RANKED.map((r) => scoreValue(r.latest.max))) / 10) * 10;
+  const at = (score) => `${(scoreValue(score) / max) * 100}%`;
+  const ticks = Array.from({ length: max / 10 + 1 }, (_, i) => i * 10);
   return (
-    <figure className="trend">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} onPointerDown={pick} onPointerMove={pick}>
-        {yTicks.map((t) => (
-          <g key={t}>
-            <line className="grid" x1={M.left} x2={W - M.right} y1={y(t)} y2={y(t)} />
-            <text className="tick" x={M.left - 6} y={y(t)} dy="0.32em" textAnchor="end">
+    <div className="sheet">
+      <div className="ranges-axis" aria-hidden="true">
+        <span className="ranges-scale">
+          {ticks.map((t) => (
+            <span key={t} style={{ left: at(t) }}>
               {t}
-            </text>
-          </g>
-        ))}
-        {monthTicks(xDomain).map((t) => (
-          <text key={t} className="tick" x={x(t)} y={H - 6} textAnchor="middle">
-            {MONTHS[new Date(t).getUTCMonth()]}
-          </text>
-        ))}
-        {active ? <line className="crosshair" x1={x(active.date)} x2={x(active.date)} y1={M.top} y2={H - M.bottom} /> : null}
-        {line.length > 1 ? <path className="trend-line" d={path} /> : null}
-        {points.map((p, pi) => (
-          <line
-            key={`range-${pi}`}
-            className="trend-range"
-            x1={x(p.date)}
-            x2={x(p.date)}
-            y1={y(Math.min(...p.scores))}
-            y2={y(Math.max(...p.scores))}
-          />
-        ))}
-        {points.map((p, pi) => (
-          <circle
-            key={`${pi}-${p.date}`}
-            className={p === active ? "trend-dot is-active" : "trend-dot"}
-            cx={x(p.date)}
-            cy={y(p.value)}
-            r={p === active ? 5 : 3}
-            tabIndex="0"
-            aria-label={describe(p)}
-            onFocus={() => setActive(p)}
-          />
-        ))}
-        {last ? (
-          <>
-            <circle className="trend-end" cx={x(last.date)} cy={y(last.value)} r="4" />
-            <text className="end-label" x={x(last.date) + 8} y={y(last.value)} dy="0.32em">
-              {fmtPct(last.value)}
-            </text>
-          </>
-        ) : null}
-      </svg>
-      <figcaption className="readout" aria-live="polite">
-        {active ? describe(active) : "Touchez ou faites glisser le doigt sur la courbe pour le détail d’un sondage."}
-      </figcaption>
-    </figure>
-  );
-}
-
-function describePoll(line) {
-  return ({ poll, date, scores, raw }) => {
-    const avg = line.find((p) => p.date === date);
-    const sorted = [...raw].sort((a, b) => scoreValue(a) - scoreValue(b));
-    const lo = sorted[0];
-    const hi = sorted.at(-1);
-    const range = lo === hi ? fmtPct(lo) : `${fmtNumber(lo)} à ${fmtPct(hi)}`;
-    const hyp = `${scores.length} hypothèse${scores.length > 1 ? "s" : ""}`;
-    return `${poll.institut}, terrain du ${fmtDate(poll.terrain[0])} au ${fmtDate(poll.terrain[1])} : ${range} (${hyp}). Moyenne ${WINDOW_DAYS} jours : ${fmtPct(avg.value)}.`;
-  };
-}
-
-export function CandidateTrend({ id }) {
-  const row = ROWS.find((r) => r.c.id === id);
-  if (!row?.points.length) return <p className="muted">Pas de sondage saisi pour ce candidat.</p>;
-  return (
-    <TrendChart
-      points={row.points}
-      line={row.line}
-      yMax={Y_MAX}
-      xDomain={pollDomain}
-      label={`Intentions de vote pour ${row.c.nom}, moyenne actuelle ${fmtPct(row.line.at(-1).value)}`}
-      describe={describePoll(row.line)}
-    />
-  );
-}
-
-function AverageBars() {
-  const ranked = ACTIVE_ROWS.filter((r) => r.latest).sort((a, b) => b.latest.value - a.latest.value);
-  const absent = ACTIVE_ROWS.filter((r) => !r.latest);
-  const max = ranked[0]?.latest.value ?? 1;
-  return (
-    <>
-      <ol className="bars">
-        {ranked.map(({ c, latest }) => (
-          <li key={c.id}>
-            <span className="bar-name">
-              {c.fiche ? (
-                <button type="button" className="text-link" onClick={() => go(`/c/${c.id}/popularite`)}>
-                  {c.nom}
-                </button>
-              ) : (
-                c.nom
-              )}
-              <small> · {latest.n} sondage{latest.n > 1 ? "s" : ""}</small>
             </span>
-            <span className="bar-track">
-              <span className="bar" style={{ width: `${(latest.value / max) * 100}%` }} />
-              <span className="bar-value">{fmtPct(latest.value)}</span>
+          ))}
+        </span>
+      </div>
+      <ol className="ranges" style={{ "--steps": max / 10 }}>
+        {RANKED.map(({ c, latest }) => (
+          <li key={c.id}>
+            <Link to={`/c/${c.id}/popularite`}>{c.nom}</Link>
+            <span className="range-value">
+              <span className="num">{fmtPct(latest.value)}</span>
+              <span className="visually-hidden">
+                {" "}
+                en moyenne, de {fmtScore(latest.min)} à {fmtPct(latest.max)}, {plural(latest.n, "sondage")}
+              </span>
+            </span>
+            <span className="range-track" aria-hidden="true">
+              <span className="range-bar" style={{ left: at(latest.min), right: `calc(100% - ${at(latest.max)})` }} />
+              <span className="range-dot" style={{ left: at(latest.value) }} />
             </span>
           </li>
         ))}
       </ol>
-      {absent.length ? (
-        <p className="muted">Non testés dans les sondages saisis sur la période : {absent.map((r) => r.c.nom).join(", ")}.</p>
-      ) : null}
+      <p className="sheet-note">
+        Point : la moyenne. Trait : du score le plus bas au plus haut publié sur la période. Marge d’erreur d’un sondage : environ 1
+        à 3 points.
+        {UNTESTED.length ? ` Non testés sur la période : ${UNTESTED.map((c) => c.nom).join(", ")}.` : ""}
+      </p>
+    </div>
+  );
+}
+
+function Evolution() {
+  const [id, setId] = useState(RANKED[0].c.id);
+  return (
+    <>
+      <div className="chips" role="group" aria-label="Candidat mis en avant">
+        {TESTED.map((c) => (
+          <button key={c.id} type="button" className="chip" aria-pressed={c.id === id} onClick={() => setId(c.id)}>
+            {lastName(c.nom)}
+          </button>
+        ))}
+      </div>
+      <TrendChart id={id} context={TESTED.map((c) => c.id)} />
     </>
   );
 }
@@ -181,13 +83,13 @@ function PollTable({ poll }) {
     lastName(sondages.noms[a]).localeCompare(lastName(sondages.noms[b]), "fr"),
   );
   return (
-    <div className="table-scroll">
-      <table className="poll-table">
+    <div className="table-scroll" tabIndex="0" role="region" aria-label={`Scores du sondage ${poll.institut}`}>
+      <table>
         <thead>
           <tr>
             <th scope="col">Candidat</th>
             {poll.hypotheses.map((h, i) => (
-              <th key={h.nom} scope="col" title={h.nom}>
+              <th key={h.nom} scope="col">
                 H{i + 1}
               </th>
             ))}
@@ -198,7 +100,7 @@ function PollTable({ poll }) {
             <tr key={id}>
               <th scope="row">{sondages.noms[id]}</th>
               {poll.hypotheses.map((h) => (
-                <td key={h.nom}>{h.scores[id] === undefined ? ABSENT : fmtNumber(h.scores[id])}</td>
+                <td key={h.nom}>{h.scores[id] === undefined ? ABSENT : fmtScore(h.scores[id])}</td>
               ))}
             </tr>
           ))}
@@ -225,81 +127,69 @@ function PollLegend({ poll }) {
   );
 }
 
-export default function SondagesView() {
-  const polls = [...sondages.sondages].sort((a, b) => b.terrain[1].localeCompare(a.terrain[1]));
+function Polls() {
+  const [all, setAll] = useState(false);
   return (
-    <section className="page">
-      <PageTitle title="Intentions de vote au 1er tour">
-        <p className="lead">
-          Moyenne sur {WINDOW_DAYS} jours au {fmtTimestamp(latestPollDate)}, calculée de la même façon pour tous : chaque
-          sondage compte une fois (moyenne de ses hypothèses, c’est-à-dire des scénarios de candidats, où le candidat est
-          testé). Un sondage n’est pas une prévision ; la marge d’erreur va d’environ 1 à 3 points.
+    <>
+      <Fold title="Comment lire les tableaux">
+        <p>
+          Chaque colonne (H1, H2…) est une <strong>hypothèse</strong> : un bulletin complet que l’institut soumet aux sondés. D’une
+          hypothèse à l’autre, seuls quelques candidats changent, par exemple Philippe et Attal tous deux présents, ou un seul des
+          deux.
         </p>
-        <div className="muted texte">
-          <ClampText text={`${polls.length} sondages saisis à ce jour. ${sondages.note}`} limit={140} />
-        </div>
+        <p>
+          Chaque ligne donne le score d’un candidat, en % des suffrages exprimés ; une colonne fait environ 100 %. Un « {ABSENT} »
+          signale un candidat absent de l’hypothèse : ce n’est pas un zéro. Toutes les hypothèses testées figurent ici.
+        </p>
+        <Prose text={sondages.note} limit={400} />
+      </Fold>
+      {POLLS.slice(0, all ? undefined : FIRST_POLLS).map((poll) => (
+        <Fold
+          key={poll.id}
+          level="h3"
+          title={poll.institut}
+          note={`${fmtDate(poll.terrain[0]).replace(/ \d{4}$/, "")} – ${fmtDate(poll.terrain[1])}`}
+        >
+          <p className="note">
+            Pour {LIST.format(poll.commanditaires)}. {poll.echantillon.replace(/\.?$/, ".")} <Refs ids={poll.sources} registry={sondages.sources} />
+          </p>
+          <PollLegend poll={poll} />
+          <PollTable poll={poll} />
+        </Fold>
+      ))}
+      {all ? null : (
+        <button type="button" className="button" onClick={() => setAll(true)}>
+          Voir les {POLLS.length - FIRST_POLLS} plus anciens
+        </button>
+      )}
+    </>
+  );
+}
+
+export default function SondagesView() {
+  return (
+    <div className="page">
+      <PageTitle title="Sondages du 1er tour">
+        <p className="lead">
+          Chaque sondage compte une fois, quel que soit le nombre d’hypothèses testées. Un sondage mesure un moment ; ce n’est pas une
+          prévision.
+        </p>
       </PageTitle>
-
-      <div className="fold-list">
-        <Fold title={`Moyenne sur ${WINDOW_DAYS} jours`} level="h2" open>
-          <div className="sous-theme">
-            <AverageBars />
-          </div>
-        </Fold>
-
-        <Fold title="Évolution par candidat" level="h2">
-          <div className="sous-theme">
-            <p className="muted">
-              Point : un sondage (moyenne de ses hypothèses) ; le trait va de son score le plus bas au plus haut. Ligne :
-              moyenne sur {WINDOW_DAYS} jours. Même échelle pour tous.
-            </p>
-            <div className="multiples">
-              {ACTIVE_ROWS.filter((r) => r.points.length).map(({ c, line }) => (
-                <Fold key={c.id} title={c.nom} note={`Moyenne ${fmtPct(line.at(-1).value)}`}>
-                  <div className="fold-body">
-                    <CandidateTrend id={c.id} />
-                  </div>
-                </Fold>
-              ))}
-            </div>
-          </div>
-        </Fold>
-
-        <Fold title="Détail des sondages" level="h2" note={`${polls.length} sondages`}>
-          <div className="sous-theme">
-            <div className="how-to">
-              <h3>Comment lire les tableaux</h3>
-              <p>
-                Chaque colonne (H1, H2…) est une <strong>hypothèse</strong> : un bulletin complet que l’institut soumet aux
-                sondés. D’une hypothèse à l’autre, seuls quelques candidats changent, par exemple Philippe et Attal tous deux
-                présents, ou un seul des deux.
-              </p>
-              <ul>
-                <li>Chaque ligne est un candidat, avec son propre score en % des suffrages exprimés. Une colonne fait environ 100 %.</li>
-                <li>Un « {ABSENT} » : candidat absent de cette hypothèse. Ce n’est pas un 0.</li>
-                <li>Toutes les hypothèses sont affichées, sans en privilégier une. Le tableau défile horizontalement.</li>
-              </ul>
-            </div>
-            <div>
-              {polls.map((poll) => (
-                <Fold
-                  key={poll.id}
-                  title={`${poll.institut} pour ${poll.commanditaires.join(" et ")}`}
-                  note={`Terrain du ${fmtDate(poll.terrain[0])} au ${fmtDate(poll.terrain[1])}`}
-                >
-                  <div className="fold-body">
-                    <p className="muted">
-                      {poll.echantillon} <SourceChips ids={poll.sources} registry={sondages.sources} />
-                    </p>
-                    <PollTable poll={poll} />
-                    <PollLegend poll={poll} />
-                  </div>
-                </Fold>
-              ))}
-            </div>
-          </div>
-        </Fold>
-      </div>
-    </section>
+      <Section title={`Moyenne sur ${WINDOW_DAYS} jours`} aside={`au ${fmtTimestamp(latestPollDate)}`}>
+        <Averages />
+      </Section>
+      <Section title="Évolution">
+        <p className="note">
+          Ligne : moyenne sur {WINDOW_DAYS} jours. Point : un sondage, avec un trait de son score le plus bas au plus haut. En gris,
+          les autres candidats.
+        </p>
+        <Evolution />
+      </Section>
+      <Section title="Tous les sondages" aside={plural(POLLS.length, "sondage")}>
+        <div className="folds">
+          <Polls />
+        </div>
+      </Section>
+    </div>
   );
 }

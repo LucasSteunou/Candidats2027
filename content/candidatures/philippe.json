@@ -42,8 +42,7 @@
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "23 % (−4 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "20 % (−2 points)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Groupe Horizons & Indépendants à l'Assemblée nationale", "valeur": "30 membres et 7 apparentés", "date": "2026-10-08", "sources": ["an-groupes-2026"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "23 % des Français ont une bonne image d'Édouard Philippe (−4 points). Auprès des électeurs d'Emmanuel Macron, il est en tête du classement, à 54 % (−8 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },

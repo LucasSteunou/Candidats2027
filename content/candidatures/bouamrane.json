@@ -1,7 +1,7 @@
 {
   "id": "bouamrane",
   "nom": "Karim Bouamrane",
-  "maj": "2026-12-17",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "La France humaine et forte",
     "sigle": null,
@@ -31,14 +31,13 @@
       { "date": "2020", "titre": "Maire de Saint-Ouen", "texte": "Battu en 2014, il est élu maire en 2020. Il développe la police municipale et instaure en juillet 2025 un couvre-feu pour les mineurs non accompagnés de moins de 16 ans.", "sources": ["lcp-portrait-2026-06-09"] },
       { "date": "2026-03", "titre": "Réélu maire", "texte": "Sa liste arrive en tête au premier tour des municipales avec 46,63 % des voix ; il est réélu au second tour, dans une triangulaire.", "sources": ["lcp-portrait-2026-06-09"] },
       { "date": "2026-06-09", "titre": "Candidature pour 2027", "texte": "« J'y vais pour gagner », déclare-t-il sur France Inter, en se présentant comme un rempart à la fois contre LFI et contre le RN.", "sources": ["lcp-portrait-2026-06-09", "brut-candidature-2026-06"] },
-      { "date": "2026-12-03", "titre": "Retrait de la candidature", "texte": "Annonce sur BFMTV qu'il se retire au profit de Raphaël Glucksmann, « le meilleur candidat pour incarner la social-démocratie ». Il affirme n'avoir « rien négocié du tout » et appelle François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne.", "sources": ["lcp-bouamrane-retrait-2026-12-03", "citoyens-bouamrane-2026-12-03"] }
+      { "date": "2026-12-03", "titre": "Retrait de la candidature", "texte": "Annonce sur BFMTV qu'il se retire au profit de Raphaël Glucksmann, « le meilleur candidat pour incarner la social-démocratie ». Il appelle François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne.", "sources": ["lcp-bouamrane-retrait-2026-12-03", "citoyens-bouamrane-2026-12-03"] }
     ]
   },
   "popularite": {
     "chiffres_cles": [
       { "libelle": "Premier tour des municipales de Saint-Ouen", "valeur": "46,63 %", "date": "2026-03", "sources": ["lcp-portrait-2026-06-09"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [],
   "controverses": [],

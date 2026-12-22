@@ -1,14 +1,14 @@
 {
   "id": "ruffin",
   "nom": "François Ruffin",
-  "maj": "2026-11-21",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Debout !",
     "sigle": null,
     "fondation": "2017",
     "positionnement": {
       "auto_definition": {
-        "texte": "« Debout! est une plateforme nationale présidée par François Ruffin avec inscription libre facilitant l'engagement politique de militantes, sympathisants, citoyens, de tous horizons. » Le mouvement se dit « une force collective qui n'exclut pas mais qui rassemble ».",
+        "texte": "Debout ! se présente comme « une plateforme nationale présidée par François Ruffin », avec inscription libre, qui « facilite l'engagement politique de militantes, sympathisants, citoyens, de tous horizons », et comme « une force collective qui rassemble ».",
         "sources": ["debout-mouvement"]
       },
       "nuance_ministere": {
@@ -38,8 +38,7 @@
     "chiffres_cles": [
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "19 % (+1 point)", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] },
       { "libelle": "Bonne image auprès des électeurs de gauche (Elabe)", "valeur": "45 %, premier", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "19 % des Français ont une bonne image de François Ruffin (+1 point). Auprès des électeurs de gauche, il retrouve la première place avec 45 % (stable).", "date": "2026-07", "sources": ["elabe-observatoire-2026-08"] }
@@ -63,7 +62,7 @@
       "economie": {
         "mesures": [
           { "sous_theme": "finances-publiques", "intitule": "Plan de redressement des finances publiques", "detail": "Pour le budget 2027, entre 48 et 62 Md€ de mesures par rapport à 2026 : 22 Md€ d'économies (niches fiscales, aides aux entreprises, prix des produits de santé) et 26 à 44,5 Md€ de recettes nouvelles. Taxe Zucman de 2 % par an sur les patrimoines supérieurs à 100 M€ (18,5 Md€ selon le plan), droits de succession alourdis pour les plus grosses transmissions, « dividende climatique » de 2 % prélevé sur les entreprises qui versent des dividendes (plus de 6 Md€), contribution exceptionnelle sur les surprofits pétroliers.", "origine": "programme-2027", "date": "2026-10", "sources": ["nous-redressement"] },
-          { "sous_theme": "travail-emploi", "intitule": "Un statut des travailleurs essentiels", "detail": "Pour les femmes de ménage, AVS, caristes, agriculteurs et autres métiers « qui ont tenu le pays debout » : heures avant 8 h et après 18 h payées double, coupures de plus de deux heures rémunérées, fin des temps partiels subis, salaires indexés sur l'inflation et un trimestre de retraite supplémentaire pour quatre trimestres cotisés dans un métier pénible.", "origine": "programme-2027", "date": "2026-04", "sources": ["nous-travailleurs-essentiels"] },
+          { "sous_theme": "travail-emploi", "intitule": "Un statut des travailleurs essentiels", "detail": "Pour les femmes de ménage, AVS, caristes, agriculteurs et autres métiers qui « ont tenu le pays debout » : heures avant 8 h et après 18 h payées double, coupures de plus de deux heures rémunérées, fin des temps partiels subis, salaires indexés sur l'inflation et un trimestre de retraite supplémentaire pour quatre trimestres cotisés dans un métier pénible.", "origine": "programme-2027", "date": "2026-04", "sources": ["nous-travailleurs-essentiels"] },
           { "sous_theme": "industrie-commerce", "intitule": "Relocaliser 100 produits stratégiques", "detail": "Barrières douanières, taxes aux frontières et quotas d'importation ciblés sur 100 produits (acier, médicaments, armement, technologies vertes, numérique), « Buy French Act » réservant 80 % des commandes et aides publiques aux produits français, électricité plafonnée au coût de production pour l'industrie, pôle public du médicament, fin des négociations d'accords de libre-échange et refus du CETA.", "origine": "programme-2027", "date": "2026-10", "sources": ["nous-industrie"] },
           { "sous_theme": "pouvoir-achat", "intitule": "Leasing social pour 3 millions de « gros rouleurs »", "detail": "Une flotte publique de 3 millions de voitures électriques en cinq ans, louées 100 à 200 € par mois, et un crédit d'impôt couvrant environ 30 % des trajets domicile-travail en voiture.", "origine": "programme-2027", "date": "2026-10", "sources": ["nous-redressement"] }
         ],
@@ -76,7 +75,7 @@
           "droits-succession": { "valeur": "Hausse", "origine": "programme-2027", "date": "2026-10", "precision": "Taux marginal de 50 % au-delà de 6 M€ et taxation des plus-values latentes à la transmission pour le 1 % le plus riche ; abattement porté de 100 000 à 200 000 €.", "sources": ["nous-redressement"] },
           "taux-is": { "non_communique": "2026-10-26" },
           "impots-production": { "non_communique": "2026-10-26", "precision": "Juge que leur baisse « a principalement bénéficié aux services et à la grande distribution », sans proposition chiffrée.", "sources": ["nous-industrie"] },
-          "age-legal": { "valeur": 60, "origine": "programme-2027", "date": "2026-04", "precision": "Citée comme une mesure « ancrée dans la continuité des acquis du Nouveau Front Populaire », sans détail sur sa mise en œuvre.", "sources": ["nous-travailleurs-essentiels"] },
+          "age-legal": { "valeur": 60, "origine": "programme-2027", "date": "2026-04", "precision": "Citée comme mesure d'un programme « ancré dans la continuité des acquis du Nouveau Front populaire », sans détail sur sa mise en œuvre.", "sources": ["nous-travailleurs-essentiels"] },
           "duree-cotisation": { "non_communique": "2026-10-26" },
           "financement-retraites": { "non_communique": "2026-10-26" },
           "smic": { "valeur": "Autre", "origine": "programme-2027", "date": "2026-04", "precision": "« Le SMIC à 1 600€ », sans préciser s'il s'agit d'un montant brut ou net.", "sources": ["nous-travailleurs-essentiels"] },
@@ -168,7 +167,7 @@
         ],
         "reponses": {
           "revenu-agricole": { "valeur": "Prix minimums pour les principales denrées, fondés sur les coûts de production et la rémunération du travail, et interdiction d'importer en dessous de ces prix planchers.", "origine": "programme-2027", "date": "2026-10", "sources": ["nous-agriculture"] },
-          "pesticides": { "valeur": "Plus strictes", "origine": "programme-2027", "date": "2026-10", "precision": "« Sortir pas à pas des intrants de synthèse », sans objectif chiffré.", "sources": ["nous-agriculture"] },
+          "pesticides": { "valeur": "Plus strictes", "origine": "programme-2027", "date": "2026-10", "precision": "Une agriculture « qui sorte pas à pas des intrants de synthèse », sans objectif chiffré.", "sources": ["nous-agriculture"] },
           "pac": { "valeur": "Attribuer les aides selon le travail présent sur les fermes et les premiers hectares plutôt que selon la seule surface, et plafonner ce qui va aux plus grandes exploitations.", "origine": "programme-2027", "date": "2026-10", "sources": ["nous-agriculture"] }
         }
       }

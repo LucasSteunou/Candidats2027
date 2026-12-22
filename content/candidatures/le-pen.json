@@ -1,7 +1,7 @@
 {
   "id": "le-pen",
   "nom": "Marine Le Pen",
-  "maj": "2026-12-17",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Rassemblement national",
     "sigle": "RN",
@@ -45,8 +45,7 @@
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "35 % (stable)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Groupe RN à l'Assemblée nationale", "valeur": "118 membres", "date": "2026-10-08", "sources": ["an-groupes-2026"] },
       { "libelle": "Score au premier tour de la présidentielle 2022", "valeur": "23,15 %", "date": "2022-04-10", "sources": ["cc-2022"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "34 % des personnes interrogées ont une bonne image de Marine Le Pen (−1 point) ; elle conserve la première place, devant Jordan Bardella (34 %, +1 point). Auprès des électeurs de Marine Le Pen et d'Éric Zemmour, elle obtient 87 % (−4 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
@@ -129,7 +128,7 @@
           "duree-cotisation": { "valeur": "Autre", "origine": "declaration", "date": "2026-11", "precision": "De 160 trimestres (40 annuités) pour ceux qui ont commencé à travailler avant 20 ans à 168 trimestres (42 annuités) pour ceux entrés dans la vie active après 23 ans.", "sources": ["ps-retraites-2026-11-17", "fi-retraites-2026-11-18"] },
           "financement-retraites": { "valeur": "Pilier de capitalisation obligatoire et universel, alimenté par le Fonds de réserve pour les retraites et par 12 Md€ par an de cotisations réorientées (1 % logement, Fnal, moitié de la formation professionnelle), et durcissement des règles d'acquisition des droits.", "origine": "declaration", "date": "2026-11", "precision": "« Notre réforme des retraites est pleinement financée », selon la candidate. Le RN évalue le coût brut à 18,6 Md€ en 2032 et annonce un solde positif de 4,7 Md€ cette année-là ; les gains de croissance attendus ne sont pas intégrés au chiffrage.", "sources": ["ps-retraites-2026-11-17", "lcp-capitalisation-2026-11-17"] },
           "smic": { "non_communique": "2026-10-25", "precision": "Pas de hausse du SMIC annoncée. En 2022 : exonération de cotisations patronales pour les entreprises qui augmentent les salaires de 10 %.", "sources": ["mlp-22mesures-2022"] },
-          "duree-travail": { "valeur": 35, "origine": "ancien-programme", "date": "2022", "precision": "« Stabiliser la législation relative au temps de travail », y compris la défiscalisation des heures supplémentaires.", "sources": ["rn-livret-entreprise"] },
+          "duree-travail": { "valeur": 35, "origine": "ancien-programme", "date": "2022", "precision": "« Stabiliser la législation sur le temps de travail », y compris la défiscalisation des heures supplémentaires.", "sources": ["rn-livret-entreprise"] },
           "assurance-chomage": { "non_communique": "2026-10-25" },
           "prix-energie": { "valeur": "Baisser la TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité.", "origine": "ancien-programme", "date": "2022", "sources": ["mlp-22mesures-2022"] },
           "encadrement-prix": { "non_communique": "2026-10-25" },
@@ -177,7 +176,7 @@
       },
       "immigration": {
         "mesures": [
-          { "sous_theme": "immigration-legale", "intitule": "Référendum sur l'immigration", "detail": "« Arrêter l'immigration incontrôlée en donnant la parole aux Français par référendum » : fin du regroupement familial, aides sociales réservées aux Français, prestations de solidarité conditionnées à cinq ans de travail, retour des étrangers sans emploi depuis un an.", "origine": "ancien-programme", "date": "2022", "sources": ["mlp-22mesures-2022"] }
+          { "sous_theme": "immigration-legale", "intitule": "Référendum sur l'immigration", "detail": "« Arrêter l'immigration incontrôlée en donnant la parole aux Français » par référendum : fin du regroupement familial, aides sociales réservées aux Français, prestations de solidarité conditionnées à cinq ans de travail, retour des étrangers sans emploi depuis un an.", "origine": "ancien-programme", "date": "2022", "sources": ["mlp-22mesures-2022"] }
         ],
         "reponses": {
           "titres-sejour": { "valeur": "Baisse", "origine": "ancien-programme", "date": "2022", "precision": "« Mettre fin à l'immigration de peuplement et au regroupement familial ». Le plan budgétaire d'octobre 2026 compte 29 Md€ d'économies sur l'immigration en année pleine.", "sources": ["mlp-22mesures-2022", "ps-140md-2026-10-06"] },
@@ -206,7 +205,7 @@
           "budget-defense": { "non_communique": "2026-10-25", "precision": "Programme 2022 : budget de la défense porté à 55 Md€ en 2027 (montant en euros, pas en % du PIB).", "sources": ["mlp-22mesures-2022"] },
           "otan": { "valeur": "En sortir", "origine": "ancien-programme", "date": "2022", "precision": "Sortir du commandement intégré de l'OTAN.", "sources": ["montaigne-2022"] },
           "service-national": { "non_communique": "2026-10-25" },
-          "ukraine": { "valeur": "Maintenir l'aide financière six mois après l'élection, puis la cesser ; continuer à former les soldats ukrainiens et à leur fournir du matériel « pour qu'ils puissent se défendre ».", "origine": "declaration", "date": "2026-10", "sources": ["kyiv-ukraine-2026-09-17", "pm-ukraine-2026-10-15"] },
+          "ukraine": { "valeur": "Maintenir l'aide financière six mois après l'élection, puis la cesser ; continuer à former les soldats ukrainiens et à leur fournir du matériel pour leur défense.", "origine": "declaration", "date": "2026-10", "sources": ["kyiv-ukraine-2026-09-17", "pm-ukraine-2026-10-15"] },
           "proche-orient": { "valeur": "Dénoncer la reconnaissance par la France d'un État de Palestine, tout en défendant « l'existence de deux Etats » lorsque cet État « ne sera plus un Etat terroriste à la main du Hamas ».", "origine": "declaration", "date": "2026-12-03", "sources": ["lcp-palestine-2026-12-03"] }
         }
       },

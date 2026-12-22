@@ -1,7 +1,7 @@
 {
   "id": "retailleau",
   "nom": "Bruno Retailleau",
-  "maj": "2026-12-18",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Les Républicains",
     "sigle": "LR",
@@ -45,8 +45,7 @@
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "21 % (−5 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "24 % (stable)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Groupe Droite républicaine à l'Assemblée nationale", "valeur": "41 membres", "date": "2026-07-09", "sources": ["an-groupes-2026"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "21 % des Français ont une bonne image de Bruno Retailleau (−5 points). Auprès des électeurs d'Emmanuel Macron, il obtient 35 % (−3 points) ; auprès des électeurs de Marine Le Pen et d'Éric Zemmour, 30 % (−12 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
@@ -56,7 +55,7 @@
     {
       "titre": "« Régression vers les origines ethniques »",
       "date": "2023-07-05",
-      "faits": "Interrogé sur franceinfo après les émeutes de l'été 2023, alors qu'il préside le groupe LR au Sénat, il déclare au sujet de jeunes issus de l'immigration : « pour la deuxième, la troisième génération, il y a comme une sorte de régression vers les origines ethniques ». Des élus de gauche dénoncent des propos « racistes » ; Mathilde Panot (LFI) parle de « racisme crasse ».",
+      "faits": "Interrogé sur franceinfo après les émeutes de l'été 2023, alors qu'il préside le groupe LR au Sénat, il déclare au sujet de jeunes issus de l'immigration : « pour la deuxième, la troisième génération, il y a comme une sorte de régression vers les origines ethniques ». Des élus de gauche, dont Mathilde Panot et Clémentine Autain, dénoncent des propos « racistes ».",
       "statut_judiciaire": "aucune-procedure",
       "reponse": "Il maintient ses propos le jour même : « Je ne regrette rien du tout, je n'enlève rien du tout. » Il dit viser des jeunes qui « poursuivent un chemin inverse à celui qu'on attend d'eux, c'est-à-dire intégrer complètement le modèle républicain ».",
       "sources": ["ps-origines-2023-07-05", "thelocal-2023-07-05"]
@@ -79,7 +78,7 @@
     "themes": {
       "economie": {
         "mesures": [
-          { "sous_theme": "finances-publiques", "intitule": "Plan de redressement des finances publiques", "detail": "197 Md€ d'économies cumulées jusqu'en 2032, dont 51 Md€ « rendus aux Français » en baisses de prélèvements (21 Md€ pour les ménages, 30 Md€ pour les entreprises). L'effort porte sur l'État pour 96 Md€ (non-remplacement de 400 000 agents partant à la retraite, suppression d'opérateurs, budgets construits « sur la base zéro »), sur la sphère sociale pour 91 Md€ (dont 42 Md€ sur les retraites, 10 Md€ sur l'immigration et 4 Md€ sur les arrêts maladie) et sur les collectivités pour 10 Md€. Excédent primaire en 2030, déficit sous 3 % en 2031 et à 2,2 % en 2032 ; règle d'or inscrite dans la Constitution par référendum. Une partie des économies sur l'immigration dépend de la révision constitutionnelle.", "origine": "declaration", "date": "2026-10",
+          { "sous_theme": "finances-publiques", "intitule": "Plan de redressement des finances publiques", "detail": "197 Md€ d'économies cumulées jusqu'en 2032, dont 51 Md€ rendus aux Français en baisses de prélèvements (21 Md€ pour les ménages, 30 Md€ pour les entreprises). L'effort porte sur l'État pour 96 Md€ (non-remplacement de 400 000 agents partant à la retraite, suppression d'opérateurs, budgets construits « sur la base zéro »), sur la sphère sociale pour 91 Md€ (dont 42 Md€ sur les retraites, 10 Md€ sur l'immigration et 4 Md€ sur les arrêts maladie) et sur les collectivités pour 10 Md€. Excédent primaire en 2030, déficit sous 3 % en 2031 et à 2,2 % en 2032 ; règle d'or inscrite dans la Constitution par référendum. Une partie des économies sur l'immigration dépend de la révision constitutionnelle.", "origine": "declaration", "date": "2026-10",
             "chiffrages": [ { "auteur": "Bruno Retailleau", "montant": 197, "unite": "Md€ d'économies cumulées jusqu'en 2032", "sources": ["ps-economies-2026-10-12", "lcp-economies-2026-10-12"] } ],
             "sources": ["ps-economies-2026-10-12", "lcp-economies-2026-10-12"] },
           { "sous_theme": "retraites", "intitule": "Âge minimal à 63 ans, taux plein à 65 ans", "detail": "Départ possible dès 63 ans avec une décote de 7 % par an ; taux plein automatique à 65 ans « même si vous n'avez pas toutes vos annuités », cet âge étant ensuite lié à l'espérance de vie. Carrières longues : taux plein à 63 ans, avec une exonération de cotisations pour inciter à travailler jusqu'à 65 ans. Part de capitalisation « pour les jeunes », visant 25 à 30 % de leur future retraite (piste : cotisation de 1 % du salaire brut).", "origine": "declaration", "date": "2026-09",
@@ -126,7 +125,7 @@
       "social": {
         "mesures": [
           { "sous_theme": "education", "intitule": "Refonder l'école", "detail": "Traitement des professeurs relevé (+135 € nets par mois en début de carrière, environ +300 € en milieu de carrière), examen d'entrée en sixième et groupes de niveau, fin du passage automatique, vacances ramenées à la moyenne européenne, 1 000 établissements publics « libres » d'ici 2032, établissements de réinsertion pour les élèves de moins de 16 ans exclus à répétition, « contrat d'engagement des parents ».", "origine": "projet-parti", "date": "2026-09", "sources": ["lr-ecole-2026", "ps-ecole-2026-08-31"] },
-          { "sous_theme": "logement", "intitule": "« Mieux se loger et moins cher »", "detail": "Objectif d'1 million de logements supplémentaires en cinq ans : suppression du ZAN, loi d'urgence sur le modèle du chantier de Notre-Dame pour diviser par deux les délais, 9 000 € de TVA reversés à la commune par logement neuf, fin de l'encadrement des loyers et des interdictions de louer liées au DPE, statut du bailleur privé, expulsion administrative des squatteurs sous dix jours, quotas SRU remplacés par des objectifs négociés avec les communes.", "origine": "projet-parti", "date": "2026-05", "sources": ["lr-logement-2026", "jda-logement-2026-06-10"] }
+          { "sous_theme": "logement", "intitule": "« Mieux se loger, et moins cher »", "detail": "Objectif d'1 million de logements supplémentaires en cinq ans : suppression du ZAN, loi d'urgence sur le modèle du chantier de Notre-Dame pour diviser par deux les délais, 9 000 € de TVA reversés à la commune par logement neuf, fin de l'encadrement des loyers et des interdictions de louer liées au DPE, statut du bailleur privé, expulsion administrative des squatteurs sous dix jours, quotas SRU remplacés par des objectifs négociés avec les communes.", "origine": "projet-parti", "date": "2026-05", "sources": ["lr-logement-2026", "jda-logement-2026-06-10"] }
         ],
         "reponses": {
           "acces-soins": { "non_communique": "2026-10-26" },

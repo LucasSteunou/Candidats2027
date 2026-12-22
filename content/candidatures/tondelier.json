@@ -1,7 +1,7 @@
 {
   "id": "tondelier",
   "nom": "Marine Tondelier",
-  "maj": "2026-12-17",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Les Écologistes",
     "sigle": null,
@@ -48,8 +48,7 @@
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "17 % (+2 points)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Vote des adhérents sur l'accord avec LFI", "valeur": "67 % pour (participation : 75 %)", "date": "2026-12-13", "sources": ["lcp-eco-vote-2026-12-13"] },
       { "libelle": "Vote interne des Écologistes", "valeur": "86 %", "date": "2025-12-08", "sources": ["reporterre-primaire-2025-12-08"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "15 % des Français ont une bonne image de Marine Tondelier (stable). Auprès des électeurs de gauche, elle obtient 41 % (+3 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
@@ -195,7 +194,7 @@
     }
   },
   "sources": {
-    "eco-accueil": { "titre": "Les Écologistes, page d'accueil", "editeur": "Les Écologistes", "date": null, "consulte": "2026-10-26", "url": "https://www.lesecologistes.fr/", "type": "parti" },
+    "eco-accueil": { "titre": "Les Écologistes, page d'accueil (copie archivée du 17 novembre 2026)", "editeur": "Les Écologistes", "date": "2026-11-17", "consulte": "2026-12-22", "url": "https://web.archive.org/web/20261117005535/https://lesecologistes.fr/", "type": "parti" },
     "eco-programme-2026": { "titre": "Pour une prospérité écologique : le nouveau programme des Écologistes (juillet 2026)", "editeur": "Les Écologistes", "date": null, "consulte": "2026-10-26", "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf", "type": "parti" },
     "cf-plateforme-2025-12": { "titre": "Mise en consultation de la plateforme programmatique des Écologistes (Conseil fédéral des 13 et 14 décembre 2025)", "editeur": "Les Écologistes", "date": "2025-12-14", "consulte": "2026-10-26", "url": "https://cf.eelv.fr/wp-content/uploads/sites/6/2025/12/CF-2025-112-1314-MM-Urgence-programme-BP.pdf", "type": "parti" },
     "bdt-nuances-2026": { "titre": "Municipales : les nuances politiques attribuées aux candidats dans les communes de 3.500 habitants et plus", "editeur": "Banque des Territoires", "date": null, "consulte": "2026-10-26", "url": "https://www.banquedesterritoires.fr/municipales-les-nuances-politiques-attribuees-aux-candidats-dans-les-communes-de-3500-habitants-et", "type": "presse" },

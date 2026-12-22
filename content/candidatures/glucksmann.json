@@ -1,7 +1,7 @@
 {
   "id": "glucksmann",
   "nom": "Raphaël Glucksmann",
-  "maj": "2026-12-18",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Place publique",
     "sigle": "PP",
@@ -26,7 +26,7 @@
       { "date": "2018-11-06", "titre": "Création de Place publique", "texte": "Vingt-deux intellectuels, militants et élus emmenés par Raphaël Glucksmann publient dans Libération « l'acte de naissance » du mouvement, structuré autour de quatre « urgences » : écologique, démocratique, sociale et européenne.", "sources": ["ps-pp-lancement-2018"] },
       { "date": "2019-03-16", "titre": "Liste commune avec le PS aux européennes", "texte": "Le Parti socialiste désigne Raphaël Glucksmann comme tête de liste pour les élections européennes.", "sources": ["ps-tete-liste-2019"] },
       { "date": "2024-06", "titre": "Européennes 2024", "texte": "La liste PS-Place publique conduite par Raphaël Glucksmann obtient 13,8 %, en tête de la gauche.", "sources": ["lcp-livre-2026-05-26"] },
-      { "date": "2025-06", "titre": "Projet du parti", "texte": "Place publique publie le premier volet (« Acte 1 ») de son projet collectif, organisé en 50 chantiers.", "sources": ["lid-ecologie-2026-10-12", "pp-acte1"] },
+      { "date": "2025-06", "titre": "Projet du parti", "texte": "Place publique publie le premier volet (« Acte un ») de son projet collectif, organisé en 50 chantiers.", "sources": ["lid-ecologie-2026-10-12", "pp-acte1"] },
       { "date": "2026-10-11", "titre": "Primaire sociale-démocrate", "texte": "Raphaël Glucksmann l'emporte dès le premier tour avec 66,17 % des suffrages exprimés, devant Olivier Faure (14,46 %).", "sources": ["lcp-primaire-2026-10-11"] }
     ],
     "candidat": [
@@ -47,8 +47,7 @@
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "22 % (stable)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Primaire sociale-démocrate", "valeur": "66,17 %", "date": "2026-10-11", "sources": ["lcp-primaire-2026-10-11"] },
       { "libelle": "Liste PS-Place publique aux européennes 2024", "valeur": "13,8 %", "date": "2024-06", "sources": ["lcp-livre-2026-05-26"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "22 % des Français ont une bonne image de Raphaël Glucksmann (−2 points), à égalité avec François Hollande, premières personnalités de gauche. Auprès des électeurs de gauche, il obtient 42 % (+2 points).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
@@ -66,13 +65,13 @@
   ],
   "programme": {
     "etat": {
-      "texte": "Pas encore de programme présidentiel complet. Le candidat a présenté ses premières propositions dans son livre (mai 2026) et pendant la primaire. Le 9 novembre 2026, il a publié, avec Yannick Jadot, la première partie de son plan de révolution écologique (livret de 24 pages) ; la seconde partie (biodiversité, eau, agriculture, alimentation, pollutions, santé) est annoncée, et son programme complet l'est pour janvier 2027. Les autres positions viennent du projet de son parti, Place publique (« Acte 1 », juin 2025), distinct des annonces du candidat (badge Projet du parti).",
+      "texte": "Pas encore de programme présidentiel complet. Le candidat a présenté ses premières propositions dans son livre (mai 2026) et pendant la primaire. Le 9 novembre 2026, il a publié, avec Yannick Jadot, la première partie de son plan de révolution écologique (livret de 24 pages) ; la seconde partie (biodiversité, eau, agriculture, alimentation, pollutions, santé) est annoncée, et son programme complet l'est pour janvier 2027. Les autres positions viennent du projet de son parti, Place publique (« Acte un », juin 2025), distinct des annonces du candidat (badge Projet du parti).",
       "sources": ["lcp-livre-2026-05-26", "glucks-livret-2026-11-09", "fi-meeting-2026-12-06", "pp-acte1"]
     },
     "themes": {
       "economie": {
         "mesures": [
-          { "sous_theme": "impots-menages", "intitule": "Baisser la CSG sur les salaires, financée par les « méga-héritages »", "detail": "Taxer davantage les 1 % des plus gros héritages et transférer le produit « directement sur la fiche de paie » par une baisse de la CSG sur les salaires, afin de « rapprocher le salaire net du salaire brut ».", "origine": "declaration", "date": "2026-08",
+          { "sous_theme": "impots-menages", "intitule": "Baisser la CSG sur les salaires, financée par les « méga héritages »", "detail": "Taxer davantage les 1 % des plus gros héritages et transférer le produit « directement sur la fiche de paie » par une baisse de la CSG sur les salaires, afin de « rapprocher le salaire net du salaire brut ».", "origine": "declaration", "date": "2026-08",
             "chiffrages": [ { "auteur": "Raphaël Glucksmann", "montant": 15, "unite": "Md€ par an", "sources": ["ps-propose-2026-08-24"] } ],
             "sources": ["ps-propose-2026-08-24", "lcp-medef-2026-08-27", "lcp-primaire-diff-2026-10-09"] },
           { "sous_theme": "travail-emploi", "intitule": "Salaire net : de 85 à 150 euros par mois", "detail": "Le 6 décembre 2026, il annonce que « les travailleurs qui touchent moins de 4 000 euros verront leur salaire net augmenter » de « 85 à 150 euros par mois », mesure financée par une taxe sur les « méga héritages ».", "origine": "declaration", "date": "2026-12-06", "sources": ["fi-meeting-2026-12-06"] },
@@ -88,7 +87,7 @@
           "economies-depenses": { "non_communique": "2026-12-18" },
           "impot-revenu": { "non_communique": "2026-12-18", "precision": "Le projet de Place publique prévoit un « grand chantier fiscal » pour rééquilibrer la taxation entre le travail, le capital, l'héritage et les retraites.", "sources": ["pp-acte1"] },
           "impot-patrimoine": { "non_communique": "2026-12-18", "precision": "Propose une « contribution exceptionnelle pour l'investissement climatique » sur les plus hauts patrimoines, prélevée une seule année : 5 % des patrimoines supérieurs à 100 millions d'euros, 50 milliards d'euros attendus.", "sources": ["glucks-livret-2026-11-09", "ps-200-2026-11-09"] },
-          "droits-succession": { "valeur": "Hausse", "origine": "declaration", "date": "2026-08", "precision": "Taxer les « méga-héritages », les 1 % des plus gros (15 Md€ selon lui), pour financer la baisse de la CSG sur les salaires.", "sources": ["ps-propose-2026-08-24", "lcp-medef-2026-08-27"] },
+          "droits-succession": { "valeur": "Hausse", "origine": "declaration", "date": "2026-08", "precision": "Taxer les « méga héritages », les 1 % des plus gros (15 Md€ selon lui), pour financer la baisse de la CSG sur les salaires.", "sources": ["ps-propose-2026-08-24", "lcp-medef-2026-08-27"] },
           "taux-is": { "non_communique": "2026-12-18" },
           "impots-production": { "non_communique": "2026-12-18" },
           "age-legal": { "valeur": 62, "origine": "declaration", "date": "2026-10", "precision": "Abrogation de la réforme de 2023, puis une réforme « construite avec et par les partenaires sociaux », centrée sur la durée de cotisation, la pénibilité et l'espérance de vie en bonne santé.", "sources": ["lcp-primaire-diff-2026-10-09", "pp-acte1", "lcp-retraites-2026-06-19"] },
@@ -123,7 +122,7 @@
           { "sous_theme": "education", "intitule": "Plan de sauvetage de l'école publique", "detail": "Plan sur cinq ans : hausse de la rémunération des enseignants, moins d'élèves par classe en primaire, rénovation du bâti scolaire, et « passeport pour l'émancipation » garantissant à chaque enfant un séjour collectif.", "origine": "declaration", "date": "2026-08",
             "chiffrages": [ { "auteur": "Raphaël Glucksmann", "montant": 6, "unite": "Md€ (hausse des salaires enseignants)", "sources": ["ps-ecole-2026-08-31"] } ],
             "sources": ["ps-propose-2026-08-24", "ps-ecole-2026-08-31", "lcp-livre-2026-05-26"] },
-          { "sous_theme": "logement", "intitule": "Plan Marshall pour le logement", "detail": "Fonds national pour aider les collectivités à acquérir du foncier, objectifs annuels de logements sociaux relevés, bail réel solidaire « en offre de masse », rénovation des passoires thermiques et encadrement des loyers dans les zones tendues.", "origine": "projet-parti", "date": "2025-06", "sources": ["pp-acte1"] }
+          { "sous_theme": "logement", "intitule": "Plan Marshall pour le logement", "detail": "Fonds national pour aider les collectivités à acquérir du foncier, objectifs annuels de logements sociaux relevés, bail réel solidaire développé pour en faire « une offre de masse », rénovation des passoires thermiques et encadrement des loyers dans les zones tendues.", "origine": "projet-parti", "date": "2025-06", "sources": ["pp-acte1"] }
         ],
         "reponses": {
           "acces-soins": { "valeur": "Projets territoriaux de santé, centres et maisons de santé, dispensaires et permanences mobiles en zone rurale ; fin de la tarification à l'acte à l'hôpital.", "origine": "projet-parti", "date": "2025-06", "sources": ["pp-acte1"] },

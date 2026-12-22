@@ -42,8 +42,7 @@
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "16 %", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Score au premier tour de la présidentielle 2022", "valeur": "2,06 %", "date": "2022-04-10", "sources": ["cc-2022"] },
       { "libelle": "Score au premier tour de la présidentielle 2017", "valeur": "4,70 %", "date": "2017-04-23", "sources": ["sudradio-bio-nda"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "16 % des personnes interrogées ont une bonne image de Nicolas Dupont-Aignan. Auprès des électeurs de Marine Le Pen et d'Éric Zemmour, il obtient 35 %.", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] }

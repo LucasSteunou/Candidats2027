@@ -14,6 +14,6 @@ Mets à jour la fiche `content/candidatures/$ARGUMENTS.json`. Une seule fiche pa
    - aucun mot de la liste `LEXIQUE` (`tools/content.py`) hors du champ `citation`, y compris dans `precision` ;
    - une controverse n'entre que si deux médias d'éditeurs différents l'ont rapportée ; donner le statut judiciaire exact et la réponse de la personne ;
    - mettre à jour `maj` et les dates `consulte` ; retirer du registre les sources qui ne sont plus citées.
-4. **Vérifier** : `.venv/bin/python -m pytest`, `.venv/bin/python -m tools.check_links content/candidatures/$ARGUMENTS.json`, puis `cd frontend && npm test`.
-5. **Tenir le suivi** : mettre à jour la ligne du candidat dans `SUIVI.md` (le retirer de « Fiches à étoffer » si la fiche est complète) et passer à `corrigé` ou `maintenu` les signalements traités dans `RETOURS.md`.
+4. **Vérifier** : `.venv/bin/python -m pytest`, `.venv/bin/python -m tools.check_links content/candidatures/$ARGUMENTS.json`, `.venv/bin/python -m tools.check_quotes $ARGUMENTS` (corriger toute citation « introuvable » ; relire à la main celles dont la source est illisible), puis `cd frontend && npm test`.
+5. **Tenir le suivi** : ajouter en tête de `content/journal.json` une entrée `fiche` (une phrase factuelle, `candidats: ["$ARGUMENTS"]`) ; mettre à jour la ligne du candidat dans `SUIVI.md` (le retirer de « Fiches à étoffer » si la fiche est complète) et passer à `corrigé` ou `maintenu` les signalements traités dans `RETOURS.md`.
 6. **Rendre compte** : ce qui a changé, ce qui reste « Non communiqué », les points incertains. Ne commiter et pousser que si l'utilisateur le demande.

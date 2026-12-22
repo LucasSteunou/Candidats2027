@@ -4,17 +4,23 @@ import pytest
 
 from tools.content import (
     CONTENT_DIR,
-    Perimetre,
     Themes,
+    check_ecriture,
     check_fiche,
+    check_journal,
+    check_lexique,
+    check_perimetre,
     check_references,
     check_sondages,
     fiche_paths,
     load_json,
 )
 
-THEMES = Themes.model_validate(load_json(CONTENT_DIR / "themes.json"))
+THEMES_DOC = load_json(CONTENT_DIR / "themes.json")
+THEMES = Themes.model_validate(THEMES_DOC)
 PERIMETRE_DOC = load_json(CONTENT_DIR / "perimetre.json")
+SONDAGES_DOC = load_json(CONTENT_DIR / "sondages.json")
+FICHE_NOMS = {path.stem: load_json(path)["nom"] for path in fiche_paths()}
 
 
 def test_themes_ids_are_unique() -> None:
@@ -25,15 +31,40 @@ def test_themes_ids_are_unique() -> None:
         assert (q.type == "nombre") == bool(q.unite), q.id
 
 
-def test_perimetre_is_valid_and_sourced() -> None:
-    perimetre = Perimetre.model_validate(PERIMETRE_DOC)
-    assert check_references(PERIMETRE_DOC) == []
-    noms = [c.nom.split(" ", 1)[1] for c in perimetre.candidatures]
-    assert noms == sorted(noms, key=str.casefold), "ordre alphabétique par nom de famille"
+def test_reference_figures_are_sourced_and_match_their_question() -> None:
+    assert check_references(THEMES_DOC) + check_lexique(THEMES_DOC) + check_ecriture(THEMES_DOC) == []
+    for theme in THEMES.themes:
+        questions = {q.id: q for st in theme.sous_themes for q in st.questions}
+        for repere in (r for r in theme.reperes if r.question):
+            assert questions[repere.question].unite == repere.unite, repere.id
+
+
+def test_perimetre_follows_its_own_rule() -> None:
+    assert check_perimetre(PERIMETRE_DOC, SONDAGES_DOC, FICHE_NOMS) == []
+
+
+def test_perimetre_rejects_a_candidature_no_longer_polled() -> None:
+    doc = copy.deepcopy(PERIMETRE_DOC)
+    doc["maj"] = "2028-01-01"
+    assert any("aucun sondage dans les 60 jours" in e for e in check_perimetre(doc, SONDAGES_DOC, FICHE_NOMS))
+
+
+def test_perimetre_rejects_a_polled_person_left_unexplained() -> None:
+    doc = copy.deepcopy(PERIMETRE_DOC)
+    doc["testes_sans_fiche"].pop()
+    assert any("ni fiche ni raison" in e for e in check_perimetre(doc, SONDAGES_DOC, FICHE_NOMS))
+
+
+def test_journal_is_ordered_and_names_known_candidates() -> None:
+    known = set(FICHE_NOMS)
+    journal = load_json(CONTENT_DIR / "journal.json")
+    assert check_journal(journal, known) == []
+    assert check_journal({"entrees": journal["entrees"][::-1]}, known) != []
+    assert check_journal(journal, known - {"villepin"}) != []
 
 
 def test_sondages_are_consistent() -> None:
-    assert check_sondages(load_json(CONTENT_DIR / "sondages.json")) == []
+    assert check_sondages(SONDAGES_DOC) == []
 
 
 def test_sondages_only_accept_below_one_as_a_text_score() -> None:
@@ -76,7 +107,7 @@ def minimal_fiche() -> dict:
         "parti": {"nom": "P", "fondation": "2016", "positionnement": {"auto_definition": texte(), "nuance_ministere": texte()}},
         "resume": texte(),
         "histoire": {"parti": [evenement()], "candidat": [evenement()]},
-        "popularite": {"chiffres_cles": [], "series": []},
+        "popularite": {"chiffres_cles": []},
         "perception": [],
         "controverses": [],
         "programme": {
@@ -124,6 +155,11 @@ def answer(doc, qid, **reponse):
         pytest.param(lambda d: answer(d, "smic", valeur=1600.0, origine="declaration", date="2026"), id="reponse-sans-source"),
         pytest.param(lambda d: answer(d, "smic", valeur=1600.0, date="2026", sources=["a"]), id="reponse-sans-origine"),
         pytest.param(lambda d: d["resume"].update(texte="Une mesure irréaliste."), id="lexique"),
+        pytest.param(lambda d: d["resume"].update(texte="« Une citation jamais fermée."), id="guillemets"),
+        pytest.param(lambda d: d["sources"]["a"].update(consulte="2026-10-24"), id="source-lue-apres-la-maj"),
+        pytest.param(lambda d: d["sources"]["a"].update(date="2026-10-24"), id="source-datee-apres-lecture"),
+        pytest.param(lambda d: d["histoire"]["parti"][0].update(date="2026-11"), id="evenement-futur"),
+        pytest.param(lambda d: d["sources"]["b"].update(url=SRC["url"] + "/"), id="meme-adresse-deux-fois"),
         pytest.param(
             lambda d: d["programme"]["themes"]["economie"].update(
                 mesures=[{"sous_theme": "retraites", "intitule": "M", "detail": "D", "date": "2026", "sources": ["a"]}]

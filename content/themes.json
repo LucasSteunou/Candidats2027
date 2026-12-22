@@ -4,7 +4,7 @@
   "themes": [
     {
       "id": "economie",
-      "titre": "Économie, travail et finances publiques",
+      "titre": "Économie, travail et finances publiques", "court": "Économie",
       "sous_themes": [
         {
           "id": "finances-publiques",
@@ -68,16 +68,19 @@
         }
       ],
       "reperes": [
-        { "id": "dette-publique", "titre": "Dette publique", "unite": "% du PIB", "producteur": "INSEE" },
-        { "id": "deficit-public", "titre": "Déficit public", "unite": "% du PIB", "producteur": "INSEE" },
-        { "id": "prelevements-obligatoires", "titre": "Prélèvements obligatoires", "unite": "% du PIB", "producteur": "INSEE" },
-        { "id": "taux-chomage", "titre": "Taux de chômage", "unite": "% de la population active", "producteur": "INSEE" },
-        { "id": "inflation", "titre": "Inflation", "unite": "% sur un an", "producteur": "INSEE" }
+        { "id": "dette-publique", "titre": "Dette publique", "valeur": 119.6, "unite": "% du PIB", "periode": "3e trimestre 2026", "sources": ["insee-dette"] },
+        { "id": "deficit-public", "titre": "Déficit public", "question": "objectif-deficit", "valeur": 5.1, "unite": "% du PIB", "periode": "2025", "sources": ["insee-deficit-2025"] },
+        { "id": "taux-chomage", "titre": "Taux de chômage", "valeur": 8.2, "unite": "% de la population active", "periode": "3e trimestre 2026", "sources": ["insee-chomage-2026-t3"] },
+        { "id": "smic-net", "titre": "SMIC net", "question": "smic", "valeur": 1502, "unite": "€ net par mois", "periode": "décembre 2026", "precision": "Montant indicatif : 1 501,94 € net pour 1 897,35 € brut, à temps complet.", "sources": ["sp-smic"] },
+        { "id": "duree-legale", "titre": "Durée légale du travail", "question": "duree-travail", "valeur": 35, "unite": "heures par semaine", "periode": "règle en vigueur", "sources": ["sp-duree-travail"] },
+        { "id": "age-retraite", "titre": "Âge légal de départ", "question": "age-legal", "valeur": 62.75, "affichage": "62 ans et 9 mois", "unite": "ans", "periode": "règle en vigueur", "precision": "Pour les personnes nées entre janvier 1963 et mars 1965 ; l'âge monte ensuite jusqu'à 64 ans pour celles nées à partir de 1969.", "sources": ["sp-age-retraite"] },
+        { "id": "trimestres-retraite", "titre": "Durée de cotisation", "question": "duree-cotisation", "valeur": 170, "unite": "trimestres", "periode": "règle en vigueur", "precision": "Pour les personnes nées entre janvier 1963 et mars 1965 ; 172 trimestres pour celles nées à partir de 1966.", "sources": ["sp-trimestres"] },
+        { "id": "taux-is-actuel", "titre": "Taux normal de l'impôt sur les sociétés", "question": "taux-is", "valeur": 25, "unite": "%", "periode": "règle en vigueur", "sources": ["sp-is"] }
       ]
     },
     {
       "id": "ecologie",
-      "titre": "Écologie et énergie",
+      "titre": "Écologie et énergie", "court": "Écologie",
       "sous_themes": [
         {
           "id": "energie",
@@ -97,13 +100,13 @@
         }
       ],
       "reperes": [
-        { "id": "emissions-ges", "titre": "Émissions de gaz à effet de serre de la France", "unite": "Mt CO2e", "producteur": "Citepa" },
-        { "id": "mix-electrique", "titre": "Production d'électricité par source", "unite": "TWh", "producteur": "RTE" }
+        { "id": "emissions-ges", "titre": "Émissions de gaz à effet de serre", "valeur": 359.4, "unite": "Mt CO₂e", "periode": "2025, estimation provisoire", "precision": "En baisse de 2,1 % sur un an, hors puits de carbone.", "sources": ["secten-2026"] },
+        { "id": "part-nucleaire", "titre": "Production nucléaire d'électricité", "valeur": 373, "unite": "TWh", "periode": "2025", "precision": "Sur une production totale de 547,5 TWh en France métropolitaine.", "sources": ["rte-bilan-2025"] }
       ]
     },
     {
       "id": "social",
-      "titre": "Santé, éducation, logement et solidarité",
+      "titre": "Santé, éducation, logement et solidarité", "court": "Santé, école, logement",
       "sous_themes": [
         {
           "id": "sante",
@@ -138,14 +141,12 @@
         }
       ],
       "reperes": [
-        { "id": "medecins-generalistes", "titre": "Médecins généralistes en activité", "unite": "pour 100 000 habitants", "producteur": "DREES" },
-        { "id": "taux-pauvrete", "titre": "Taux de pauvreté", "unite": "% de la population", "producteur": "INSEE" },
-        { "id": "logements-commences", "titre": "Logements commencés", "unite": "logements par an", "producteur": "SDES" }
+        { "id": "taux-pauvrete", "titre": "Taux de pauvreté", "valeur": 15.4, "unite": "% de la population", "periode": "2024", "precision": "Part des personnes sous 60 % du niveau de vie médian, soit 1 337 € par mois, en France métropolitaine.", "sources": ["insee-pauvrete-2024"] }
       ]
     },
     {
       "id": "securite",
-      "titre": "Sécurité et justice",
+      "titre": "Sécurité et justice", "court": "Sécurité et justice",
       "sous_themes": [
         {
           "id": "police",
@@ -171,14 +172,11 @@
           ]
         }
       ],
-      "reperes": [
-        { "id": "crimes-delits", "titre": "Crimes et délits enregistrés par catégorie", "unite": "faits par an", "producteur": "SSMSI (ministère de l'Intérieur)" },
-        { "id": "population-carcerale", "titre": "Personnes détenues et places de prison", "unite": "personnes", "producteur": "Ministère de la Justice" }
-      ]
+      "reperes": []
     },
     {
       "id": "immigration",
-      "titre": "Immigration et intégration",
+      "titre": "Immigration et intégration", "court": "Immigration",
       "sous_themes": [
         {
           "id": "immigration-legale",
@@ -207,14 +205,13 @@
         }
       ],
       "reperes": [
-        { "id": "titres-sejour-delivres", "titre": "Premiers titres de séjour délivrés par motif", "unite": "titres par an", "producteur": "DGEF (ministère de l'Intérieur)" },
-        { "id": "demandes-asile-enregistrees", "titre": "Demandes d'asile et taux de protection", "unite": "demandes par an", "producteur": "OFPRA" },
-        { "id": "part-immigres", "titre": "Part des immigrés dans la population", "unite": "%", "producteur": "INSEE" }
+        { "id": "titres-sejour-delivres", "titre": "Premiers titres de séjour délivrés", "valeur": 384230, "unite": "titres", "periode": "2025, chiffre provisoire", "sources": ["ps-immigration-2026-01-27"] },
+        { "id": "demandes-asile-enregistrees", "titre": "Demandes d'asile", "valeur": 151665, "unite": "demandes", "periode": "2025, chiffre provisoire", "sources": ["ps-immigration-2026-01-27"] }
       ]
     },
     {
       "id": "institutions",
-      "titre": "Institutions et démocratie",
+      "titre": "Institutions et démocratie", "court": "Institutions",
       "sous_themes": [
         {
           "id": "democratie",
@@ -228,12 +225,12 @@
         }
       ],
       "reperes": [
-        { "id": "participation", "titre": "Participation aux élections nationales", "unite": "% des inscrits", "producteur": "Ministère de l'Intérieur" }
+        { "id": "participation", "titre": "Participation au 1er tour de la présidentielle", "valeur": 73.7, "unite": "% des inscrits", "periode": "avril 2022", "precision": "35 923 707 votants pour 48 747 876 inscrits.", "sources": ["cc-2022-195-pdr"] }
       ]
     },
     {
       "id": "international",
-      "titre": "Europe, international et défense",
+      "titre": "Europe, international et défense", "court": "International",
       "sous_themes": [
         {
           "id": "europe",
@@ -262,13 +259,12 @@
         }
       ],
       "reperes": [
-        { "id": "depenses-defense", "titre": "Dépenses de défense", "unite": "% du PIB", "producteur": "OTAN" },
-        { "id": "contribution-ue", "titre": "Contribution de la France au budget de l'UE", "unite": "Md€ par an", "producteur": "Commission européenne" }
+        { "id": "depenses-defense", "titre": "Dépenses de défense", "question": "budget-defense", "valeur": 2.22, "unite": "% du PIB", "periode": "2026, estimation de l'Otan", "precision": "Selon la définition de l'Otan, pensions comprises.", "sources": ["otan-2026-07"] }
       ]
     },
     {
       "id": "agriculture",
-      "titre": "Agriculture et alimentation",
+      "titre": "Agriculture et alimentation", "court": "Agriculture",
       "sous_themes": [
         {
           "id": "agriculture",
@@ -281,9 +277,25 @@
         }
       ],
       "reperes": [
-        { "id": "exploitations", "titre": "Nombre d'exploitations agricoles", "unite": "exploitations", "producteur": "Agreste" },
-        { "id": "revenu-agricole-moyen", "titre": "Revenu agricole moyen", "unite": "€ par actif", "producteur": "Agreste" }
+        { "id": "exploitations", "titre": "Exploitations agricoles", "valeur": 349600, "unite": "exploitations", "periode": "2023", "precision": "France métropolitaine, enquête d'Agreste sur la structure des exploitations.", "sources": ["pleinchamp-agreste-2023"] }
       ]
     }
-  ]
+  ],
+  "sources": {
+    "insee-dette": { "titre": "Dette des administrations publiques au sens de Maastricht, données trimestrielles du T4-1995 au T3-2026", "editeur": "Insee", "date": "2026-12-18", "consulte": "2026-12-22", "url": "https://www.insee.fr/fr/statistiques/2830301", "type": "donnees" },
+    "insee-deficit-2025": { "titre": "En 2025, le déficit public s'élève à 5,1 % du PIB, la dette publique à 115,6 % du PIB (Informations rapides n° 78)", "editeur": "Insee", "date": "2026-03-27", "consulte": "2026-12-22", "url": "https://www.insee.fr/fr/statistiques/8956575", "type": "donnees" },
+    "insee-chomage-2026-t3": { "titre": "Au troisième trimestre 2026, le taux de chômage s'établit à 8,2 % (Informations rapides n° 270)", "editeur": "Insee", "date": "2026-11-10", "consulte": "2026-12-22", "url": "https://www.insee.fr/fr/statistiques/9118603", "type": "donnees" },
+    "sp-smic": { "titre": "Smic (salaire minimum interprofessionnel de croissance)", "editeur": "Service Public", "date": "2026-12-01", "consulte": "2026-12-22", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300", "type": "officiel" },
+    "sp-duree-travail": { "titre": "Durée du travail du salarié à temps plein", "editeur": "Service Public", "date": "2025-09-25", "consulte": "2026-12-22", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1911", "type": "officiel" },
+    "sp-age-retraite": { "titre": "À partir de quel âge un salarié peut-il partir en retraite ?", "editeur": "Service Public", "date": "2026-08-14", "consulte": "2026-12-22", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14043", "type": "officiel" },
+    "sp-trimestres": { "titre": "Combien de trimestres un salarié doit-il avoir pour bénéficier d'une retraite à taux plein ?", "editeur": "Service Public", "date": "2026-01-01", "consulte": "2026-12-22", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35063", "type": "officiel" },
+    "sp-is": { "titre": "Impôt sur les sociétés (IS)", "editeur": "Service Public Entreprendre", "date": "2026-02-17", "consulte": "2026-12-22", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23575", "type": "officiel" },
+    "secten-2026": { "titre": "Fiche d'analyse de l'inventaire Secten 2026 du Citepa", "editeur": "Ministère de la Transition écologique", "consulte": "2026-12-22", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche_SECTEN_2026_V4_mini-site_SNBC_clean.pdf", "type": "officiel" },
+    "rte-bilan-2025": { "titre": "Bilan électrique 2025, principaux résultats", "editeur": "RTE", "consulte": "2026-12-22", "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf", "type": "donnees" },
+    "insee-pauvrete-2024": { "titre": "Niveau de vie et pauvreté en 2024 (Insee Première n° 2117)", "editeur": "Insee", "consulte": "2026-12-22", "url": "https://www.insee.fr/fr/statistiques/9019316", "type": "donnees" },
+    "ps-immigration-2026-01-27": { "titre": "Immigration : titres de séjour en nette hausse et régularisations en baisse sur l'année 2025", "editeur": "Public Sénat", "date": "2026-01-27", "consulte": "2026-12-22", "url": "https://www.publicsenat.fr/actualites/societe/immigration-titres-de-sejour-en-nette-hausse-et-regularisations-en-baisse-sur-lannee-2025", "type": "presse" },
+    "cc-2022-195-pdr": { "titre": "Décision n° 2022-195 PDR du 13 avril 2022, résultats du premier tour", "editeur": "Conseil constitutionnel", "date": "2022-04-13", "consulte": "2026-12-22", "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm", "type": "justice" },
+    "otan-2026-07": { "titre": "Defence Investment of NATO Countries (2014-2026), tableau 3", "editeur": "Otan", "consulte": "2026-12-22", "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2026-en.pdf", "type": "donnees" },
+    "pleinchamp-agreste-2023": { "titre": "En 4 ans, la France a perdu 40.000 exploitations", "editeur": "Pleinchamp", "consulte": "2026-12-22", "url": "https://www.pleinchamp.com/actualite/en-4-ans-la-france-a-perdu-40.000-exploitations", "type": "presse" }
+  }
 }

@@ -1,72 +1,31 @@
-const CACHE_NAME = "presidentielle2027-v1";
+// Both values are filled in at build time (see `precache` in vite.config.js).
+const VERSION = "__VERSION__";
+const PRECACHE = ["__PRECACHE__"];
 
-function scoped(path) {
-  if (/^https?:\/\//.test(path)) return path;
-  const scope = new URL(self.registration.scope);
-  const scopePath = scope.pathname.endsWith("/") ? scope.pathname : `${scope.pathname}/`;
-  if (path.startsWith("/") && path.startsWith(scopePath)) {
-    return `${scope.origin}${path}`;
-  }
-  return new URL(path.replace(/^\/+/, ""), self.registration.scope).toString();
-}
+const CACHE = `presidentielle2027-${VERSION}`;
 
-const APP_SHELL = [scoped(""), scoped("manifest.webmanifest"), scoped("icon.svg")];
-
+// Everything is cached at the first visit, so any fiche opens offline. No skipWaiting: a page left open keeps
+// the files it was built with, and the next visit gets the new ones.
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then(async (cache) => {
-      await cache.addAll(APP_SHELL);
-      // Content JSON is bundled into the build assets, so this caches everything needed offline.
-      await cacheBuildAssets(cache);
-    }),
-  );
-  self.skipWaiting();
+  // `reload`: right after a release, the browser's own cache may still hold the previous index.html.
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE.map((url) => new Request(url, { cache: "reload" })))));
 });
-
-async function cacheBuildAssets(cache) {
-  try {
-    const response = await fetch(scoped(""));
-    const html = await response.text();
-    const paths = [...html.matchAll(/(?:src|href)="([^"]*assets\/[^"]+)"/g)].map((match) => match[1]);
-    if (paths.length) {
-      await cache.addAll(paths.map(scoped));
-    }
-  } catch {
-    // The app shell is still useful without eagerly cached build assets.
-  }
-}
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))),
-    ),
+    caches.keys().then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)))),
   );
-  self.clients.claim();
 });
 
 self.addEventListener("fetch", (event) => {
-  const request = event.request;
-  if (request.method !== "GET") return;
+  const { request } = event;
+  if (request.method !== "GET" || !request.url.startsWith(self.registration.scope)) return;
 
-  event.respondWith(
-    fetch(request)
-      .then((response) => {
-        const copy = response.clone();
-        if (request.url.startsWith(self.location.origin)) {
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-        }
-        return response;
-      })
-      .catch(() =>
-        caches.match(request).then(
-          (cached) =>
-            cached ||
-            new Response("Contenu indisponible hors ligne.", {
-              status: 503,
-              headers: { "Content-Type": "text/plain; charset=utf-8" },
-            }),
-        ),
-      ),
-  );
+  if (request.mode === "navigate") {
+    // The page first from the network, to show the latest content; from the cache when offline.
+    event.respondWith(fetch(request).catch(() => caches.match(self.registration.scope)));
+    return;
+  }
+  // File names carry a hash of their content: a cached one is never out of date.
+  event.respondWith(caches.match(request).then((cached) => cached ?? fetch(request)));
 });

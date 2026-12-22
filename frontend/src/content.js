@@ -1,83 +1,54 @@
-import perimetre from "../../content/perimetre.json";
-import sondages from "../../content/sondages.json";
+import ficheIndex from "virtual:fiches";
+
+import journalData from "../../content/journal.json";
+import perimetreData from "../../content/perimetre.json";
+import sondagesData from "../../content/sondages.json";
 import themesData from "../../content/themes.json";
+import { typo } from "./format.js";
 
-// shortcut: every fiche is bundled eagerly (precached with the app); switch to lazy + precache manifest past ~2 MB.
-const ficheModules = import.meta.glob("../../content/candidatures/*.json", { eager: true, import: "default" });
+const RAW_KEYS = new Set(["id", "url", "date", "consulte", "maj", "sources", "origine", "type"]);
 
-export const fiches = Object.fromEntries(Object.values(ficheModules).map((fiche) => [fiche.id, fiche]));
-export const themes = themesData.themes;
-export { perimetre, sondages };
+/** French typography for every displayed string of a document; ids, dates and URLs are left alone. */
+function polish(node, key) {
+  if (typeof node === "string") return RAW_KEYS.has(key) ? node : typo(node);
+  if (Array.isArray(node)) return node.map((v) => polish(v, key));
+  if (node && typeof node === "object") {
+    // `sources` is a list of ids inside a text, and a registry of documents at the root.
+    return Object.fromEntries(Object.entries(node).map(([k, v]) => [k, polish(v, k)]));
+  }
+  return node;
+}
+
+export const perimetre = polish(perimetreData);
+export const sondages = polish(sondagesData);
+export const themes = polish(themesData.themes);
+export const reperesSources = polish(themesData.sources);
+export const journal = polish(journalData.entrees);
+export const QUESTION_COUNT = themes.flatMap((t) => t.sous_themes.flatMap((st) => st.questions)).length;
+
+const summaries = new Map(polish(ficheIndex).map((s) => [s.id, s]));
 
 // perimetre.json is kept in alphabetical order by last name (checked by the Python tests).
-export const candidatures = perimetre.candidatures.map((c) => ({ ...c, fiche: fiches[c.id] }));
+export const candidatures = perimetre.candidatures.map((c) => ({ ...c, resume: summaries.get(c.id) }));
 
 // A withdrawn candidature keeps its fiche as an archive, outside the lists, the comparator and the poll averages.
 export const isActive = (c) => c.statut !== "retire";
 export const activeCandidatures = candidatures.filter(isActive);
+export const withdrawnCandidatures = candidatures.filter((c) => !isActive(c));
+export const candidature = (id) => candidatures.find((c) => c.id === id);
 
-const DAY = 86_400_000;
-export const WINDOW_DAYS = 30;
+const loaders = import.meta.glob("../../content/candidatures/*.json", { import: "default" });
+const loading = new Map();
 
-const mean = (values) => values.reduce((a, b) => a + b, 0) / values.length;
-const pollDate = (poll) => Date.parse(poll.terrain[1]);
-
-/** A score published as "<1" is shown as published and counts for 0.5 in every computation. */
-export const scoreValue = (score) => (score === "<1" ? 0.5 : score);
-
-/** One value per poll: the mean of the hypotheses in which the candidate was tested. `raw` keeps the scores as published. */
-export function pollMeans(polls, id) {
-  return polls
-    .flatMap((poll) => {
-      const raw = poll.hypotheses.map((h) => h.scores[id]).filter((v) => v !== undefined);
-      const scores = raw.map(scoreValue);
-      return scores.length ? [{ poll, date: pollDate(poll), value: mean(scores), scores, raw }] : [];
-    })
-    .sort((a, b) => a.date - b.date);
+/** The full fiche, loaded once. The promise is kept, so React's `use` can read it again on every render. */
+export function loadFiche(id) {
+  if (!loading.has(id)) loading.set(id, loaders[`../../content/candidatures/${id}.json`]().then((fiche) => polish(fiche)));
+  return loading.get(id);
 }
 
-/** Mean of the poll values in the window ending at `end` (inclusive). */
-export function windowAverage(points, end, days = WINDOW_DAYS) {
-  const inWindow = points.filter((p) => p.date <= end && p.date > end - days * DAY);
-  return inWindow.length ? { value: mean(inWindow.map((p) => p.value)), n: inWindow.length } : null;
-}
-
-/** Rolling average at each distinct poll date. */
-export function rollingAverage(points, days = WINDOW_DAYS) {
-  const dates = [...new Set(points.map((p) => p.date))];
-  return dates.map((date) => ({ date, ...windowAverage(points, date, days) }));
-}
-
-export const latestPollDate = Math.max(...sondages.sondages.map(pollDate));
-export const pollDomain = [
-  Math.min(...sondages.sondages.map((p) => Date.parse(p.terrain[0]))) - 4 * DAY,
-  latestPollDate + 4 * DAY,
-];
-
-export function candidatePolls(id) {
-  const points = pollMeans(sondages.sondages, id);
-  return { points, line: rollingAverage(points), latest: windowAverage(points, latestPollDate) };
-}
-
-export function lastName(nom) {
-  return nom.slice(nom.indexOf(" ") + 1);
-}
-
-const number = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 });
-export const fmtNumber = (value) => (value === "<1" ? value : number.format(value));
-export const fmtPct = (value) => `${fmtNumber(value)}\u202F%`;
-
-const MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
-
-/** "2016" | "2016-12" | "2016-12-01" -> "2016" | "déc. 2016" | "1er déc. 2016" */
-export function fmtDate(value) {
-  const [year, month, day] = String(value).split("-");
-  if (!month) return year;
-  const label = `${MONTHS[Number(month) - 1]} ${year}`;
-  if (!day) return label;
-  return `${Number(day) === 1 ? "1er" : Number(day)} ${label}`;
-}
-
-export function fmtTimestamp(ms) {
-  return fmtDate(new Date(ms).toISOString().slice(0, 10));
+let all;
+/** Every active fiche, by id. */
+export function loadActiveFiches() {
+  all ??= Promise.all(activeCandidatures.map((c) => loadFiche(c.id))).then((list) => new Map(list.map((f) => [f.id, f])));
+  return all;
 }

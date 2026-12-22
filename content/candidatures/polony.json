@@ -39,8 +39,7 @@
       { "libelle": "Cote d'adhésion (Odoxa pour Public Sénat)", "valeur": "15 % (−1 point)", "date": "2026-12", "sources": ["odoxa-2026-12"] },
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "17 % (−2 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Inscrits dans Nous sommes la France (chiffre revendiqué)", "valeur": "plus de 61 500", "date": "2026-12", "sources": ["npolony-campagne-2026-12"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Elabe pour Les Échos", "texte": "17 % des Français ont une bonne image de Natacha Polony (−2 points). Auprès des électeurs de gauche, elle recueille 26 % (−1 point).", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },

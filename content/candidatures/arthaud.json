@@ -36,8 +36,7 @@
   "popularite": {
     "chiffres_cles": [
       { "libelle": "Score au premier tour de la présidentielle 2022", "valeur": "0,56 %", "date": "2022-04-10", "sources": ["cc-2022"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [],
   "controverses": [],

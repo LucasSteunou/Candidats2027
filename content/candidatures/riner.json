@@ -1,7 +1,7 @@
 {
   "id": "riner",
   "nom": "Teddy Riner",
-  "maj": "2026-12-18",
+  "maj": "2026-12-22",
   "parti": {
     "nom": "Sans parti (campagne « La France qu'on veut »)",
     "sigle": null,
@@ -18,8 +18,8 @@
     }
   },
   "resume": {
-    "texte": "Judoka quintuple champion olympique et onze fois champion du monde, Teddy Riner, 37 ans, a annoncé sa candidature le 9 novembre 2026 dans Le Parisien et dans une vidéo publiée sur les réseaux sociaux, sous le slogan « La France qu'on veut ». Candidat sans parti, il se dit « ni de droite, ni de gauche » et doit encore réunir 500 parrainages d'élus. Son programme n'est pas publié.",
-    "sources": ["lcp-candidature-2026-11-09", "ps-candidature-2026-11-09"]
+    "texte": "Judoka quintuple champion olympique et onze fois champion du monde, Teddy Riner, 37 ans, a annoncé sa candidature le 9 novembre 2026 dans Le Parisien et dans une vidéo publiée sur les réseaux sociaux, sous le slogan « La France qu'on veut ». Candidat sans parti, il se dit « ni de droite, ni de gauche » et doit encore réunir 500 parrainages d'élus. Son site de campagne présente dix engagements prioritaires, sans programme détaillé.",
+    "sources": ["lcp-candidature-2026-11-09", "ps-candidature-2026-11-09", "riner2027-engagements"]
   },
   "histoire": {
     "parti": [
@@ -31,7 +31,8 @@
       { "date": "2026-11-13", "titre": "Premier déplacement de campagne", "texte": "À l'hôpital Delafontaine de Saint-Denis, il dit être venu entendre les soignants : « J'ai écouté, j'ai noté, le temps de la réflexion va venir ».", "sources": ["afp-hopital-2026-11-13", "belga-macroniste-2026-11-14"] },
       { "date": "2026-11-14", "titre": "Réponse aux félicitations d'Emmanuel Macron", "texte": "Au salon du Made in France : « Moi je ne suis pas l'envoyé du président. Je ne suis pas un macroniste. » Il qualifie les félicitations du chef de l'État d'« un baiser empoisonné ».", "sources": ["belga-macroniste-2026-11-14"] },
       { "date": "2026-11-25", "titre": "Propos sur l'Ukraine au Salon des maires", "texte": "Il critique l'envoi de soldats français en Ukraine pour des missions non combattantes : « Je ne comprends pas qu'on envoie des troupes en Ukraine alors que ce n'est pas notre guerre. » Il dit ensuite vouloir être « cette personne qui fédère » pour « mettre fin à cette guerre ».", "sources": ["pmbe-ukraine-2026-11-26"] },
-      { "date": "2026-11-29", "titre": "Première interview télévisée au 20 heures de France 2", "texte": "Invité de Laurent Delahousse, il affirme avoir recueilli environ 100 des 500 parrainages nécessaires et annonce un programme d'« à peu près 500 mesures ». Sur l'Ukraine, il défend « un besoin de transparence financière sur où va notre argent ».", "sources": ["fi-direct-riner-2026-11-29"] }
+      { "date": "2026-11-29", "titre": "Première interview télévisée au 20 heures de France 2", "texte": "Invité de Laurent Delahousse, il affirme avoir recueilli environ 100 des 500 parrainages nécessaires et annonce un programme d'« à peu près 500 mesures ». Sur l'Ukraine, il défend « un besoin de transparence financière sur où va notre argent ».", "sources": ["fi-direct-riner-2026-11-29"] },
+      { "date": "2026-12-15", "titre": "Lettre aux Français sur ses priorités", "texte": "Dans une lettre publiée sur les réseaux sociaux, il écrit : « On ne peut pas continuer à vivre à crédit et laisser à nos enfants le soin de payer nos dettes. » Il cite aussi la jeunesse, la simplification des règles et la voix de la France en Europe, et promet des « mesures concrètes » plus tard dans la campagne.", "sources": ["lnt-lettre-2026-12-15", "entrevue-lettre-2026-12-15"] }
     ]
   },
   "popularite": {
@@ -41,8 +42,7 @@
       { "libelle": "Potentiel électoral (Toluna Harris Interactive pour L'Opinion)", "valeur": "10 % (−8 points depuis juin 2025)", "date": "2026-10-30", "sources": ["ps-capital-sympathie-2026-11-10"] },
       { "libelle": "Vues cumulées de la vidéo de candidature", "valeur": "20 millions", "date": "2026-11-10", "sources": ["ps-capital-sympathie-2026-11-10"] },
       { "libelle": "Intentions de vote quand sa candidature avait été testée (Verian pour L'Hémicycle)", "valeur": "3 %", "date": "2025-11", "sources": ["ps-capital-sympathie-2026-11-10"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "personnalite", "auteur": "Emmanuel Macron, président de la République", "texte": "Sur France 5, le jour de l'annonce, le chef de l'État salue la candidature d'« un grand champion ».", "citation": "« Je suis très heureux […] que quelqu'un comme Teddy Riner, qui est un grand champion, décide de s'engager dans ce débat présidentiel et d'y apporter ses convictions, ses idées, son talent, ça ne peut qu'apporter au pays »", "date": "2026-11-09", "sources": ["ps-capital-sympathie-2026-11-10"] },
@@ -62,106 +62,118 @@
   ],
   "programme": {
     "etat": {
-      "texte": "Pas de programme publié. Candidat depuis le 9 novembre 2026, Teddy Riner a donné ses premières orientations dans Le Parisien : réformer les retraites en gardant la répartition, augmenter le salaire net par des allégements de charges, permettre de travailler plus sans remettre en cause les 35 heures. Le 29 novembre, sur France 2, il annonce un programme d'« à peu près 500 mesures » sans le publier. Il dit préparer son programme avec son équipe ; la plupart des questions de la grille restent sans réponse. Sur l'Ukraine, ses positions viennent d'interventions des 25 novembre, 29 novembre et 10 décembre.",
-      "sources": ["lcp-candidature-2026-11-09", "ps-capital-sympathie-2026-11-10", "pm-candidature-2026-11-09", "fi-direct-riner-2026-11-29", "pmbe-ukraine-2026-11-26", "yahoo-ukraine-2026-12-10"]
+      "texte": "Pas de programme détaillé. Le site de campagne présente dix « engagements prioritaires » rédigés en une phrase chacun, sans chiffrage. Candidat depuis le 9 novembre 2026, Teddy Riner a donné ses premières orientations dans Le Parisien : réformer les retraites en gardant la répartition, augmenter le salaire net par des allégements de charges, permettre de travailler plus sans remettre en cause les 35 heures. Le 29 novembre, sur France 2, il annonce un programme d'« à peu près 500 mesures » sans le publier. Il dit préparer son programme avec son équipe ; la plupart des questions de la grille restent sans réponse. Sur l'Ukraine, ses positions viennent d'interventions des 25 novembre, 29 novembre et 10 décembre.",
+      "sources": ["lcp-candidature-2026-11-09", "ps-capital-sympathie-2026-11-10", "pm-candidature-2026-11-09", "fi-direct-riner-2026-11-29", "pmbe-ukraine-2026-11-26", "yahoo-ukraine-2026-12-10", "riner2027-engagements"]
     },
     "themes": {
       "economie": {
         "mesures": [
+          { "sous_theme": "finances-publiques", "intitule": "Dette et fonctionnement de l'État", "detail": "« Stabiliser puis réduire la dette en dépensant moins et en investissant mieux, simplifier et rendre efficace l'action administrative. » Sans montant ni échéance.", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] },
           { "sous_theme": "pouvoir-achat", "intitule": "Augmenter le salaire net", "detail": "« augmenter le salaire net, réduire l'écart avec le brut » par des « allégements de charges », sans chiffrage ; permettre à ceux qui le veulent de travailler plus pour augmenter leurs revenus, sans « remettre en question » les 35 heures.", "origine": "declaration", "date": "2026-11", "sources": ["pm-candidature-2026-11-09", "ps-capital-sympathie-2026-11-10"] },
           { "sous_theme": "retraites", "intitule": "Réformer les retraites", "detail": "Une réforme « en prenant en compte la démographie, tout en gardant notre système solidaire par répartition », appuyée sur des critères de pénibilité, sans exclure « une part de capitalisation ».", "origine": "declaration", "date": "2026-11", "sources": ["pm-candidature-2026-11-09", "lcp-candidature-2026-11-09"] }
         ],
         "reponses": {
-          "cout-net-programme": { "non_communique": "2026-12-18" },
-          "objectif-deficit": { "non_communique": "2026-12-18" },
-          "economies-depenses": { "non_communique": "2026-12-18", "precision": "Veut « savoir dépenser moins et réinjecter mieux », sans montant d'économies.", "sources": ["lcp-propose-riner-2026-11-10"] },
-          "impot-revenu": { "non_communique": "2026-12-18" },
-          "impot-patrimoine": { "non_communique": "2026-12-18" },
-          "droits-succession": { "non_communique": "2026-12-18" },
-          "taux-is": { "non_communique": "2026-12-18" },
-          "impots-production": { "non_communique": "2026-12-18" },
-          "age-legal": { "non_communique": "2026-12-18", "precision": "Favorable à une réforme « car le système actuel ne tient pas », sans âge de départ précisé.", "sources": ["ps-capital-sympathie-2026-11-10"] },
-          "duree-cotisation": { "non_communique": "2026-12-18" },
-          "financement-retraites": { "non_communique": "2026-12-18", "precision": "Pas de financement précisé ; il veut garder la répartition et n'exclut pas « une part de capitalisation ».", "sources": ["lcp-candidature-2026-11-09"] },
-          "smic": { "non_communique": "2026-12-18" },
+          "cout-net-programme": { "non_communique": "2026-12-22" },
+          "objectif-deficit": { "non_communique": "2026-12-22", "precision": "Veut « stabiliser puis réduire la dette », sans objectif de déficit.", "sources": ["riner2027-engagements"] },
+          "economies-depenses": { "non_communique": "2026-12-22", "precision": "Veut « savoir dépenser moins et réinjecter mieux », sans montant d'économies.", "sources": ["lcp-propose-riner-2026-11-10"] },
+          "impot-revenu": { "non_communique": "2026-12-22" },
+          "impot-patrimoine": { "non_communique": "2026-12-22" },
+          "droits-succession": { "non_communique": "2026-12-22" },
+          "taux-is": { "non_communique": "2026-12-22" },
+          "impots-production": { "non_communique": "2026-12-22" },
+          "age-legal": { "non_communique": "2026-12-22", "precision": "Favorable à une réforme « car le système actuel ne tient pas », sans âge de départ précisé.", "sources": ["ps-capital-sympathie-2026-11-10"] },
+          "duree-cotisation": { "non_communique": "2026-12-22" },
+          "financement-retraites": { "non_communique": "2026-12-22", "precision": "Pas de financement précisé ; il veut garder la répartition et n'exclut pas « une part de capitalisation ».", "sources": ["lcp-candidature-2026-11-09"] },
+          "smic": { "non_communique": "2026-12-22" },
           "duree-travail": { "valeur": 35, "origine": "declaration", "date": "2026-11", "precision": "« Je veux aussi permettre aux Français qui le veulent d'augmenter leurs revenus en travaillant plus. En sortant du carcan figé des 35 heures, mais sans le remettre en question ».", "sources": ["pm-candidature-2026-11-09"] },
-          "assurance-chomage": { "non_communique": "2026-12-18" },
-          "prix-energie": { "non_communique": "2026-12-18" },
-          "encadrement-prix": { "non_communique": "2026-12-18" },
-          "libre-echange": { "non_communique": "2026-12-18" },
-          "reindustrialisation": { "non_communique": "2026-12-18" }
+          "assurance-chomage": { "non_communique": "2026-12-22" },
+          "prix-energie": { "non_communique": "2026-12-22" },
+          "encadrement-prix": { "non_communique": "2026-12-22" },
+          "libre-echange": { "non_communique": "2026-12-22" },
+          "reindustrialisation": { "non_communique": "2026-12-22" }
         }
       },
       "ecologie": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "climat", "intitule": "Transition écologique et croissance", "detail": "« Faire de la transition écologique une opportunité pour nos industries, nos emplois et nos territoires, sans laisser personne de côté. »", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] }
+        ],
         "reponses": {
-          "nucleaire": { "non_communique": "2026-12-18" },
-          "renouvelables": { "non_communique": "2026-12-18" },
-          "neutralite-2050": { "non_communique": "2026-12-18" },
-          "thermique-2035": { "non_communique": "2026-12-18" }
+          "nucleaire": { "non_communique": "2026-12-22" },
+          "renouvelables": { "non_communique": "2026-12-22" },
+          "neutralite-2050": { "non_communique": "2026-12-22" },
+          "thermique-2035": { "non_communique": "2026-12-22" }
         }
       },
       "social": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "sante", "intitule": "Santé et territoires", "detail": "« En finir avec les déserts médicaux, simplifier l'accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants. » Sans montant ni calendrier.", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] },
+          { "sous_theme": "education", "intitule": "Éducation et avenir", "detail": "« Réinvestir dans l'Enseignement et ses infrastructures, valoriser les professeurs et préparer nos jeunes aux défis et aux métiers de demain. » Sans montant.", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] },
+          { "sous_theme": "solidarite", "intitule": "Handicap et France inclusive", "detail": "« Reconnaître, respecter et accompagner tous les citoyens avec leurs différences indépendamment de leurs conditions. »", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] }
+        ],
         "reponses": {
-          "acces-soins": { "non_communique": "2026-12-18" },
-          "installation-medecins": { "non_communique": "2026-12-18" },
-          "mesure-ecole": { "non_communique": "2026-12-18" },
-          "remuneration-enseignants": { "non_communique": "2026-12-18" },
-          "encadrement-loyers": { "non_communique": "2026-12-18" },
-          "logements-sociaux": { "non_communique": "2026-12-18" },
-          "rsa": { "non_communique": "2026-12-18" }
+          "acces-soins": { "valeur": "En finir avec les déserts médicaux, simplifier l'accès aux soins et réinvestir dans les hôpitaux.", "origine": "programme-2027", "date": "2026-12", "precision": "Orientation générale, sans mesure détaillée.", "sources": ["riner2027-engagements"] },
+          "installation-medecins": { "non_communique": "2026-12-22" },
+          "mesure-ecole": { "valeur": "Réinvestir dans l'enseignement et ses infrastructures.", "origine": "programme-2027", "date": "2026-12", "precision": "Orientation générale, sans montant ni calendrier.", "sources": ["riner2027-engagements"] },
+          "remuneration-enseignants": { "non_communique": "2026-12-22", "precision": "Veut « valoriser les professeurs », sans montant.", "sources": ["riner2027-engagements"] },
+          "encadrement-loyers": { "non_communique": "2026-12-22" },
+          "logements-sociaux": { "non_communique": "2026-12-22" },
+          "rsa": { "non_communique": "2026-12-22" }
         }
       },
       "securite": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "justice", "intitule": "Sécurité, autorité et justice", "detail": "« Garantir la sécurité de tous, protéger contre toutes les formes de violence, affirmer l'autorité et donner à la justice les moyens de son efficacité. » Sans effectifs ni budget.", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] }
+        ],
         "reponses": {
-          "effectifs-forces-ordre": { "non_communique": "2026-12-18" },
-          "places-prison": { "non_communique": "2026-12-18" },
-          "peines-minimales": { "non_communique": "2026-12-18" },
-          "justice-mineurs": { "non_communique": "2026-12-18" },
-          "cannabis": { "non_communique": "2026-12-18" }
+          "effectifs-forces-ordre": { "non_communique": "2026-12-22" },
+          "places-prison": { "non_communique": "2026-12-22" },
+          "peines-minimales": { "non_communique": "2026-12-22" },
+          "justice-mineurs": { "non_communique": "2026-12-22" },
+          "cannabis": { "non_communique": "2026-12-22" }
         }
       },
       "immigration": {
         "mesures": [],
         "reponses": {
-          "titres-sejour": { "non_communique": "2026-12-18" },
-          "regularisations": { "non_communique": "2026-12-18" },
-          "demandes-asile": { "non_communique": "2026-12-18" },
-          "droit-du-sol": { "non_communique": "2026-12-18" },
-          "ame": { "non_communique": "2026-12-18" },
-          "priorite-nationale": { "non_communique": "2026-12-18" },
-          "referendum-immigration": { "non_communique": "2026-12-18" }
+          "titres-sejour": { "non_communique": "2026-12-22" },
+          "regularisations": { "non_communique": "2026-12-22" },
+          "demandes-asile": { "non_communique": "2026-12-22" },
+          "droit-du-sol": { "non_communique": "2026-12-22" },
+          "ame": { "non_communique": "2026-12-22" },
+          "priorite-nationale": { "non_communique": "2026-12-22" },
+          "referendum-immigration": { "non_communique": "2026-12-22" }
         }
       },
       "institutions": {
         "mesures": [],
         "reponses": {
-          "mode-scrutin": { "non_communique": "2026-12-18" },
-          "ric": { "non_communique": "2026-12-18" },
-          "constitution": { "non_communique": "2026-12-18" },
-          "mandat-presidentiel": { "non_communique": "2026-12-18" }
+          "mode-scrutin": { "non_communique": "2026-12-22" },
+          "ric": { "non_communique": "2026-12-22" },
+          "constitution": { "non_communique": "2026-12-22" },
+          "mandat-presidentiel": { "non_communique": "2026-12-22" }
         }
       },
       "international": {
-        "mesures": [],
+        "mesures": [
+          { "sous_theme": "europe", "intitule": "Une Europe puissante et unie", "detail": "« Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l'État et la compétitivité des entreprises. »", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] },
+          { "sous_theme": "defense", "intitule": "Souveraineté", "detail": "« Bâtir une France souveraine, qui s'endette principalement auprès des Français, pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture, et qui garde sa liberté de choix face aux grandes puissances. »", "origine": "programme-2027", "date": "2026-12", "sources": ["riner2027-engagements"] }
+        ],
         "reponses": {
-          "relation-ue": { "non_communique": "2026-12-18" },
-          "euro": { "non_communique": "2026-12-18" },
-          "budget-defense": { "non_communique": "2026-12-18" },
-          "otan": { "non_communique": "2026-12-18" },
-          "service-national": { "non_communique": "2026-12-18" },
+          "relation-ue": { "non_communique": "2026-12-22", "precision": "Veut « renforcer la voix de la France dans les institutions européennes », sans position sur les traités.", "sources": ["riner2027-engagements"] },
+          "euro": { "non_communique": "2026-12-22" },
+          "budget-defense": { "non_communique": "2026-12-22", "precision": "Veut investir dans la défense, sans objectif chiffré.", "sources": ["riner2027-engagements"] },
+          "otan": { "non_communique": "2026-12-22" },
+          "service-national": { "non_communique": "2026-12-22" },
           "ukraine": { "valeur": "Critique l'envoi de soldats français en Ukraine, demande de la transparence sur l'aide financière et veut consulter les Français sur la poursuite du soutien ; le 10 décembre, il dit que la France doit « continuer d'accompagner l'Ukraine en mettant toute la force de sa diplomatie au service d'une résolution pacifique ».", "origine": "declaration", "date": "2026-12", "precision": "Le 25 novembre : « Je ne comprends pas qu'on envoie des troupes en Ukraine alors que ce n'est pas notre guerre ». Le 29 novembre, sur France 2 : « Je ne dis pas que mon pays n'est pas un pays qui va aider l'Ukraine », et il propose de demander aux Français : « Devons-nous continuer à soutenir l'Ukraine financièrement et militairement ? ».", "sources": ["pmbe-ukraine-2026-11-26", "fi-direct-riner-2026-11-29", "yahoo-ukraine-2026-12-10"] },
-          "proche-orient": { "non_communique": "2026-12-18" }
+          "proche-orient": { "non_communique": "2026-12-22" }
         }
       },
       "agriculture": {
         "mesures": [],
         "reponses": {
-          "revenu-agricole": { "non_communique": "2026-12-18" },
-          "pesticides": { "non_communique": "2026-12-18" },
-          "pac": { "non_communique": "2026-12-18" }
+          "revenu-agricole": { "non_communique": "2026-12-22" },
+          "pesticides": { "non_communique": "2026-12-22" },
+          "pac": { "non_communique": "2026-12-22" }
         }
       }
     }
@@ -180,6 +192,9 @@
     "fi-direct-riner-2026-11-29": { "titre": "Présidentielle 2027 : \"Je veux retrouver la France que j'ai connue\", déclare le candidat Teddy Riner", "editeur": "franceinfo", "auteur": "Violaine Jaussent, Fabien Magnenou", "date": "2026-11-29", "consulte": "2026-12-18", "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html", "type": "presse" },
     "yahoo-ukraine-2026-12-10": { "titre": "Teddy Riner réapparaît pour parler (encore) de l'Ukraine, après plusieurs jours de silence", "editeur": "Yahoo Actualités", "auteur": "Timothée Barnaud", "date": "2026-12-10", "consulte": "2026-12-18", "url": "https://fr.news.yahoo.com/sport/teddy-riner-r%C3%A9appara%C3%AEt-parler-encore-190228868.html", "type": "presse" },
     "odoxa-2026-12": { "titre": "Baromètre politique, vague de décembre 2026 (terrain du 9 au 10 décembre 2026)", "editeur": "Odoxa avec Mascaret pour Public Sénat, la presse régionale et Le Nouvel Obs", "date": "2026-12-15", "consulte": "2026-12-17", "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Barometre-Politique-Odoxa-Decembre-2026.pdf", "type": "sondage" },
-    "elabe-observatoire-2026-12": { "titre": "L'Observatoire politique, décembre 2026 (terrain du 1er au 2 décembre 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-12-17", "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/", "type": "sondage" }
+    "elabe-observatoire-2026-12": { "titre": "L'Observatoire politique, décembre 2026 (terrain du 1er au 2 décembre 2026)", "editeur": "Elabe pour Les Échos", "date": null, "consulte": "2026-12-17", "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/", "type": "sondage" },
+    "riner2027-engagements": { "titre": "La France qu'on veut : nos engagements prioritaires", "editeur": "Riner 2027 (site de campagne)", "date": null, "consulte": "2026-12-22", "url": "https://www.riner2027.fr/", "type": "parti" },
+    "lnt-lettre-2026-12-15": { "titre": "Présidentielle 2027 : Teddy Riner expose ses priorités dans une lettre adressée aux Français", "editeur": "La Nouvelle Tribune", "auteur": "Charly Hessoun", "date": "2026-12-15", "consulte": "2026-12-22", "url": "https://lanouvelletribune.info/2026/12/presidentielle-2027-teddy-riner-expose-ses-priorites-dans-une-lettre-adressee-aux-francais/", "type": "presse" },
+    "entrevue-lettre-2026-12-15": { "titre": "« Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français", "editeur": "Entrevue", "auteur": "Jérôme Goulon", "date": "2026-12-15", "consulte": "2026-12-22", "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/", "type": "presse" }
   }
 }

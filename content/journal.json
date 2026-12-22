@@ -1,0 +1,32 @@
+{
+  "entrees": [
+    { "date": "2026-12-22", "type": "application", "texte": "Nouvelle présentation du site : comparateur par position, recherche, repères chiffrés officiels, tableau d'équilibre entre les fiches et journal des mises à jour." },
+    { "date": "2026-12-22", "type": "sondages", "texte": "Ajout du sondage Toluna Harris Interactive (15-17 décembre)." },
+    { "date": "2026-12-22", "type": "fiche", "texte": "Teddy Riner : ajout des dix engagements prioritaires de son site de campagne et de sa lettre du 15 décembre.", "candidats": ["riner"] },
+    { "date": "2026-12-22", "type": "fiche", "texte": "Jean-Luc Mélenchon : chaque réponse renvoie désormais au chapitre du programme qui la contient.", "candidats": ["melenchon"] },
+    { "date": "2026-12-22", "type": "fiche", "texte": "Relecture de toutes les citations : formulations corrigées dans sept fiches (Gabriel Attal, Karim Bouamrane, Raphaël Glucksmann, Marine Le Pen, Bruno Retailleau, Fabien Roussel, François Ruffin).", "candidats": ["attal", "bouamrane", "glucksmann", "le-pen", "retailleau", "roussel", "ruffin"] },
+    { "date": "2026-12-21", "type": "sondages", "texte": "Ajout des sondages Ifop (14-16 décembre) et YouGov (9-15 décembre)." },
+    { "date": "2026-12-20", "type": "fiche", "texte": "Création des fiches de François Asselineau et de Dominique de Villepin.", "candidats": ["asselineau", "villepin"] },
+    { "date": "2026-12-20", "type": "perimetre", "texte": "Karim Bouamrane et Marine Tondelier ne sont plus candidats : leurs fiches passent en archive.", "candidats": ["bouamrane", "tondelier"] },
+    { "date": "2026-12-20", "type": "fiche", "texte": "Marine Le Pen : la Cour de cassation examinera son pourvoi le 4 mars 2027.", "candidats": ["le-pen"] },
+    { "date": "2026-12-20", "type": "fiche", "texte": "Gabriel Attal : programme du 2 décembre.", "candidats": ["attal"] },
+    { "date": "2026-12-20", "type": "fiche", "texte": "Nicolas Dupont-Aignan : pages « Projet 2027 » de Debout la France.", "candidats": ["dupont-aignan"] },
+    { "date": "2026-12-20", "type": "fiche", "texte": "Nathalie Arthaud : brochure de campagne de Lutte ouvrière.", "candidats": ["arthaud"] },
+    { "date": "2026-12-20", "type": "fiche", "texte": "Positions récentes et baromètres de décembre ajoutés à neuf fiches.", "candidats": ["glucksmann", "lisnard", "melenchon", "philippe", "polony", "retailleau", "riner", "roussel", "zemmour"] },
+    { "date": "2026-12-20", "type": "sondages", "texte": "Ajout du sondage OpinionWay (14-15 décembre). Les liens vers les notices de la Commission des sondages ouvrent de nouveau le bon document." },
+    { "date": "2026-12-14", "type": "sondages", "texte": "Ajout des sondages Ipsos BVA, Ifop, OpinionWay et Elabe de début décembre." },
+    { "date": "2026-12-07", "type": "sondages", "texte": "Ajout des sondages Cluster17, Ifop et Toluna Harris Interactive de fin novembre et début décembre." },
+    { "date": "2026-11-30", "type": "sondages", "texte": "Ajout des sondages Toluna Harris Interactive et OpinionWay de fin novembre." },
+    { "date": "2026-11-23", "type": "fiche", "texte": "Édouard Philippe : programme « Croire en nous » du 18 novembre.", "candidats": ["philippe"] },
+    { "date": "2026-11-23", "type": "sondages", "texte": "Ajout des sondages Elabe, Ifop et YouGov de mi-novembre." },
+    { "date": "2026-11-21", "type": "fiche", "texte": "Création de la fiche de Teddy Riner.", "candidats": ["riner"] },
+    { "date": "2026-11-21", "type": "fiche", "texte": "Marine Le Pen : réforme des retraites présentée le 17 novembre et enquête sur des fuites.", "candidats": ["le-pen"] },
+    { "date": "2026-11-21", "type": "perimetre", "texte": "François Ruffin se retire : sa fiche passe en archive.", "candidats": ["ruffin"] },
+    { "date": "2026-11-16", "type": "sondages", "texte": "Ajout des sondages Toluna Harris Interactive, Cluster17 et OpinionWay de début novembre." },
+    { "date": "2026-11-10", "type": "fiche", "texte": "Jean-Luc Mélenchon : édition 2027 de « L'Avenir en commun ».", "candidats": ["melenchon"] },
+    { "date": "2026-11-09", "type": "sondages", "texte": "Ajout du sondage Ifop de fin octobre." },
+    { "date": "2026-10-31", "type": "fiche", "texte": "Mise à jour de cinq fiches.", "candidats": ["attal", "le-pen", "lisnard", "philippe", "ruffin"] },
+    { "date": "2026-10-31", "type": "sondages", "texte": "Ajout de quatre sondages de septembre et octobre." },
+    { "date": "2026-10-26", "type": "application", "texte": "Première version : quinze fiches, le comparateur et les sondages." }
+  ]
+}

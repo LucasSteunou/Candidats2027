@@ -21,6 +21,8 @@ Chaque fiche a les mêmes rubriques : **Programme, Popularité, Histoire, Percep
 
 Le programme suit pour tous la même liste de thèmes et de questions clés (`content/themes.json`). Quand un candidat ne s'est pas exprimé sur un point, la fiche l'indique : « Non communiqué à ce jour », avec la date de vérification. Un point n'est jamais omis.
 
+Le comparateur regroupe les candidats par réponse : les positions suivent l'ordre de la grille, les chiffres vont du plus petit au plus grand, et une position que personne ne défend reste affichée. Quand un chiffre officiel récent existe (dette, SMIC, âge légal…), il est rappelé avec sa date et sa source, sans commentaire.
+
 ## Règles de rédaction
 
 - **Tout est sourcé.** Chaque texte, mesure, chiffre et point de graphique renvoie à au moins une source consultable. Wikipédia sert à trouver des pistes, jamais de source citée.
@@ -28,7 +30,7 @@ Le programme suit pour tous la même liste de thèmes et de questions clés (`co
 - **Les chiffrages sont attribués.** Le coût annoncé par le candidat est affiché à côté des estimations d'organismes extérieurs (Institut Montaigne, IPP, OFCE, iFRAP, Terra Nova, Fondapol…), chacune avec son auteur. On cherche des organismes d'orientations différentes.
 - **Le vocabulaire est descriptif.** Les adjectifs qui jugent (« irréaliste », « courageux », « dangereux »…) n'apparaissent que dans des citations entre guillemets, attribuées à leur auteur.
 - **Le positionnement politique est attribué.** On donne la façon dont le parti se définit lui-même et la nuance attribuée par le ministère de l'Intérieur. L'application ne choisit pas d'étiquette.
-- **L'ordre est alphabétique** (nom de famille) partout, y compris dans le comparateur.
+- **L'ordre est alphabétique** (nom de famille) partout, y compris à l'intérieur de chaque position du comparateur.
 
 ## Controverses
 
@@ -65,13 +67,17 @@ Un programme de tests vérifie le contenu avant chaque publication. La publicati
 - une fiche ne couvre pas tous les thèmes et toutes les questions clés ;
 - une mesure n'indique pas son origine, ou un chiffrage n'indique pas son auteur ;
 - un mot du lexique jugeant apparaît hors d'une citation ;
-- une controverse a moins de deux sources d'éditeurs différents, pas de statut judiciaire ou pas de réponse.
+- une controverse a moins de deux sources d'éditeurs différents, pas de statut judiciaire ou pas de réponse ;
+- une date est incohérente, ou une candidature retenue n'a été testée dans aucun sondage depuis 60 jours ;
+- un sondage est saisi deux fois, ou le total d'une hypothèse s'écarte de 100 de plus de 3 points.
 
-Un rapport d'équilibre compare aussi les fiches entre elles : longueur de chaque rubrique, nombre de mesures, de sources et de controverses. Il permet de repérer une fiche traitée plus longuement ou plus durement qu'une autre.
+Un second programme, lancé à chaque mise à jour d'une fiche, télécharge les sources citées et vérifie que chaque passage entre guillemets y figure mot pour mot. Les pages qui refusent les robots sont relues à la main.
+
+Le tableau « Équilibre entre les fiches », affiché dans cette page, compare le nombre de réponses, de mesures, de controverses, de sources et de mots de chaque fiche. Il permet de repérer une fiche traitée plus longuement ou plus durement qu'une autre.
 
 ## Mises à jour
 
-Le contenu est mis à jour chaque semaine : nouveaux sondages, annonces de programme, changements de candidature. Chaque mise à jour est relue avant publication. Le journal des modifications est consultable dans l'application.
+Le contenu est mis à jour chaque semaine : nouveaux sondages, annonces de programme, changements de candidature. Chaque mise à jour est relue avant publication. Le journal des modifications est affiché dans cette page et sur l'accueil ; chaque fiche rappelle ses derniers changements.
 
 ## Limites
 

@@ -47,8 +47,7 @@
       { "libelle": "Bonne image (Elabe pour Les Échos)", "valeur": "27 % (+5 points)", "date": "2026-12", "sources": ["elabe-observatoire-2026-12"] },
       { "libelle": "Popularité (Cluster17 pour Le Point)", "valeur": "28 % (+3 points)", "date": "2026-12", "sources": ["c17-barometre-2026-12"] },
       { "libelle": "Adhérents de Nouvelle Énergie, selon le parti", "valeur": "206 110", "date": "2026-12-16", "sources": ["ne-programme"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [
     { "type": "sondage", "auteur": "Odoxa pour Public Sénat", "texte": "29 % de cote d'adhésion en décembre 2026 (+3 points) ; 66 % chez les sympathisants de la droite et du centre.", "date": "2026-12", "sources": ["odoxa-2026-12"] },

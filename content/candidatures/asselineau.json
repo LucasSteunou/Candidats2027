@@ -45,8 +45,7 @@
       { "libelle": "Parrainages d'élus en 2022 (500 requis)", "valeur": "293", "date": "2022-03-07", "sources": ["maire-info-parrainages-2022"] },
       { "libelle": "Intentions de vote (Cluster17 pour Politico, hypothèse à seize candidats)", "valeur": "1,5 %", "date": "2026-11-26", "sources": ["cds-10404-cluster17"] },
       { "libelle": "Abonnés cumulés revendiqués sur les canaux numériques de l'UPR", "valeur": "plus de 630 000", "date": "2026-09-30", "sources": ["upr-rentree-2026-09-30"] }
-    ],
-    "series": []
+    ]
   },
   "perception": [],
   "controverses": [

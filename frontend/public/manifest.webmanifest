@@ -1,18 +1,23 @@
 {
+  "id": "./",
   "name": "Présidentielle 2027",
   "short_name": "Présid. 2027",
   "description": "Les candidats à la présidentielle 2027, leurs programmes et les sondages, sur une grille identique et sourcée.",
+  "lang": "fr",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
-  "background_color": "#f8f7f3",
-  "theme_color": "#f8f7f3",
+  "background_color": "#edf1f4",
+  "theme_color": "#edf1f4",
   "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Comparer", "url": "./#/comparer" },
+    { "name": "Sondages", "url": "./#/sondages" },
+    { "name": "Recherche", "url": "./#/recherche" }
   ]
 }
