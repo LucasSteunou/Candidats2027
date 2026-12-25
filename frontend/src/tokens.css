@@ -1,86 +1,116 @@
+/*
+ * The direction, the reasons behind it and what was turned down are in DESIGN.md.
+ * One ink, printed on coloured poster paper. The hue of the paper says which section of the site is open, never who a
+ * candidate is: it comes from [data-section] on <html>. Every paper has the same lightness, so the ink reads the same on all.
+ */
 :root {
   color-scheme: light dark;
 
-  --space-2xs: 4px;
-  --space-xs: 8px;
-  --space-sm: 12px;
-  --space-md: 16px;
-  --space-lg: 24px;
-  --space-xl: 40px;
-  --space-2xl: 64px;
+  --hue: 180; /* candidats */
+  --chroma: 0.08;
+  --paper: oklch(87% var(--chroma) var(--hue)); /* title block of a page, selected things on the ink bar */
+  --sheet: oklch(97.5% calc(var(--chroma) * 0.18) var(--hue)); /* where people read */
+  --tint: oklch(90.5% calc(var(--chroma) * 0.5) var(--hue)); /* one step down from the sheet: empty cells, reference figures, hover */
+  --ink: oklch(19% 0.02 var(--hue)); /* names, figures, rules, filled cells */
+  --ink-2: oklch(29% 0.02 var(--hue)); /* running text */
+  --muted: oklch(43% 0.03 var(--hue)); /* labels, dates, publishers */
+  --hair: oklch(19% 0.02 var(--hue) / 0.2); /* rules inside a panel */
+  --context: oklch(63% calc(var(--chroma) * 0.8) var(--hue)); /* ranges, and the other candidates' lines in a chart */
+  --backdrop: oklch(12% 0.02 var(--hue) / 0.6);
 
-  --text-xs: 0.8125rem;
-  --text-sm: 0.9375rem;
-  --text-md: 1.0625rem;
-  --text-lg: 1.25rem;
-  --text-xl: 1.5rem;
-  --text-display: 1.875rem;
+  /* The bar at the foot of a phone (at the top from 60rem) is ink in both themes. */
+  --bar-ink: oklch(19% 0.02 var(--hue));
+  --bar-text: oklch(85% 0.02 var(--hue));
+  --tile: oklch(87% var(--chroma) var(--hue));
+  --tile-ink: oklch(19% 0.02 var(--hue));
 
-  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Newsreader", ui-serif, Georgia, serif;
-  --font-figures: "IBM Plex Mono", ui-monospace, monospace;
+  /* 4px grid */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 40px;
+  --s7: 64px;
 
-  --color-paper: oklch(95.5% 0.006 245);
-  --color-paper-2: oklch(92% 0.008 245);
-  --color-sheet: oklch(98.7% 0.003 245);
-  --color-ink: oklch(20% 0.02 245);
-  --color-ink-2: oklch(30% 0.018 245);
-  --color-muted: oklch(44% 0.016 245);
-  --color-rule: oklch(84% 0.01 240);
-  --color-rule-2: oklch(32% 0.018 240);
-  --color-accent: oklch(46% 0.19 290);
-  --color-accent-2: oklch(38% 0.17 290);
-  --color-accent-ink: oklch(98.5% 0.004 245);
-  --color-focus: oklch(46% 0.19 290);
-  --color-context: oklch(76% 0.01 245);
-  --color-backdrop: oklch(20% 0.02 245 / 0.5);
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.25rem;
+  --t-xl: 1.625rem;
+  --t-poster: clamp(2.75rem, 13.5vw, 3.5rem); /* page titles */
+  --t-name: min(17.6vw, 6rem); /* the name on a fiche: the longest one fills a phone, the others take the same size */
+  --t-panel: min(8.1vw, 2rem); /* the name on a panel, same rule */
 
-  --rule-hair: 1px;
-  --rule-bar: 2px;
-  --radius: 2px;
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --dur-micro: 120ms;
+  --font: "Archivo", system-ui, sans-serif;
 
-  --container: 72rem;
+  --rule: 2px; /* between panels, like the frame of the boards outside a polling station */
+  --cell: min(7px, calc((50vw - 59px) / 18)); /* the longest theme has 18 questions and fits on half a phone */
+  --cell-gap: 2px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 140ms;
+  --enter: 240ms;
+
+  --container: 80rem;
   --measure: 40rem;
   --gutter: 16px;
-  --bar: 3.75rem;
+  --bar: 4rem;
   --z-bar: 10;
   --tabs-top: 0px;
-  --scroll-top: 49px; /* height of the tabs, stuck to the top of a phone */
+  --scroll-top: 50px; /* height of the tabs, stuck to the top of a phone */
+}
+
+[data-section="comparer"] {
+  --hue: 100;
+  --chroma: 0.14; /* a yellow this pale only looks yellow with more chroma than the others */
+}
+[data-section="sondages"] {
+  --hue: 20;
+}
+[data-section="recherche"] {
+  --hue: 235;
+}
+[data-section="methodo"] {
+  --hue: 305;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-paper: oklch(19% 0.014 245);
-    --color-paper-2: oklch(25% 0.016 245);
-    --color-sheet: oklch(22.5% 0.015 245);
-    --color-ink: oklch(95% 0.006 245);
-    --color-ink-2: oklch(88% 0.008 245);
-    --color-muted: oklch(73% 0.012 245);
-    --color-rule: oklch(36% 0.014 245);
-    --color-rule-2: oklch(76% 0.012 245);
-    --color-accent: oklch(78% 0.12 290);
-    --color-accent-2: oklch(85% 0.09 290);
-    --color-accent-ink: oklch(19% 0.014 245);
-    --color-focus: oklch(78% 0.12 290);
-    --color-context: oklch(45% 0.012 245);
-    --color-backdrop: oklch(8% 0.01 245 / 0.65);
+    --paper: oklch(33% 0.055 var(--hue));
+    --sheet: oklch(20% 0.018 var(--hue));
+    --tint: oklch(29% 0.03 var(--hue));
+    --ink: oklch(95% 0.02 var(--hue));
+    --ink-2: oklch(88% 0.02 var(--hue));
+    --muted: oklch(76% 0.03 var(--hue));
+    --hair: oklch(95% 0.02 var(--hue) / 0.2);
+    --context: oklch(52% 0.05 var(--hue));
+    --backdrop: oklch(8% 0.01 var(--hue) / 0.7);
+    --bar-ink: oklch(13% 0.015 var(--hue));
   }
 }
 
 @media (min-width: 40rem) {
   :root {
     --gutter: 24px;
+    --t-panel: 2rem;
+    --cell: 7px;
   }
 }
 
 @media (min-width: 60rem) {
   :root {
     --gutter: 40px;
-    --tabs-top: calc(var(--bar) + var(--space-md));
+    --tabs-top: calc(var(--bar) + var(--s5));
     --scroll-top: var(--tabs-top);
-    --text-display: 2.5rem;
-    --text-xl: 1.625rem;
+    --t-poster: clamp(4rem, 7vw, 6rem);
+    --t-name: clamp(5rem, 9vw, 8rem);
+  }
+}
+
+@media (min-width: 82rem) {
+  :root {
+    --cell: 9px;
+    --cell-gap: 3px;
   }
 }

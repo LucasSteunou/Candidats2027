@@ -1,26 +1,8 @@
 @font-face {
-  font-family: "Hanken Grotesk";
-  src: url("./fonts/hanken-grotesk-latin.woff2") format("woff2");
-  font-weight: 400 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Newsreader";
-  src: url("./fonts/newsreader-latin.woff2") format("woff2");
-  font-weight: 400 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Newsreader";
-  src: url("./fonts/newsreader-italic-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("./fonts/plex-mono-figures.woff2") format("woff2");
-  font-weight: 500;
+  font-family: "Archivo";
+  src: url("./fonts/archivo-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-stretch: 62% 100%;
   font-display: swap;
 }
 
@@ -34,26 +16,34 @@ body {
   overflow-x: clip;
 }
 html {
-  scrollbar-color: var(--color-muted) var(--color-paper);
+  background: var(--paper); /* what shows when a phone is pulled past the top */
+  scrollbar-color: var(--muted) var(--sheet);
+  scrollbar-gutter: stable;
   scroll-padding-top: var(--scroll-top);
   text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
 }
 body {
+  min-height: 100dvh;
   margin: 0;
-  background: var(--color-paper);
-  color: var(--color-ink-2);
-  font-family: var(--font-display);
+  background: var(--sheet);
+  color: var(--ink-2);
+  font-family: var(--font);
   font-size: 1rem;
   line-height: 1.5;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
-  caret-color: var(--color-accent);
+  caret-color: var(--ink);
 }
 ::selection {
-  background: color-mix(in oklab, var(--color-accent) 22%, transparent);
-  color: var(--color-ink);
+  background: var(--ink);
+  color: var(--sheet);
 }
 :focus-visible {
-  outline: 2px solid var(--color-focus);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 h1,
@@ -62,26 +52,35 @@ h3,
 h4 {
   margin: 0;
   min-width: 0;
-  color: var(--color-ink);
+  color: var(--ink);
   font-weight: 600;
-  letter-spacing: -0.015em;
   line-height: 1.2;
   overflow-wrap: break-word;
   text-wrap: balance;
 }
+/* The poster face: the same font at its narrowest and heaviest. For page titles, names and figures only. */
+h1,
+h2,
+.poster,
+.panel .last-name {
+  font-stretch: 62%;
+  font-weight: 800;
+  line-height: 0.95;
+  word-spacing: 0.08em; /* the narrow spaces of the condensed cut close up */
+}
 h1 {
-  font-size: var(--text-display);
-  letter-spacing: -0.025em;
-  line-height: 1.08;
+  font-size: var(--t-poster);
+  letter-spacing: -0.01em;
+  line-height: 0.92;
 }
 h2 {
-  font-size: var(--text-xl);
+  font-size: 2rem;
 }
 h3 {
-  font-size: var(--text-lg);
+  font-size: var(--t-lg);
 }
 h4 {
-  font-size: var(--text-md);
+  font-size: var(--t-md);
 }
 p,
 dl,
@@ -101,18 +100,20 @@ p {
   text-wrap: pretty;
 }
 a {
-  color: var(--color-ink);
-  text-decoration-color: var(--color-accent);
+  color: var(--ink);
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
+  text-underline-offset: 0.2em;
 }
 button,
-input {
+input,
+select {
+  border-radius: 0;
   color: inherit;
   font: inherit;
 }
 button,
 a,
+label,
 summary {
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
@@ -121,15 +122,13 @@ svg {
   display: block;
   flex: none;
 }
-.num {
-  font-family: var(--font-figures);
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.04em;
-}
 .note {
-  color: var(--color-muted);
-  font-size: var(--text-sm);
+  color: var(--muted);
+  font-size: var(--t-sm);
+}
+/* French papers print the family name in capitals. */
+.last-name {
+  text-transform: uppercase;
 }
 .visually-hidden {
   position: absolute;
@@ -148,9 +147,8 @@ svg {
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
+  *::after,
+  ::backdrop {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }

@@ -1,20 +1,22 @@
-import { use, useEffect, useRef } from "react";
+import { ChevronDown } from "lucide-react";
+import { use, useEffect, useRef, useState } from "react";
 
 import { Answer, answerText } from "./Fiche.jsx";
 import { activeCandidatures, loadActiveFiches, reperesSources, themes } from "./content.js";
 import { fmtNumber, plural } from "./format.js";
 import { groupAnswers } from "./positions.js";
 import { Link, href, replaceRoute, useTopOnChange } from "./router.jsx";
-import { Fold, PageTitle, Prose, Refs, ReportLink, Section, TabBar } from "./ui.jsx";
+import { Cells, Fold, Name, PageTitle, Prose, Refs, ReportLink, Section, Sheet, TabBar } from "./ui.jsx";
 
 const SIDE_BY_SIDE = 3; // up to three candidates, full answers fit next to each other
+const LIST = new Intl.ListFormat("fr");
 
 /** Where things stand today, from an official source: the reference a proposal is read against. */
 function Repere({ repere: r }) {
   return (
     <p className="repere">
       <span>{r.question ? "Aujourd’hui" : r.titre}</span>{" "}
-      <strong>
+      <strong className="poster">
         {r.affichage ?? fmtNumber(r.valeur)} {r.unite}
       </strong>{" "}
       <span className="note">
@@ -29,7 +31,9 @@ function Names({ rows, themeId }) {
     <ul className="names">
       {rows.map(({ c }) => (
         <li key={c.id}>
-          <Link to={`/c/${c.id}/programme/${themeId}`}>{c.nom}</Link>
+          <Link to={`/c/${c.id}/programme/${themeId}`}>
+            <Name nom={c.nom} />
+          </Link>
         </li>
       ))}
     </ul>
@@ -46,7 +50,10 @@ function Positions({ question, rows, themeId }) {
         <dl className="positions">
           {groups.map(({ valeur, rows: members }) => (
             <div key={valeur} className={members.length ? undefined : "is-empty"}>
-              <dt>{answerText(question, { valeur })}</dt>
+              <dt>
+                <span className="poster">{answerText(question, { valeur })}</span>
+                {question.type === "choix" ? <Cells answers={"1".repeat(members.length) || "0"} /> : null}
+              </dt>
               <dd>{members.length ? <Names rows={members} themeId={themeId} /> : "Aucun candidat"}</dd>
             </div>
           ))}
@@ -57,7 +64,9 @@ function Positions({ question, rows, themeId }) {
           {texts.map(({ c, reponse, registry }) => (
             <div key={c.id}>
               <dt>
-                <Link to={`/c/${c.id}/programme/${themeId}`}>{c.nom}</Link>
+                <Link to={`/c/${c.id}/programme/${themeId}`} className="poster">
+                  <Name nom={c.nom} />
+                </Link>
               </dt>
               <dd>
                 <Prose text={reponse.valeur} limit={160} sources={reponse.sources} registry={registry} />
@@ -68,6 +77,7 @@ function Positions({ question, rows, themeId }) {
       ) : null}
       {silent.length ? (
         <p className="silent">
+          <i className="cell" aria-hidden="true" />
           <strong>Non communiqué à ce jour :</strong> {silent.map((r) => r.c.nom).join(", ")}.
         </p>
       ) : null}
@@ -94,13 +104,56 @@ function SideBySide({ question, rows }) {
     <dl className="side-by-side" style={{ "--columns": rows.length }}>
       {rows.map(({ c, reponse, registry }) => (
         <div key={c.id}>
-          <dt>{c.nom}</dt>
+          <dt className="poster">
+            <Name nom={c.nom} />
+          </dt>
           <dd>
             <Answer question={question} reponse={reponse} registry={registry} />
           </dd>
         </div>
       ))}
     </dl>
+  );
+}
+
+/** The choice of the candidates, in a sheet opened from the row of tabs, which stays at hand all along the page. */
+function Picker({ selected, onChange }) {
+  const [open, setOpen] = useState(selected.length === 1); // coming from a fiche: the second candidate is still to be chosen
+  const total = activeCandidatures.length;
+  const toggle = (c) => onChange(selected.includes(c) ? selected.filter((s) => s !== c) : [...selected, c]);
+  return (
+    <>
+      <button type="button" className="picker-button" aria-haspopup="dialog" onClick={() => setOpen(true)}>
+        <span className="visually-hidden">Choisir les candidats comparés : </span>
+        {selected.length ? `${selected.length} sur ${total}` : `${total} candidats`}
+        <ChevronDown size={18} aria-hidden="true" />
+      </button>
+      <Sheet open={open} title="Candidats comparés" onClose={() => setOpen(false)}>
+        <p className="note">Jusqu’à {SIDE_BY_SIDE} candidats, les réponses s’affichent côte à côte. Sans choix, tous sont comparés.</p>
+        <ul className="picker">
+          {activeCandidatures.map((c) => (
+            <li key={c.id}>
+              <label>
+                <input type="checkbox" checked={selected.includes(c)} onChange={() => toggle(c)} />
+                <span className="poster">
+                  <Name nom={c.nom} />
+                </span>
+              </label>
+            </li>
+          ))}
+        </ul>
+        <div className="sheet-foot">
+          <button type="button" className="button is-main" onClick={() => setOpen(false)}>
+            Voir les réponses
+          </button>
+          {selected.length ? (
+            <button type="button" className="button" onClick={() => onChange([])}>
+              Tout décocher
+            </button>
+          ) : null}
+        </div>
+      </Sheet>
+    </>
   );
 }
 
@@ -116,40 +169,20 @@ export default function Comparer({ theme, questionId, avec }) {
   const selected = activeCandidatures.filter((c) => wanted.includes(c.id));
   const shown = selected.length ? selected : activeCandidatures;
   const select = (list) => replaceRoute(`/comparer/${theme.id}`, { avec: list.map((c) => c.id).join(",") });
-  const toggle = (c) => select(selected.includes(c) ? selected.filter((s) => s !== c) : [...selected, c]);
   const general = theme.reperes.filter((r) => !r.question);
 
   return (
     <div className="page">
       <PageTitle title="Comparer les positions">
-        <p className="lead">Qui propose quoi, question par question.</p>
+        <p className="lead">{selected.length ? LIST.format(selected.map((c) => c.nom)) : "Qui propose quoi, question par question."}</p>
       </PageTitle>
-      <Fold
-        title="Candidats comparés"
-        note={selected.length ? selected.map((c) => c.nom).join(", ") : `Tous (${activeCandidatures.length})`}
-        open={selected.length === 1}
-        className="picker"
-      >
-        <p className="note">
-          {selected.length === 1 ? "Ajoutez un ou deux candidats pour comparer." : `Jusqu’à ${SIDE_BY_SIDE} candidats, les réponses s’affichent côte à côte.`}
-        </p>
-        <div className="chips" role="group" aria-label="Candidats comparés">
-          <button type="button" className="chip" aria-pressed={!selected.length} onClick={() => select([])}>
-            Tous
-          </button>
-          {activeCandidatures.map((c) => (
-            <button key={c.id} type="button" className="chip" aria-pressed={selected.includes(c)} onClick={() => toggle(c)}>
-              {c.nom}
-            </button>
-          ))}
-        </div>
-      </Fold>
-      <div ref={body} className="compare-body">
+      <div ref={body} className="with-tabs">
         <TabBar
           label="Thèmes"
+          lead={<Picker selected={selected} onChange={select} />}
           items={themes.map((t) => ({ href: href(`/comparer/${t.id}`, { avec }), label: t.court, current: t.id === theme.id }))}
         />
-        <div className="compare-panel">
+        <div className="with-tabs-panel compare">
           <h2 className="theme-title">{theme.titre}</h2>
           {general.length ? (
             <section className="reperes" aria-label="Repères chiffrés">

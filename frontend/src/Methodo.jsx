@@ -211,7 +211,9 @@ export default function Methodo({ section }) {
           </Fold>
         ) : null}
       </Section>
-      <ReportLink subject="Méthode" />
+      <div className="section">
+        <ReportLink subject="Méthode" />
+      </div>
     </div>
   );
 }
