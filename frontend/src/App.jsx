@@ -1,5 +1,5 @@
 import { BookOpen, ChartLine, Scale, Search, Users } from "lucide-react";
-import { Suspense, useEffect, useRef } from "react";
+import { Suspense, useEffect, useLayoutEffect, useRef } from "react";
 
 import Candidats from "./Candidats.jsx";
 import Comparer from "./Comparer.jsx";
@@ -20,6 +20,18 @@ const NAV = [
   ["/recherche", "Recherche", Search],
   ["/methodo", "Méthode", BookOpen],
 ];
+
+/** The place of a route in the navigation: every candidate's fiche belongs to the first section. */
+const sectionOf = (path) => (path === "/" || path.startsWith("/c/") ? 0 : NAV.findIndex(([to]) => to !== "/" && path.startsWith(to)));
+
+/** « 27 » written with the cells of the grid (also in public/icon.svg). */
+function Mark() {
+  return (
+    <svg className="mark" viewBox="0 0 34 24" aria-hidden="true">
+      <path d="M0 0h4v4H0zM5 0h4v4H5zM10 0h4v4h-4zM10 5h4v4h-4zM0 10h4v4H0zM5 10h4v4H5zM10 10h4v4h-4zM0 15h4v4H0zM0 20h4v4H0zM5 20h4v4H5zM10 20h4v4h-4zM20 0h4v4h-4zM25 0h4v4h-4zM30 0h4v4h-4zM30 5h4v4h-4zM30 10h4v4h-4zM30 15h4v4h-4zM30 20h4v4h-4z" />
+    </svg>
+  );
+}
 
 function NotFound() {
   return (
@@ -60,10 +72,18 @@ export default function App() {
   const { title, page } = resolve(route);
   const main = useRef(null);
   const first = useRef(true);
+  const at = sectionOf(route.path);
+  const section = NAV[at]?.[0].slice(1) || "candidats";
 
   useEffect(() => {
     document.title = title;
   }, [title]);
+  // Each section has its own paper (tokens.css); the browser's bar takes the same colour.
+  useLayoutEffect(() => {
+    document.documentElement.dataset.section = section;
+    const paper = getComputedStyle(document.documentElement).backgroundColor;
+    document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => (meta.content = paper));
+  }, [section]);
 
   // A new screen takes the focus, so that a screen reader starts from its content and not from the link that was tapped
   // (the search screen has already given it to its field).
@@ -77,20 +97,17 @@ export default function App() {
       <button type="button" className="skip-link" onClick={() => main.current.focus()}>
         Aller au contenu
       </button>
-      <header className="topbar">
+      <header className={page.type === Fiche ? "topbar is-fiche" : "topbar"}>
         <Link to="/" className="app-name" aria-label={`${APP}, accueil`}>
-          Présidentielle <span>2027</span>
+          <Mark /> {APP}
         </Link>
-        <nav className="nav" aria-label="Navigation principale">
-          {NAV.map(([path, label, Icon]) => {
-            const active = path === "/" ? route.path === "/" || route.path.startsWith("/c/") : route.path.startsWith(path);
-            return (
-              <Link key={path} to={path} aria-current={active ? "page" : undefined}>
-                <Icon size={20} aria-hidden="true" />
-                <span>{label}</span>
-              </Link>
-            );
-          })}
+        <nav className="nav" aria-label="Navigation principale" style={{ "--at": at }}>
+          {NAV.map(([path, label, Icon], i) => (
+            <Link key={path} to={path} aria-current={i === at ? "page" : undefined}>
+              <Icon size={22} strokeWidth={1.75} aria-hidden="true" />
+              <span>{label}</span>
+            </Link>
+          ))}
         </nav>
       </header>
       <main ref={main} className="main" tabIndex="-1">

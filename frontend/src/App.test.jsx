@@ -3,7 +3,7 @@ import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testi
 import { beforeAll, beforeEach, expect, test } from "vitest";
 
 import App from "./App.jsx";
-import { activeCandidatures, journal, loadActiveFiches, sondages } from "./content.js";
+import { activeCandidatures, journal, loadActiveFiches, sondages, themes } from "./content.js";
 
 /** Opens an address the way a visitor does, and waits for the fiche to be there. */
 async function open(hash) {
@@ -32,11 +32,21 @@ beforeEach(() => {
   window.location.hash = "/";
 });
 
-test("the register links every active candidature to its fiche, in alphabetical order", async () => {
+test("the wall links every active candidature to its fiche, in alphabetical order", async () => {
   await open("/");
-  const links = [...document.querySelectorAll(".register a")];
+  const links = [...document.querySelectorAll(".wall a")];
   expect(links.map((a) => a.getAttribute("href"))).toEqual(activeCandidatures.map((c) => `#/c/${c.id}`));
   expect(screen.getByRole("heading", { name: "Dernières mises à jour" })).toBeInTheDocument();
+});
+
+test("every panel draws the same grid, and fills the cells of the questions answered", async () => {
+  await open("/");
+  const panels = [...document.querySelectorAll(".panel")];
+  const shape = (panel) => [...panel.querySelectorAll(".cells")].map((row) => row.children.length);
+  panels.forEach((panel, i) => {
+    expect(shape(panel)).toEqual(themes.map((t) => t.sous_themes.flatMap((st) => st.questions).length));
+    expect(panel.querySelectorAll(".is-on")).toHaveLength(activeCandidatures[i].resume.reponses);
+  });
 });
 
 test("a withdrawn candidature keeps its fiche as an archive, outside the comparator", async () => {
@@ -45,7 +55,7 @@ test("a withdrawn candidature keeps its fiche as an archive, outside the compara
   await open("/c/ruffin");
   expect(await screen.findByText(/^Candidature retirée\s: cette fiche est une archive/)).toBeInTheDocument();
   await open("/comparer/economie");
-  expect(screen.queryByRole("button", { name: "François Ruffin" })).not.toBeInTheDocument();
+  expect(screen.queryByRole("checkbox", { name: "François Ruffin", hidden: true })).not.toBeInTheDocument();
 });
 
 test("a fiche shows the programme, names the page and opens a source sheet", async () => {
@@ -53,10 +63,10 @@ test("a fiche shows the programme, names the page and opens a source sheet", asy
   expect(screen.getByRole("heading", { level: 1, name: "Jean-Luc Mélenchon" })).toBeInTheDocument();
   expect(document.title).toMatch(/^Jean-Luc Mélenchon\s: programme/);
   fireEvent.click(document.querySelector(".refs"));
-  const sheet = document.querySelector("dialog.source-sheet");
+  const sheet = document.querySelector("dialog[open]");
   expect(within(sheet).getAllByRole("link")[0]).toHaveAttribute("href", expect.stringMatching(/^https:/));
   fireEvent.click(within(sheet).getByRole("button", { name: "Fermer" }));
-  expect(document.querySelector("dialog")).toBeNull();
+  expect(document.querySelector("dialog[open]")).toBeNull();
 });
 
 test("every tab of every fiche renders, archives included", async () => {
@@ -80,15 +90,16 @@ test("the comparator groups the candidates by position, with today's figure", as
   await open("/comparer/economie");
   const question = document.getElementById("age-legal");
   expect(within(question).getByText("Aujourd’hui")).toBeInTheDocument();
-  const sixty = within(question).getByText("60 ans", { selector: ".positions dt" });
-  expect(within(sixty.parentElement).getByRole("link", { name: "Jean-Luc Mélenchon" })).toHaveAttribute("href", "#/c/melenchon/programme/economie");
+  const sixty = within(question).getByText("60 ans", { selector: ".positions dt *" });
+  expect(within(sixty.closest(".positions > div")).getByRole("link", { name: "Jean-Luc Mélenchon" })).toHaveAttribute("href", "#/c/melenchon/programme/economie");
 });
 
 test("the selection lives in the address and puts up to three candidates side by side", async () => {
   await open("/comparer/economie?avec=le-pen,melenchon");
   const names = [...document.getElementById("age-legal").querySelectorAll(".side-by-side dt")].map((n) => n.textContent);
   expect(names).toEqual(["Marine Le Pen", "Jean-Luc Mélenchon"]);
-  fireEvent.click(screen.getByRole("button", { name: "Édouard Philippe" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Choisir les candidats comparés/ }));
+  fireEvent.click(screen.getByRole("checkbox", { name: "Édouard Philippe" }));
   await waitFor(() => expect(window.location.hash).toBe("#/comparer/economie?avec=le-pen,melenchon,philippe"));
   expect(screen.getByRole("link", { name: "Écologie" })).toHaveAttribute("href", "#/comparer/ecologie?avec=le-pen,melenchon,philippe");
 });
@@ -143,6 +154,13 @@ test("a long text is cut at a word and opens with « Lire la suite »", async ()
   expect(more).toHaveAttribute("aria-expanded", "true");
   expect(more).toHaveTextContent("Réduire");
   expect(text.textContent.length).toBeGreaterThan(length);
+});
+
+test("the reply of a candidate is never cut", async () => {
+  await open("/c/le-pen/controverses");
+  const replies = screen.getAllByText(/^Sa réponse/).map((label) => label.nextElementSibling);
+  expect(replies.length).toBeGreaterThan(0);
+  for (const reply of replies) expect(reply).not.toHaveTextContent("Lire la suite");
 });
 
 test("an unknown address says so", async () => {

@@ -1,7 +1,7 @@
 import { ChevronDown, ExternalLink, X } from "lucide-react";
-import { Component, createContext, useContext, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
+import { Component, createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 
-import { fmtDate, plural } from "./format.js";
+import { firstName, fmtDate, lastName, plural } from "./format.js";
 
 // Error reports land in RETOURS.md; the link stays hidden until an address is set.
 const REPORT_EMAIL = "lulu.steun@gmail.com";
@@ -19,9 +19,30 @@ export function ReportLink({ subject }) {
   );
 }
 
+/** « Marine LE PEN »: the capitals are drawn by the stylesheet, the text keeps its usual case. */
+export function Name({ nom }) {
+  return (
+    <>
+      <span className="first-name">{firstName(nom)}</span> <span className="last-name">{lastName(nom)}</span>
+    </>
+  );
+}
+
+/** One cell per key question, always in the same place. Filled: answered publicly. Empty: nothing said so far. */
+export function Cells({ answers }) {
+  return (
+    <span className="cells" aria-hidden="true">
+      {[...answers].map((a, i) => (
+        <i key={i} className={a === "1" ? "is-on" : undefined} />
+      ))}
+    </span>
+  );
+}
+
+/** The coloured block at the top of a page. */
 export function PageTitle({ title, children }) {
   return (
-    <header className="page-title">
+    <header className="band">
       <h1>{title}</h1>
       {children}
     </header>
@@ -29,11 +50,11 @@ export function PageTitle({ title, children }) {
 }
 
 /** A titled block of a page; `aside` sits on the title's line. */
-export function Section({ title, level: Heading = "h2", aside, id, children, className = "" }) {
+export function Section({ title, level: Heading = "h2", aside, id, children }) {
   return (
-    <section className={`section ${className}`} id={id}>
+    <section className="section" id={id}>
       <div className="section-head">
-        <Heading>{title}</Heading>
+        <Heading className="poster">{title}</Heading>
         {aside ? <span className="note">{aside}</span> : null}
       </div>
       {children}
@@ -42,7 +63,7 @@ export function Section({ title, level: Heading = "h2", aside, id, children, cla
 }
 
 /** A disclosure row. `level` makes its title a real heading; `open` can also be driven by the address. */
-export function Fold({ title, note, open = false, level: Heading = "strong", className = "", id, children }) {
+export function Fold({ title, note, cells, open = false, level: Heading = "strong", className = "", id, children }) {
   const ref = useRef(null);
   useLayoutEffect(() => {
     if (open) ref.current.open = true;
@@ -51,16 +72,17 @@ export function Fold({ title, note, open = false, level: Heading = "strong", cla
     <details className={`fold ${className}`} ref={ref} id={id}>
       <summary>
         <Heading className="fold-title">{title}</Heading>
+        {cells ? <Cells answers={cells} /> : null}
         {note ? <span className="note">{note}</span> : null}
-        <ChevronDown size={18} aria-hidden="true" />
+        <ChevronDown size={20} aria-hidden="true" />
       </summary>
       <div className="fold-body">{children}</div>
     </details>
   );
 }
 
-/** A row of links to sibling views. On a phone it scrolls sideways, and the open one is brought into view. */
-export function TabBar({ label, items }) {
+/** A row of links to sibling views. On a phone it scrolls sideways, and the open one is brought into view; `lead` stays put. */
+export function TabBar({ label, items, lead }) {
   const row = useRef(null);
   const at = items.findIndex((i) => i.current);
   useEffect(() => {
@@ -68,13 +90,16 @@ export function TabBar({ label, items }) {
     if (current) row.current.scrollLeft = current.offsetLeft - (row.current.clientWidth - current.offsetWidth) / 2;
   }, [at]);
   return (
-    <nav ref={row} className="tabs" aria-label={label}>
-      {items.map((item) => (
-        <a key={item.href} href={item.href} aria-current={item.current ? "page" : undefined}>
-          {item.label}
-        </a>
-      ))}
-    </nav>
+    <div className="tabs">
+      {lead}
+      <nav ref={row} aria-label={label}>
+        {items.map((item) => (
+          <a key={item.href} href={item.href} aria-current={item.current ? "page" : undefined}>
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </div>
   );
 }
 
@@ -139,7 +164,7 @@ export function OrigineBadge({ origine, date }) {
 
 export const STATUT_CANDIDATURE = {
   declare: "Candidature déclarée",
-  investi: "Désigné·e par son parti",
+  investi: "Candidature investie par le parti",
   officiel: "Candidature officielle",
   retire: "Candidature retirée",
 };
@@ -156,13 +181,45 @@ const SOURCE_TYPE = {
 
 const SourceContext = createContext(() => {});
 
+/** A native dialog: a sheet at the foot of a phone, a centred window on a wide screen. It stays mounted so that it can slide out. */
+export function Sheet({ open, title, onClose, children }) {
+  const ref = useRef(null);
+  const id = useId();
+  useEffect(() => {
+    const dialog = ref.current;
+    if (open && !dialog.open) dialog.showModal(); // the browser traps the focus, closes on Escape and gives the focus back
+    if (!open && dialog.open) dialog.close();
+  }, [open]);
+  return (
+    // A click on the dialog itself is a click on its backdrop: the content fills it entirely.
+    <dialog ref={ref} className="sheet" aria-labelledby={id} onClose={onClose} onClick={(e) => e.target === ref.current && onClose()}>
+      <div className="sheet-body">
+        <div className="sheet-head">
+          <h2 id={id}>{title}</h2>
+          <button type="button" className="icon-button" aria-label="Fermer" onClick={onClose}>
+            <X size={22} aria-hidden="true" />
+          </button>
+        </div>
+        {children}
+      </div>
+    </dialog>
+  );
+}
+
 /** Holds the single source sheet; any Refs below it can open it. */
 export function SourceProvider({ children }) {
-  const [sources, setSources] = useState(null);
+  const [sources, setSources] = useState([]);
+  const [open, setOpen] = useState(false);
+  const show = useCallback((list) => {
+    setSources(list);
+    setOpen(true);
+  }, []);
   return (
-    <SourceContext.Provider value={setSources}>
+    <SourceContext.Provider value={show}>
       {children}
-      {sources ? <SourceSheet sources={sources} onClose={() => setSources(null)} /> : null}
+      <Sheet open={open} title={plural(sources.length, "source")} onClose={() => setOpen(false)}>
+        <SourceList sources={sources} />
+      </Sheet>
     </SourceContext.Provider>
   );
 }
@@ -183,58 +240,33 @@ export function Refs({ ids, registry }) {
   );
 }
 
-export function SourceDetails({ source }) {
-  const meta = [source.editeur, source.auteur, source.date ? fmtDate(source.date) : null].filter(Boolean).join(", ");
+export function SourceList({ sources }) {
   return (
-    <>
-      <a className="source-title" href={source.url} target="_blank" rel="noreferrer">
-        {source.titre} <ExternalLink size={14} aria-hidden="true" />
-      </a>
-      <span className="note">{meta}</span>
-      <span className="note">
-        {SOURCE_TYPE[source.type]}, consulté le {fmtDate(source.consulte)}
-      </span>
-    </>
-  );
-}
-
-function SourceSheet({ sources, onClose }) {
-  const ref = useRef(null);
-  useEffect(() => {
-    const dialog = ref.current;
-    dialog.showModal(); // the browser traps the focus, closes on Escape and gives the focus back
-    return () => dialog.close();
-  }, []);
-  return (
-    // A click on the dialog itself is a click on its backdrop: the content fills it entirely.
-    <dialog ref={ref} className="source-sheet" aria-labelledby="sheet-title" onClose={onClose} onClick={(e) => e.target === ref.current && onClose()}>
-      <div className="sheet-body">
-        <div className="sheet-head">
-          <h2 id="sheet-title">{plural(sources.length, "source")}</h2>
-          <button type="button" className="icon-button" aria-label="Fermer" onClick={onClose}>
-            <X size={20} aria-hidden="true" />
-          </button>
-        </div>
-        <ul className="source-list">
-          {sources.map((s) => (
-            <li key={s.url}>
-              <SourceDetails source={s} />
-            </li>
-          ))}
-        </ul>
-      </div>
-    </dialog>
+    <ul className="source-list">
+      {sources.map((s) => (
+        <li key={s.url}>
+          <a className="source-title" href={s.url} target="_blank" rel="noreferrer">
+            {s.titre} <ExternalLink size={14} aria-hidden="true" />
+          </a>
+          <span className="note">{[s.editeur, s.auteur, s.date ? fmtDate(s.date) : null].filter(Boolean).join(", ")}</span>
+          <span className="note">
+            {SOURCE_TYPE[s.type]}, consulté le {fmtDate(s.consulte)}
+          </span>
+        </li>
+      ))}
+    </ul>
   );
 }
 
 export function Loading() {
   return (
-    <div className="loading" role="status">
+    <div className="page" role="status">
       <span className="visually-hidden">Chargement…</span>
-      <span className="skeleton is-title" />
-      <span className="skeleton" />
-      <span className="skeleton" />
-      <span className="skeleton is-short" />
+      <div className="band is-loading">
+        <span className="skeleton is-title" />
+        <span className="skeleton" />
+        <span className="skeleton is-short" />
+      </div>
     </div>
   );
 }
@@ -258,9 +290,11 @@ export class LoadError extends Component {
         <PageTitle title="Cette page n’a pas pu être chargée">
           <p>Vérifiez la connexion, puis réessayez. Si une nouvelle version vient d’être publiée, recharger la page suffit.</p>
         </PageTitle>
-        <button type="button" className="button" onClick={() => window.location.reload()}>
-          Recharger la page
-        </button>
+        <div className="section">
+          <button type="button" className="button is-main" onClick={() => window.location.reload()}>
+            Recharger la page
+          </button>
+        </div>
       </section>
     );
   }

@@ -6,10 +6,11 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 const FICHES = resolve(import.meta.dirname, "../content/candidatures");
+const THEMES = resolve(import.meta.dirname, "../content/themes.json");
 const INDEX_ID = "virtual:fiches";
 
 /** What the lists need from a fiche, so that they never load the fiche itself. */
-function summary(fiche) {
+function summary(fiche, grid) {
   const themes = Object.values(fiche.programme.themes);
   const { sources, ...body } = fiche;
   const words = (node, key) => {
@@ -18,11 +19,19 @@ function summary(fiche) {
     if (node && typeof node === "object") return Object.entries(node).reduce((n, [k, v]) => n + words(v, k), 0);
     return 0;
   };
+  // One string per theme, one character per key question, in the order of the grid: 1 when the candidate has answered it.
+  const grille = grid.map((t) =>
+    t.sous_themes
+      .flatMap((st) => st.questions)
+      .map((q) => (fiche.programme.themes[t.id].reponses[q.id].non_communique ? 0 : 1))
+      .join(""),
+  );
   return {
     id: fiche.id,
     maj: fiche.maj,
     parti: { nom: fiche.parti.nom, sigle: fiche.parti.sigle },
-    reponses: themes.flatMap((t) => Object.values(t.reponses)).filter((r) => !r.non_communique).length,
+    grille,
+    reponses: grille.join("").replaceAll("0", "").length,
     mesures: themes.reduce((n, t) => n + (t.mesures?.length ?? 0), 0),
     controverses: fiche.controverses.length,
     sources: Object.keys(sources).length,
@@ -38,8 +47,10 @@ function ficheIndex() {
     load(id) {
       if (id !== `\0${INDEX_ID}`) return null;
       const files = readdirSync(FICHES).filter((f) => f.endsWith(".json")).map((f) => join(FICHES, f));
-      files.forEach((f) => this.addWatchFile(f));
-      return `export default ${JSON.stringify(files.map((f) => summary(JSON.parse(readFileSync(f, "utf8")))))}`;
+      [...files, THEMES].forEach((f) => this.addWatchFile(f));
+      const read = (f) => JSON.parse(readFileSync(f, "utf8"));
+      const { themes } = read(THEMES);
+      return `export default ${JSON.stringify(files.map((f) => summary(read(f), themes)))}`;
     },
   };
 }

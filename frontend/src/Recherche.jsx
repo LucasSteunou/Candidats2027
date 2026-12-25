@@ -59,31 +59,43 @@ export default function Recherche({ q }) {
   const empty = terms(query).length === 0;
   return (
     <div className="page">
-      <PageTitle title="Rechercher dans les programmes" />
-      <div className="search-field" role="search">
-        <Search size={20} aria-hidden="true" />
-        <input
-          ref={input}
-          type="search"
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          placeholder="Un mot, un thème, un nom"
-          aria-label="Rechercher un mot, un thème ou un nom"
-          autoComplete="off"
-          enterKeyHint="search"
-        />
-      </div>
-      <p className="note" role="status">
-        {empty ? "La recherche porte sur les réponses et les mesures des candidats en lice." : hits.length ? plural(hits.length, "résultat") : `Aucun résultat pour « ${query.trim()} ».`}
-      </p>
-      {empty ? (
-        <div className="chips" role="group" aria-label="Exemples de recherche">
-          {EXAMPLES.map((e) => (
-            <button key={e} type="button" className="chip" onClick={() => setText(e)}>
-              {e}
-            </button>
-          ))}
+      <PageTitle title="Rechercher dans les programmes">
+        <div className="search-field" role="search">
+          <Search size={22} aria-hidden="true" />
+          <input
+            ref={input}
+            type="search"
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+            placeholder="Un mot, un thème, un nom"
+            aria-label="Rechercher un mot, un thème ou un nom"
+            autoComplete="off"
+            enterKeyHint="search"
+          />
         </div>
+        <p className="note" role="status">
+          {empty ? "Dans les réponses et les mesures des candidats en lice." : hits.length ? plural(hits.length, "résultat") : `Aucun résultat pour « ${query.trim()} ».`}
+        </p>
+        {empty ? (
+          <div className="chips" role="group" aria-label="Exemples de recherche">
+            {EXAMPLES.map((e) => (
+              <button key={e} type="button" className="chip" onClick={() => setText(e)}>
+                {e}
+              </button>
+            ))}
+          </div>
+        ) : null}
+      </PageTitle>
+      {empty ? (
+        <Section title="Par thème">
+          <ul className="theme-list">
+            {themes.map((t) => (
+              <li key={t.id}>
+                <Link to={`/comparer/${t.id}`}>{t.titre}</Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
       ) : (
         GROUPS.map(([group, title]) => <Results key={`${group}-${query}`} group={group} title={title} hits={hits.filter((h) => h.kind === group)} query={query} />)
       )}

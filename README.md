@@ -10,7 +10,7 @@ Mobile app (static PWA) presenting the 2027 French presidential candidacies on a
 - `frontend/`: Vite + React PWA. It imports `content/` directly at build time, so there is no API and no export step.
   - `vite.config.js` computes a light summary of every fiche for the lists (`virtual:fiches`), and writes the list of built files into the service worker, so the whole site works offline after one visit. The fiches themselves are loaded on demand.
   - `src/content.js` (data), `polls.js`, `positions.js`, `search.js`, `format.js` (logic, tested in `logic.test.js`), `router.jsx` (addresses after `#`), one file per screen, `ui.jsx` (shared components).
-  - Design tokens are in `src/tokens.css`. The only accent is violet: no party colour is used anywhere.
+  - Design tokens are in `src/tokens.css`. The colour of a page says which section is open, never who a candidate is. The rules are in [DESIGN.md](DESIGN.md).
 - `RETOURS.md`: log of error reports and what was done about them.
 
 ## Setup

@@ -1,3 +1,4 @@
+import { ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 import TrendChart from "./TrendChart.jsx";
@@ -25,7 +26,8 @@ function Averages() {
   const at = (score) => `${(scoreValue(score) / max) * 100}%`;
   const ticks = Array.from({ length: max / 10 + 1 }, (_, i) => i * 10);
   return (
-    <div className="sheet">
+    <div className="averages">
+      <p className="note">Carré : la moyenne. Barre : du score le plus bas au plus haut publié sur la période.</p>
       <div className="ranges-axis" aria-hidden="true">
         <span className="ranges-scale">
           {ticks.map((t) => (
@@ -40,7 +42,7 @@ function Averages() {
           <li key={c.id}>
             <Link to={`/c/${c.id}/popularite`}>{c.nom}</Link>
             <span className="range-value">
-              <span className="num">{fmtPct(latest.value)}</span>
+              <span className="poster">{fmtPct(latest.value)}</span>
               <span className="visually-hidden">
                 {" "}
                 en moyenne, de {fmtScore(latest.min)} à {fmtPct(latest.max)}, {plural(latest.n, "sondage")}
@@ -53,9 +55,8 @@ function Averages() {
           </li>
         ))}
       </ol>
-      <p className="sheet-note">
-        Point : la moyenne. Trait : du score le plus bas au plus haut publié sur la période. Marge d’erreur d’un sondage : environ 1
-        à 3 points.
+      <p className="note">
+        Marge d’erreur d’un sondage : environ 1 à 3 points.
         {UNTESTED.length ? ` Non testés sur la période : ${UNTESTED.map((c) => c.nom).join(", ")}.` : ""}
       </p>
     </div>
@@ -66,13 +67,17 @@ function Evolution() {
   const [id, setId] = useState(RANKED[0].c.id);
   return (
     <>
-      <div className="chips" role="group" aria-label="Candidat mis en avant">
-        {TESTED.map((c) => (
-          <button key={c.id} type="button" className="chip" aria-pressed={c.id === id} onClick={() => setId(c.id)}>
-            {lastName(c.nom)}
-          </button>
-        ))}
-      </div>
+      <label className="title-select">
+        <span className="visually-hidden">Candidat mis en avant</span>
+        <select className="poster" value={id} onChange={(e) => setId(e.target.value)}>
+          {TESTED.map((c) => (
+            <option key={c.id} value={c.id}>
+              {c.nom}
+            </option>
+          ))}
+        </select>
+        <ChevronDown size={22} aria-hidden="true" />
+      </label>
       <TrendChart id={id} context={TESTED.map((c) => c.id)} />
     </>
   );
@@ -180,7 +185,7 @@ export default function SondagesView() {
       </Section>
       <Section title="Évolution">
         <p className="note">
-          Ligne : moyenne sur {WINDOW_DAYS} jours. Point : un sondage, avec un trait de son score le plus bas au plus haut. En gris,
+          Ligne : moyenne sur {WINDOW_DAYS} jours. Carré : un sondage, avec un trait de son score le plus bas au plus haut. En clair,
           les autres candidats.
         </p>
         <Evolution />

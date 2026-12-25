@@ -7,7 +7,7 @@ import { fmtDate, fmtNumber, fmtPct, plural } from "./format.js";
 import { Journal } from "./Methodo.jsx";
 import { WINDOW_DAYS, candidatePolls } from "./polls.js";
 import { Link, href, useTopOnChange } from "./router.jsx";
-import { Fold, OrigineBadge, Prose, Refs, ReportLink, STATUT_CANDIDATURE, Section, SourceDetails, TabBar, Texte } from "./ui.jsx";
+import { Fold, Name, OrigineBadge, Prose, Refs, ReportLink, STATUT_CANDIDATURE, Section, SourceList, TabBar, Texte, useWide } from "./ui.jsx";
 
 export const TABS = [
   ["programme", "Programme"],
@@ -49,7 +49,7 @@ export function Answer({ question, reponse, registry }) {
       ) : question.type === "texte" ? (
         <Prose text={text} limit={200} sources={reponse.precision ? null : reponse.sources} registry={registry} />
       ) : (
-        <p className="answer-value">{text}</p>
+        <p className="answer-value poster">{text}</p>
       )}
       {reponse.precision ? (
         <Prose text={reponse.precision} limit={160} sources={reponse.sources} registry={registry} />
@@ -94,7 +94,10 @@ function SousTheme({ sousTheme, prog, registry }) {
           <dl className="answers">
             {spoken.map((q) => (
               <div key={q.id}>
-                <dt>{q.intitule}</dt>
+                <dt>
+                  <i className={prog.reponses[q.id].non_communique ? "cell" : "cell is-on"} aria-hidden="true" />
+                  {q.intitule}
+                </dt>
                 <dd>
                   <Answer question={q} reponse={prog.reponses[q.id]} registry={registry} />
                 </dd>
@@ -105,6 +108,7 @@ function SousTheme({ sousTheme, prog, registry }) {
         {silent.length ? (
           <p className="silent">
             {/* One date for all of them: the oldest check. */}
+            <i className="cell" aria-hidden="true" />
             <strong>Non communiqué à ce jour :</strong> {silent.map((q) => q.intitule).join(" ; ")}. Vérifié le{" "}
             {fmtDate(silent.map((q) => prog.reponses[q.id].non_communique).sort()[0])}.
           </p>
@@ -132,7 +136,8 @@ function Programme({ fiche, themeId }) {
           {themes.map((theme) => {
             const prog = { mesures: [], ...fiche.programme.themes[theme.id] };
             const questions = theme.sous_themes.flatMap((st) => st.questions);
-            const answered = questions.filter((q) => !prog.reponses[q.id].non_communique).length;
+            const cells = questions.map((q) => (prog.reponses[q.id].non_communique ? 0 : 1)).join("");
+            const answered = cells.replaceAll("0", "").length;
             return (
               <Fold
                 key={theme.id}
@@ -140,6 +145,7 @@ function Programme({ fiche, themeId }) {
                 level="h3"
                 open={theme.id === themeId}
                 title={theme.titre}
+                cells={cells}
                 note={`${answered}/${questions.length} réponses${prog.mesures.length ? `, ${plural(prog.mesures.length, "mesure")}` : ""}`}
               >
                 {prog.resume ? <Texte texte={prog.resume} registry={registry} /> : null}
@@ -163,7 +169,7 @@ function Popularite({ fiche }) {
           {fiche.popularite.chiffres_cles.map((c) => (
             <div key={c.libelle}>
               <dt>{c.libelle}</dt>
-              <dd>{c.valeur}</dd>
+              <dd className="poster">{c.valeur}</dd>
               <dd className="note">
                 {fmtDate(c.date)} <Refs ids={c.sources} registry={fiche.sources} />
               </dd>
@@ -173,7 +179,7 @@ function Popularite({ fiche }) {
       </Section>
       <Section title="Intentions de vote au 1er tour">
         <p className="note">
-          Ligne : moyenne sur {WINDOW_DAYS} jours. Point : un sondage, avec un trait de son score le plus bas au plus haut.{" "}
+          Ligne : moyenne sur {WINDOW_DAYS} jours. Carré : un sondage, avec un trait de son score le plus bas au plus haut.{" "}
           <Link to="/sondages">Tous les sondages</Link>
         </p>
         <TrendChart id={fiche.id} />
@@ -188,7 +194,7 @@ function Timeline({ title, events, registry }) {
       <ol className="timeline">
         {events.map((e) => (
           <li key={`${e.date}-${e.titre}`}>
-            <p className="timeline-date">{fmtDate(e.date)}</p>
+            <p className="timeline-date poster">{fmtDate(e.date)}</p>
             <div>
               <h3>{e.titre}</h3>
               <Prose text={e.texte} limit={200} sources={e.sources} registry={registry} />
@@ -238,7 +244,8 @@ function Controverses({ fiche }) {
           <p className="status">{STATUT_JUDICIAIRE[c.statut_judiciaire]}</p>
           <Prose text={c.faits} sources={c.sources} registry={fiche.sources} />
           <h3>Sa réponse</h3>
-          <Prose text={c.reponse} />
+          {/* Never cut: the person concerned is read in full. */}
+          <Prose text={c.reponse} limit={Infinity} />
           {c.citation ? <blockquote>{c.citation}</blockquote> : null}
         </Section>
       ))}
@@ -250,13 +257,7 @@ function Sources({ fiche }) {
   const sources = Object.values(fiche.sources);
   return (
     <Section title={plural(sources.length, "source")}>
-      <ul className="source-list">
-        {sources.map((s) => (
-          <li key={s.url}>
-            <SourceDetails source={s} />
-          </li>
-        ))}
-      </ul>
+      <SourceList sources={sources} />
     </Section>
   );
 }
@@ -267,65 +268,68 @@ export default function Fiche({ candidature: c, tab, themeId }) {
   const fiche = use(loadFiche(c.id));
   const Panel = PANELS[tab];
   const body = useRef(null);
+  const wide = useWide();
   useTopOnChange(body, tab);
   const { latest } = candidatePolls(c.id);
   const changes = journal.filter((e) => e.candidats?.includes(c.id)).slice(0, 3);
 
   return (
     <article className="page">
-      <header className="fiche-head">
+      <header className="band fiche-head">
         <Link to="/" className="back">
-          <ArrowLeft size={18} aria-hidden="true" /> Candidats
+          <ArrowLeft size={20} aria-hidden="true" /> Candidats
         </Link>
-        <h1>{fiche.nom}</h1>
+        <h1>
+          <Name nom={fiche.nom} />
+        </h1>
         <p className="fiche-party">
           {fiche.parti.nom}
           {fiche.parti.sigle ? ` (${fiche.parti.sigle})` : ""}
         </p>
-        {isActive(c) ? null : <p className="status">Candidature retirée : cette fiche est une archive.</p>}
-        <Texte texte={fiche.resume} registry={fiche.sources} />
-        <dl className="facts is-grid">
-          <div>
-            <dt>Questions renseignées</dt>
-            <dd className="num">
-              {c.resume.reponses}/{QUESTION_COUNT}
-            </dd>
+        <div className="fiche-cols">
+          <div className="fiche-intro">
+            {isActive(c) ? null : <p className="status">Candidature retirée : cette fiche est une archive.</p>}
+            {/* Short enough on a phone for every introduction to be cut at the same length. */}
+            <Texte texte={fiche.resume} registry={fiche.sources} limit={wide ? 400 : 150} />
           </div>
-          {latest ? (
-            <div>
-              <dt>Sondages, {WINDOW_DAYS} jours</dt>
-              <dd className="num">{fmtPct(latest.value)}</dd>
-            </div>
-          ) : null}
-          <div>
-            <dt>Statut</dt>
-            <dd>{STATUT_CANDIDATURE[c.statut]}</dd>
+          <div className="fiche-intro">
+            <dl className="facts">
+              <div>
+                <dt>questions renseignées</dt>
+                <dd className="poster">
+                  {c.resume.reponses}/{QUESTION_COUNT}
+                </dd>
+              </div>
+              {latest ? (
+                <div>
+                  <dt>sondages, sur {WINDOW_DAYS} jours</dt>
+                  <dd className="poster">{fmtPct(latest.value)}</dd>
+                </div>
+              ) : null}
+            </dl>
+            <p className="note">
+              {isActive(c) ? `${STATUT_CANDIDATURE[c.statut]}. ` : null}Fiche mise à jour le {fmtDate(fiche.maj)}.
+            </p>
+            {isActive(c) ? (
+              <Link to="/comparer" query={{ avec: c.id }} className="button is-main">
+                Comparer avec un autre candidat
+              </Link>
+            ) : null}
           </div>
-          <div>
-            <dt>Fiche mise à jour</dt>
-            <dd>{fmtDate(fiche.maj)}</dd>
-          </div>
-        </dl>
-        {isActive(c) ? (
-          <Link to="/comparer" query={{ avec: c.id }} className="compare-link">
-            Comparer avec un autre candidat
-          </Link>
-        ) : null}
+        </div>
       </header>
-      <div ref={body} className="fiche-body">
+      <div ref={body} className="with-tabs">
         <TabBar label="Rubriques de la fiche" items={TABS.map(([key, label]) => ({ href: href(`/c/${fiche.id}/${key}`), label, current: key === tab }))} />
-        <div className="fiche-panel">
+        <div className="with-tabs-panel">
           <Panel fiche={fiche} themeId={themeId} />
+          {changes.length ? (
+            <Section title="Ce qui a changé dans cette fiche">
+              <Journal entries={changes} />
+            </Section>
+          ) : null}
+          <ReportLink subject={`${fiche.nom}, ${TABS.find(([key]) => key === tab)[1]}`} />
         </div>
       </div>
-      <footer className="fiche-foot">
-        {changes.length ? (
-          <Section title="Ce qui a changé dans cette fiche">
-            <Journal entries={changes} />
-          </Section>
-        ) : null}
-        <ReportLink subject={`${fiche.nom}, ${TABS.find(([key]) => key === tab)[1]}`} />
-      </footer>
     </article>
   );
 }

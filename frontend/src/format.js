@@ -42,5 +42,6 @@ export function fmtDate(value, months = MONTHS) {
 export const fmtLongDate = (value) => fmtDate(value, LONG_MONTHS);
 export const fmtTimestamp = (ms) => fmtDate(new Date(ms).toISOString().slice(0, 10));
 
+export const firstName = (nom) => nom.slice(0, nom.indexOf(" "));
 export const lastName = (nom) => nom.slice(nom.indexOf(" ") + 1);
 export const plural = (n, one, many = `${one}s`) => `${fmtNumber(n)}${NBSP}${n > 1 ? many : one}`;

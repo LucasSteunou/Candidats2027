@@ -1,7 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Présidentielle 2027">
-  <rect width="512" height="512" fill="#0e171f"/>
-  <rect x="204" y="118" width="104" height="140" fill="#f9fbfd"/>
-  <path d="M226 152h60M226 180h60M226 208h36" stroke="#5c37b8" stroke-width="12"/>
-  <rect x="134" y="238" width="244" height="150" fill="#7d5bdc"/>
-  <rect x="184" y="238" width="144" height="18" fill="#0e171f"/>
+  <rect width="512" height="512" fill="#98e6d6"/>
+  <path fill="#091714" transform="translate(86 136) scale(10)" d="M0 0h4v4H0zM5 0h4v4H5zM10 0h4v4h-4zM10 5h4v4h-4zM0 10h4v4H0zM5 10h4v4H5zM10 10h4v4h-4zM0 15h4v4H0zM0 20h4v4H0zM5 20h4v4H5zM10 20h4v4h-4zM20 0h4v4h-4zM25 0h4v4h-4zM30 0h4v4h-4zM30 5h4v4h-4zM30 10h4v4h-4zM30 15h4v4h-4zM30 20h4v4h-4z"/>
 </svg>
