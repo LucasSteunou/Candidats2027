@@ -1,5 +1,5 @@
 {
-  "note": "Affirmations du quiz, chacune rattachée par son id à une question clé de themes.json. « positions » dit ce que chaque réponse de la grille signifie pour l'affirmation. « cas » traite les réponses « Autre », les textes libres et les réponses « non communiqué » assorties d'une précision : « extrait » reprend mot pour mot le passage de la fiche qui justifie la position ; une position null veut dire que ce passage ne permet pas de trancher.",
+  "note": "Affirmations du quiz, chacune rattachée par son id à une question clé de themes.json. « positions » dit ce que chaque réponse de la grille signifie pour l'affirmation. « cas » traite les réponses « Autre », les textes libres, les réponses « non communiqué » assorties d'une précision et celles que leur précision nuance : « extrait » reprend mot pour mot le passage de la fiche qui justifie la position ; une position null veut dire que ce passage ne permet pas de trancher.",
   "questions": [
     {
       "id": "age-legal",
@@ -7,7 +7,7 @@
       "positions": {
         "60": "pour",
         "62": "pour",
-        "62.75": "contre",
+        "62.75": "plutot-contre",
         "63": "contre",
         "64": "contre",
         "65": "contre"
@@ -33,7 +33,7 @@
         "philippe": { "position": "pour", "extrait": "complétée par une capitalisation collective" },
         "polony": { "position": null, "extrait": "CSG à assiette élargie" },
         "retailleau": { "position": "pour", "extrait": "part de capitalisation pour les jeunes" },
-        "riner": { "position": "plutot-pour", "extrait": "n'exclut pas « une part de capitalisation »" },
+        "riner": { "position": null, "extrait": "n'exclut pas « une part de capitalisation »" },
         "roussel": { "position": null, "extrait": "contribution des revenus financiers des entreprises" },
         "zemmour": { "position": "pour", "extrait": "Introduire une part de capitalisation" }
       }
@@ -59,7 +59,8 @@
         "Hausse": "contre"
       },
       "cas": {
-        "villepin": { "position": "plutot-pour", "extrait": "Exonération jusqu'à 1 M€" }
+        "villepin": { "position": "plutot-pour", "extrait": "Exonération jusqu'à 1 M€" },
+        "roussel": { "position": "plutot-pour", "extrait": "suppression des niches fiscales" }
       }
     },
     {
@@ -74,6 +75,7 @@
         "Autre impôt sur le patrimoine": "pour"
       },
       "cas": {
+        "asselineau": { "position": "plutot-pour", "extrait": "quelques dizaines de très grandes fortunes" },
         "attal": { "position": "plutot-contre", "extrait": "S'opposait à la taxe Zucman en 2025" },
         "dupont-aignan": { "position": null, "extrait": "pas de position sur le reste de l'impôt" },
         "glucksmann": { "position": "pour", "extrait": "5 % des patrimoines supérieurs à 100 millions d'euros" },
@@ -91,8 +93,10 @@
         "Opposition": "pour"
       },
       "cas": {
-        "attal": { "position": "plutot-contre", "extrait": "clauses miroirs dans tous les accords commerciaux" },
-        "le-pen": { "position": "plutot-pour", "extrait": "Revoir les accords de libre-échange" }
+        "attal": { "position": "plutot-pour", "extrait": "Refuser le traité Mercosur" },
+        "glucksmann": { "position": "plutot-pour", "extrait": "s'opposer aux traités comme le Mercosur" },
+        "le-pen": { "position": "plutot-pour", "extrait": "Revoir les accords de libre-échange" },
+        "retailleau": { "position": "plutot-pour", "extrait": "menace de censurer le gouvernement si la France vote pour l'accord UE-Mercosur" }
       }
     },
     {
@@ -106,7 +110,7 @@
       },
       "cas": {
         "glucksmann": { "position": "plutot-pour", "extrait": "point encore en discussion avec Yannick Jadot" },
-        "polony": { "position": "pour", "extrait": "Je relancerai notre programme nucléaire" }
+        "polony": { "position": "plutot-pour", "extrait": "Je relancerai notre programme nucléaire" }
       }
     },
     {
@@ -148,7 +152,7 @@
         "Suppression": "contre"
       },
       "cas": {
-        "glucksmann": { "position": "plutot-pour", "extrait": "dans les zones en grande tension" },
+        "glucksmann": { "position": "plutot-contre", "extrait": "dans les zones en grande tension" },
         "philippe": { "position": "plutot-contre", "extrait": "Confier aux maires" }
       }
     },
@@ -185,7 +189,7 @@
         "lisnard": { "position": "pour", "extrait": "Majorité pénale abaissée à 16 ans" },
         "melenchon": { "position": "contre", "extrait": "Revenir sur les mesures qui alignent la justice des mineurs sur celle des adultes" },
         "philippe": { "position": "plutot-pour", "extrait": "pour les faits liés au trafic de drogue" },
-        "retailleau": { "position": "pour", "extrait": "Abaisser à 15 ans la majorité pénale" },
+        "retailleau": { "position": "plutot-pour", "extrait": "pour les crimes et délits les plus graves" },
         "zemmour": { "position": "pour", "extrait": "Fin de l'excuse de minorité" }
       }
     },
@@ -198,6 +202,7 @@
         "Baisse": "pour"
       },
       "cas": {
+        "arthaud": { "position": "contre", "extrait": "liberté de circulation et d'installation pour chaque être humain" },
         "melenchon": { "position": "contre", "extrait": "Faciliter l'accès aux visas" }
       }
     },
@@ -314,7 +319,7 @@
       "positions": {},
       "cas": {
         "attal": { "position": "pour", "extrait": "Un mois de service civique obligatoire" },
-        "villepin": { "position": "contre", "extrait": "la mobilisation de volontaires" },
+        "villepin": { "position": "plutot-contre", "extrait": "la mobilisation de volontaires" },
         "dupont-aignan": { "position": "pour", "extrait": "Service national civique obligatoire" },
         "glucksmann": { "position": "pour", "extrait": "Service civique obligatoire de dix mois" },
         "melenchon": { "position": "pour", "extrait": "obligatoire de neuf mois" },

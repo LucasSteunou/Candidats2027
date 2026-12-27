@@ -152,7 +152,8 @@ const compareWith = (c, fiche, { answers, doubled }) => ({
   c,
   ...compare(quiz, answers, Object.fromEntries(quiz.map((q) => [q.id, positionOf(q, fiche.programme.themes[q.theme.id].reponses[q.id], c.id)])), doubled),
 });
-const tally = (result) => `${plural(result.agreed, "accord")} sur ${plural(result.compared, "sujet comparé", "sujets comparés")}`;
+const tally = (result) =>
+  result.compared ? `${plural(result.agreed, "accord")} sur ${plural(result.compared, "sujet comparé", "sujets comparés")}` : "Aucun sujet comparable";
 
 const MARK = { agree: "is-on", differ: "is-off" };
 
