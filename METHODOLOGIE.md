@@ -30,7 +30,7 @@ Le comparateur regroupe les candidats par réponse : les positions suivent l'ord
 - **Les chiffrages sont attribués.** Le coût annoncé par le candidat est affiché à côté des estimations d'organismes extérieurs (Institut Montaigne, IPP, OFCE, iFRAP, Terra Nova, Fondapol…), chacune avec son auteur. On cherche des organismes d'orientations différentes.
 - **Le vocabulaire est descriptif.** Les adjectifs qui jugent (« irréaliste », « courageux », « dangereux »…) n'apparaissent que dans des citations entre guillemets, attribuées à leur auteur.
 - **Le positionnement politique est attribué.** On donne la façon dont le parti se définit lui-même et la nuance attribuée par le ministère de l'Intérieur. L'application ne choisit pas d'étiquette.
-- **L'ordre est alphabétique** (nom de famille) partout, y compris à l'intérieur de chaque position du comparateur.
+- **L'ordre est alphabétique** (nom de famille), y compris à l'intérieur de chaque position du comparateur. Il y a deux exceptions : la moyenne des sondages et le résultat du quiz, classés par pourcentage.
 
 ## Controverses
 
@@ -48,8 +48,21 @@ La présomption d'innocence est rappelée tant qu'il n'y a pas de condamnation d
 - Tous les scénarios testés sont affichés, sans en privilégier un.
 - La moyenne est calculée de la même façon pour tous : sur 30 jours glissants, chaque sondage compte une fois, avec pour valeur la moyenne des hypothèses où le candidat est testé. Un sondage qui teste six hypothèses ne pèse donc pas six fois plus qu'un autre.
 - Quand un institut publie un score « moins de 1 % », l'application l'affiche tel quel (« <1 ») ; il compte pour 0,5 point dans les moyennes.
-- Sur la page Sondages, le classement suit la moyenne ; partout ailleurs, l'ordre reste alphabétique.
+- Sur la page Sondages, le classement suit la moyenne.
 - Un sondage mesure un rapport de force à un moment donné. Ce n'est pas une prévision. La marge d'erreur va d'environ 1 à 3 points selon la taille de l'échantillon et le score.
+
+## Quiz
+
+Le quiz compare vos réponses aux positions des fiches, sur 24 affirmations (`content/quiz.json`). Il mesure une proximité sur ces sujets. Il ne tient pas compte du bilan, de la personnalité ou des chances d'un candidat.
+
+- **Les affirmations viennent de la grille.** Chacune correspond à une question clé à laquelle au moins six candidats ont répondu. Les huit thèmes sont représentés. Certaines affirmations sont plutôt défendues à gauche, d'autres à droite, d'autres des deux côtés.
+- **La position d'un candidat est celle de sa fiche.** La réponse « Plus strictes » sur le RSA compte par exemple comme « contre » l'affirmation « Élargir l'accès au RSA ». Une réponse libre, ou plus nuancée que les options de la grille, est classée à la main, et le passage retenu est affiché dans le détail du résultat. « Plutôt pour » et « plutôt contre » désignent une position partielle ou sous conditions.
+- **Un silence n'est pas interprété.** Si un candidat n'a pas pris position, ou si sa réponse ne permet pas de trancher, le sujet ne compte pas pour lui. « Sans avis » retire le sujet pour tous les candidats.
+- **La proximité vient de la part d'accord sur les sujets comparés.** Du même côté, l'accord est complet ; du côté opposé, il est nul. Quand la position du candidat est nuancée et la vôtre tranchée, il vaut deux tiers ou un tiers. Vos réponses « plutôt » pèsent moitié moins que « pour » et « contre ». Vous pouvez faire compter un thème double.
+- **Un candidat peu comparé n'est pas avantagé.** Sur peu de sujets, un accord très fort arrive plus souvent par hasard. Le calcul ajoute donc à chaque candidat quatre sujets comptés à moitié d'accord. Un accord complet donne ainsi 92 % sur 20 sujets, et 83 % sur 8 sujets.
+- **Il faut assez de sujets communs.** Un candidat est classé s'il s'est exprimé sur au moins un tiers des sujets où vous avez un avis, et sur cinq au minimum. Les autres sont affichés à part, sans pourcentage. Il faut donner au moins huit avis pour obtenir un résultat.
+- **Un petit écart ne départage pas.** Les candidats à moins de 3 points du premier sont affichés avec lui, par ordre alphabétique.
+- **Vos réponses restent dans votre navigateur.** Elles ne sont ni envoyées ni comptées, et vous pouvez les effacer.
 
 ## Sources privilégiées
 
@@ -69,7 +82,8 @@ Un programme de tests vérifie le contenu avant chaque publication. La publicati
 - un mot du lexique jugeant apparaît hors d'une citation ;
 - une controverse a moins de deux sources d'éditeurs différents, pas de statut judiciaire ou pas de réponse ;
 - une date est incohérente, ou une candidature retenue n'a été testée dans aucun sondage depuis 60 jours ;
-- un sondage est saisi deux fois, ou le total d'une hypothèse s'écarte de 100 de plus de 3 points.
+- un sondage est saisi deux fois, ou le total d'une hypothèse s'écarte de 100 de plus de 3 points ;
+- une réponse utilisée par le quiz a changé dans la fiche sans que sa position ait été relue.
 
 Un second programme, lancé à chaque mise à jour d'une fiche, télécharge les sources citées et vérifie que chaque passage entre guillemets y figure mot pour mot. Les pages qui refusent les robots sont relues à la main.
 
@@ -83,7 +97,7 @@ Le contenu est mis à jour chaque semaine : nouveaux sondages, annonces de progr
 
 - **Rédaction assistée par IA.** Les fiches sont rédigées avec l'aide d'une IA (Claude, d'Anthropic) à partir des sources citées, puis relues par un humain. Des erreurs restent possibles : les sources font foi, et tout signalement est bienvenu.
 - **Programmes incomplets.** Avant 2027, la plupart des candidats n'ont pas publié de programme complet.
-- **Choix éditoriaux.** Le choix des thèmes et des questions clés est un choix éditorial. Il est public (`content/themes.json`) et identique pour tous.
+- **Choix éditoriaux.** Le choix des thèmes, des questions clés et des affirmations du quiz est un choix éditorial. Il est public (`content/themes.json`, `content/quiz.json`) et identique pour tous.
 
 ## Signaler une erreur
 

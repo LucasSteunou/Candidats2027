@@ -1,10 +1,11 @@
-import { BookOpen, ChartLine, Scale, Search, Users } from "lucide-react";
+import { BookOpen, ChartLine, ListChecks, Scale, Search, Users } from "lucide-react";
 import { Suspense, useEffect, useLayoutEffect, useRef } from "react";
 
 import Candidats from "./Candidats.jsx";
 import Comparer from "./Comparer.jsx";
 import Fiche, { TABS } from "./Fiche.jsx";
 import Methodo from "./Methodo.jsx";
+import Quiz, { isQuizStep } from "./Quiz.jsx";
 import Recherche from "./Recherche.jsx";
 import SondagesView from "./Sondages.jsx";
 import { candidature, themes } from "./content.js";
@@ -16,6 +17,7 @@ const APP = "Présidentielle 2027";
 const NAV = [
   ["/", "Candidats", Users],
   ["/comparer", "Comparer", Scale],
+  ["/quiz", "Quiz", ListChecks],
   ["/sondages", "Sondages", ChartLine],
   ["/recherche", "Recherche", Search],
   ["/methodo", "Méthode", BookOpen],
@@ -60,6 +62,10 @@ function resolve({ path, query }) {
   if (root === "comparer") {
     const theme = themes.find((t) => t.id === arg) ?? themes[0];
     return { title: `Comparer : ${theme.titre} | ${APP}`, page: <Comparer theme={theme} questionId={sub} avec={query.get("avec")} /> };
+  }
+  if (root === "quiz" && isQuizStep(arg)) {
+    const c = candidature(arg);
+    return { title: `Quiz${c ? ` : ${c.nom}` : arg === "resultat" ? " : résultat" : ""} | ${APP}`, page: <Quiz step={arg} from={query.get("depuis")} /> };
   }
   if (root === "sondages") return { title: `Sondages du 1er tour | ${APP}`, page: <SondagesView /> };
   if (root === "recherche") return { title: `Recherche | ${APP}`, page: <Recherche q={query.get("q") ?? ""} /> };

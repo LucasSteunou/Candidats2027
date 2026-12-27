@@ -1,9 +1,10 @@
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
-import { beforeAll, beforeEach, expect, test } from "vitest";
+import { beforeAll, beforeEach, expect, test, vi } from "vitest";
 
 import App from "./App.jsx";
-import { activeCandidatures, journal, loadActiveFiches, sondages, themes } from "./content.js";
+import { activeCandidatures, journal, loadActiveFiches, quiz, sondages, themes } from "./content.js";
+import { compare, leaders, positionOf } from "./quiz.js";
 
 /** Opens an address the way a visitor does, and waits for the fiche to be there. */
 async function open(hash) {
@@ -16,7 +17,15 @@ async function open(hash) {
   return view;
 }
 
+const stored = new Map();
+
 beforeAll(async () => {
+  // Recent versions of Node hide the storage of jsdom behind their own, which is off by default.
+  vi.stubGlobal("localStorage", {
+    getItem: (key) => stored.get(key) ?? null,
+    setItem: (key, value) => stored.set(key, value),
+    removeItem: (key) => stored.delete(key),
+  });
   // Not implemented by jsdom.
   window.scrollTo = () => {};
   Element.prototype.scrollIntoView = () => {};
@@ -29,6 +38,7 @@ beforeAll(async () => {
   await loadActiveFiches();
 });
 beforeEach(() => {
+  stored.clear();
   window.location.hash = "/";
 });
 
@@ -102,6 +112,49 @@ test("the selection lives in the address and puts up to three candidates side by
   fireEvent.click(screen.getByRole("checkbox", { name: "Édouard Philippe" }));
   await waitFor(() => expect(window.location.hash).toBe("#/comparer/economie?avec=le-pen,melenchon,philippe"));
   expect(screen.getByRole("link", { name: "Écologie" })).toHaveAttribute("href", "#/comparer/ecologie?avec=le-pen,melenchon,philippe");
+});
+
+test("a tap answers the quiz and opens the next statement, the answers survive a reload and can be erased", async () => {
+  await open("/quiz");
+  fireEvent.click(screen.getByRole("link", { name: "Commencer" }));
+  expect(await screen.findByRole("heading", { level: 1, name: quiz[0].enonce })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: "Plutôt pour" }));
+  expect(await screen.findByRole("heading", { level: 1, name: quiz[1].enonce })).toBeInTheDocument();
+  await open("/quiz/1");
+  expect(screen.getByRole("button", { name: "Plutôt pour" })).toHaveAttribute("aria-pressed", "true");
+  await open("/quiz/resultat");
+  expect(screen.getByRole("heading", { name: "Pas encore de résultat" })).toBeInTheDocument();
+  await open("/quiz");
+  expect(screen.getByRole("link", { name: "Reprendre à la question 2" })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: "Effacer mes réponses" }));
+  expect(localStorage.getItem("quiz")).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: "Annuler" }));
+  expect(screen.getByRole("link", { name: "Reprendre à la question 2" })).toBeInTheDocument();
+});
+
+test("whoever answers like a candidate finds that candidate first, whatever the order of the fiches", async () => {
+  const fiches = await loadActiveFiches();
+  const positions = (c) =>
+    Object.fromEntries(quiz.map((q) => [q.id, positionOf(q, fiches.get(c.id).programme.themes[q.theme.id].reponses[q.id], c.id)]));
+  const everyone = activeCandidatures.map((c) => ({ c, positions: positions(c) }));
+  for (const { c, positions: mine } of everyone) {
+    const results = everyone.map((other) => ({ id: other.c.id, ...compare(quiz, mine, other.positions) }));
+    const own = results.find((r) => r.id === c.id);
+    if (own.ranked) expect(leaders(results).map((r) => r.id)).toContain(c.id);
+  }
+});
+
+test("the result names the closest candidate and opens the sourced answers behind the score", async () => {
+  const fiches = await loadActiveFiches();
+  const melenchon = (q) => positionOf(q, fiches.get("melenchon").programme.themes[q.theme.id].reponses[q.id], "melenchon") ?? "sans-avis";
+  localStorage.setItem("quiz", JSON.stringify({ answers: Object.fromEntries(quiz.map((q) => [q.id, melenchon(q)])), doubled: ["inconnu"] }));
+  await open("/quiz/resultat");
+  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Au plus près de vos réponses Jean-Luc Mélenchon");
+  expect(screen.getByText(/Ce n’est pas une consigne de vote/)).toBeInTheDocument();
+  expect(document.querySelectorAll(".quiz-results li")).toHaveLength(activeCandidatures.length);
+  await open("/quiz/melenchon");
+  expect(screen.queryByRole("heading", { name: "Pas d’accord avec vous" })).not.toBeInTheDocument();
+  expect(document.querySelectorAll(".fold .refs").length).toBeGreaterThan(10);
 });
 
 test("the poll page ranks averages and keeps a table of every poll", async () => {

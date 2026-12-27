@@ -10,6 +10,7 @@ from tools.content import (
     check_journal,
     check_lexique,
     check_perimetre,
+    check_quiz,
     check_references,
     check_sondages,
     fiche_paths,
@@ -61,6 +62,24 @@ def test_journal_is_ordered_and_names_known_candidates() -> None:
     assert check_journal(journal, known) == []
     assert check_journal({"entrees": journal["entrees"][::-1]}, known) != []
     assert check_journal(journal, known - {"villepin"}) != []
+
+
+def active_fiches() -> dict[str, dict]:
+    active = {c["id"] for c in PERIMETRE_DOC["candidatures"] if c["statut"] != "retire"}
+    return {path.stem: load_json(path) for path in fiche_paths() if path.stem in active}
+
+
+def test_quiz_positions_match_the_fiches() -> None:
+    assert check_quiz(load_json(CONTENT_DIR / "quiz.json"), THEMES, active_fiches()) == []
+
+
+def test_quiz_rejects_a_fiche_that_changed_since_its_position_was_read() -> None:
+    quiz, fiches = load_json(CONTENT_DIR / "quiz.json"), active_fiches()
+    fiches["attal"]["programme"]["themes"]["economie"]["reponses"]["age-legal"]["precision"] = "Nouvelle annonce."
+    fiches["le-pen"]["programme"]["themes"]["economie"]["reponses"]["age-legal"]["valeur"] = 61
+    errors = check_quiz(quiz, THEMES, fiches)
+    assert any("attal : la fiche a changé" in e for e in errors)
+    assert any("le-pen : réponse « 61 » sans position" in e for e in errors)
 
 
 def test_sondages_are_consistent() -> None:

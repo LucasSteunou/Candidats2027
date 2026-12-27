@@ -43,7 +43,7 @@
   z-index: var(--z-bar);
   inset: auto 0 0;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   padding-bottom: env(safe-area-inset-bottom);
   background: var(--bar-ink);
 }
@@ -88,6 +88,9 @@
 }
 .nav a:nth-child(5) {
   grid-column: 5;
+}
+.nav a:nth-child(6) {
+  grid-column: 6;
 }
 .nav a[aria-current] {
   color: var(--tile-ink);
@@ -142,7 +145,8 @@
   gap: var(--s4);
   padding-block: var(--s6);
 }
-.section + .section {
+.section + .section,
+.section + .split {
   border-top: var(--rule) solid var(--ink);
 }
 .section-head {
@@ -175,8 +179,14 @@
 .cell.is-on {
   background: var(--ink);
 }
+/* The quiz only: the candidate has answered, on the other side. */
+.cell.is-off,
+.cells .is-off {
+  background: none;
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
 /* On its own, an empty cell needs an edge to be seen. */
-.cell:not(.is-on),
+.cell:not(.is-on, .is-off),
 .fold .cells i:not(.is-on),
 .positions .is-empty .cells i {
   box-shadow: inset 0 0 0 1px var(--hair);
@@ -984,6 +994,192 @@ blockquote {
   font-size: 1.125rem;
 }
 
+/* Quiz */
+
+.section > .key {
+  padding-block: 0;
+}
+/* On a phone a statement fills the screen, so that the answers stay under the thumb whatever its length. */
+.quiz-statement {
+  grid-template-rows: 1fr auto;
+  min-height: calc(100dvh - 110px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); /* the two bars */
+}
+.quiz-statement > .band {
+  align-content: start;
+}
+.quiz-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 500;
+}
+.quiz-top a {
+  padding-block: 10px;
+}
+.quiz-progress {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 8px;
+}
+.quiz-progress,
+.quiz-results {
+  --cell: min(12px, calc((100vw - 2 * var(--gutter) - 104px) / 24));
+  --cell-gap: 3px;
+}
+.quiz-progress .is-at {
+  background: none;
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.quiz-statement h1 {
+  font-size: min(12.5vw, 6dvh, 3.25rem);
+}
+.quiz-help {
+  max-width: 34rem;
+  line-height: 1.4;
+}
+/* The answer has been taken: the next statement comes in. */
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-statement h1,
+  .quiz-help {
+    animation: next-statement var(--fast) var(--ease-out);
+  }
+}
+@keyframes next-statement {
+  from {
+    opacity: 0;
+  }
+}
+.page > .ballot {
+  grid-column: full;
+}
+.ballot {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--rule);
+}
+.ballot > * {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s2);
+  min-height: 72px;
+  padding: var(--s2);
+  border: 0;
+  outline: var(--rule) solid var(--ink);
+  background: var(--sheet);
+  color: var(--ink);
+  font-size: 1.625rem;
+  font-stretch: 62%;
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+}
+.ballot > .is-contre {
+  grid-area: 1 / 2;
+}
+.ballot > .is-previous,
+.ballot > .is-sans-avis {
+  min-height: 52px;
+  font-size: var(--t-sm);
+  font-stretch: 100%;
+  font-weight: 600;
+}
+.ballot > :active {
+  background: var(--paper);
+}
+.ballot > [aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--sheet);
+}
+.ballot > :focus-visible {
+  box-shadow: inset 0 0 0 5px var(--sheet), inset 0 0 0 7px var(--ink);
+}
+.quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+.quiz-notes {
+  display: grid;
+  gap: var(--s4);
+  max-width: var(--measure);
+}
+.quiz-first-label,
+.quiz-first:not(.is-shared) :is(.first-name, .last-name) {
+  display: block;
+}
+.quiz-first-label {
+  font-size: 1.5rem;
+  word-spacing: normal;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+/* One height for one name or several, and for the sentence below: a theme that counts double must not move the page. */
+.quiz-first-names {
+  --height: calc(2rem + var(--t-name));
+  display: grid;
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  grid-auto-flow: column;
+  justify-content: start;
+  align-items: center;
+  column-gap: var(--s5);
+  height: var(--height);
+  margin-top: var(--s4);
+}
+.quiz-first-name {
+  font-size: var(--t-name);
+}
+.quiz-first .lead {
+  min-height: 3lh;
+}
+.quiz-first:not(.is-shared) .first-name {
+  font-size: 1.75rem;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+.is-shared .quiz-first-name {
+  font-size: calc(var(--height) / var(--rows) * 0.8);
+  word-spacing: 0.1em;
+  white-space: nowrap;
+}
+.quiz-results li {
+  border-top: 1px solid var(--hair);
+}
+.quiz-results a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: var(--s2) var(--s4);
+  padding-block: var(--s3);
+  text-decoration: none;
+}
+.quiz-results .poster {
+  color: var(--ink);
+  font-size: 1.375rem;
+}
+.quiz-results .cells,
+.quiz-results .note {
+  grid-column: 1 / -1;
+}
+.chip[aria-pressed] {
+  box-shadow: inset 0 0 0 1px var(--muted);
+}
+.chip[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--sheet);
+}
+.quiz-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--s5);
+}
+.quiz-links a {
+  padding-block: 10px;
+}
+
 /* Polls */
 
 .averages {
@@ -1327,7 +1523,9 @@ tbody th {
   .tabs nav a:not([aria-current]):hover {
     background: var(--tint);
   }
-  .picker label:not(:has(:checked)):hover {
+  .picker label:not(:has(:checked)):hover,
+  .ballot > :not([aria-pressed="true"]):hover,
+  .quiz-results a:hover {
     background: var(--tint);
   }
   .button:not(.is-main):hover {
@@ -1348,6 +1546,13 @@ tbody th {
   .fold > summary:hover .fold-title {
     text-decoration: underline 1px;
     text-underline-offset: 0.2em;
+  }
+}
+
+@media (max-width: 24rem) {
+  /* Six names side by side: narrower letters rather than smaller ones. */
+  .nav a {
+    font-stretch: 85%;
   }
 }
 
@@ -1448,7 +1653,7 @@ tbody th {
   }
   .nav {
     position: static;
-    grid-template-columns: repeat(5, 7.5rem);
+    grid-template-columns: repeat(6, 6.5rem);
     padding: 0;
   }
   .nav a {
@@ -1466,6 +1671,9 @@ tbody th {
   }
   .lead {
     font-size: var(--t-lg);
+  }
+  .quiz-first .lead {
+    min-height: 2lh;
   }
   .section {
     gap: var(--s5);
@@ -1548,6 +1756,35 @@ tbody th {
   .theme-title {
     padding-top: var(--s6);
     font-size: 3.5rem;
+  }
+  .quiz-statement {
+    min-height: 0;
+  }
+  .page.quiz-statement > .band {
+    min-height: 27rem;
+    padding-top: var(--s4);
+  }
+  .quiz-statement h1 {
+    max-width: 24ch;
+    font-size: 4.5rem;
+  }
+  .quiz-help {
+    font-size: var(--t-md);
+  }
+  .page > .ballot {
+    grid-column: text;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: var(--s5);
+    padding-block: var(--rule);
+  }
+  .ballot > .is-contre {
+    grid-area: auto;
+  }
+  .ballot > .is-previous {
+    grid-column: 1;
+  }
+  .ballot > .is-sans-avis {
+    grid-column: 2 / -1;
   }
   .fold > summary {
     grid-template-columns: minmax(0, 1fr) auto 20px;

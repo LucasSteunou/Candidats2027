@@ -2,6 +2,7 @@ import ficheIndex from "virtual:fiches";
 
 import journalData from "../../content/journal.json";
 import perimetreData from "../../content/perimetre.json";
+import quizData from "../../content/quiz.json";
 import sondagesData from "../../content/sondages.json";
 import themesData from "../../content/themes.json";
 import { typo } from "./format.js";
@@ -25,6 +26,15 @@ export const themes = polish(themesData.themes);
 export const reperesSources = polish(themesData.sources);
 export const journal = polish(journalData.entrees);
 export const QUESTION_COUNT = themes.flatMap((t) => t.sous_themes.flatMap((st) => st.questions)).length;
+
+const grid = new Map(themes.flatMap((theme) => theme.sous_themes.flatMap((st) => st.questions.map((question) => [question.id, { theme, question }]))));
+export const quizSources = polish(quizData.sources);
+/** The statements of the quiz, each with the key question it is about; the options are keyed as they are displayed. */
+export const quiz = quizData.questions.map((q) => ({
+  ...polish(q),
+  ...grid.get(q.id),
+  positions: Object.fromEntries(Object.entries(q.positions).map(([option, position]) => [typo(option), position])),
+}));
 
 const summaries = new Map(polish(ficheIndex).map((s) => [s.id, s]));
 

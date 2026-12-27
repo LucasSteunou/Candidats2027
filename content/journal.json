@@ -1,5 +1,6 @@
 {
   "entrees": [
+    { "date": "2026-12-27", "type": "application", "texte": "Ajout d'un quiz : 24 affirmations pour comparer vos réponses aux positions publiques des candidats." },
     { "date": "2026-12-22", "type": "application", "texte": "Nouvelle présentation du site : comparateur par position, recherche, repères chiffrés officiels, tableau d'équilibre entre les fiches et journal des mises à jour." },
     { "date": "2026-12-22", "type": "sondages", "texte": "Ajout du sondage Toluna Harris Interactive (15-17 décembre)." },
     { "date": "2026-12-22", "type": "fiche", "texte": "Teddy Riner : ajout des dix engagements prioritaires de son site de campagne et de sa lettre du 15 décembre.", "candidats": ["riner"] },

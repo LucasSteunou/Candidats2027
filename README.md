@@ -4,12 +4,12 @@ Mobile app (static PWA) presenting the 2027 French presidential candidacies on a
 
 ## Layout
 
-- `content/`: the data, as JSON. `perimetre.json` (who has a fiche and why), `themes.json` (the shared grid of themes and key questions), `sondages.json` (polls), `journal.json` (the change log shown in the app), `candidatures/<id>.json` (one fiche per candidate).
+- `content/`: the data, as JSON. `perimetre.json` (who has a fiche and why), `themes.json` (the shared grid of themes and key questions), `sondages.json` (polls), `quiz.json` (statements of the quiz, and what each answer of the grid means for them), `journal.json` (the change log shown in the app), `candidatures/<id>.json` (one fiche per candidate).
 - `tools/content.py`: pydantic models and the charter checks. `tools/check_links.py` checks that cited URLs still answer. `tools/check_quotes.py` checks that every « quote » of a fiche appears word for word in one of its cited sources.
 - `tests/`: runs the charter checks on the real content, plus one failing case per rule.
 - `frontend/`: Vite + React PWA. It imports `content/` directly at build time, so there is no API and no export step.
   - `vite.config.js` computes a light summary of every fiche for the lists (`virtual:fiches`), and writes the list of built files into the service worker, so the whole site works offline after one visit. The fiches themselves are loaded on demand.
-  - `src/content.js` (data), `polls.js`, `positions.js`, `search.js`, `format.js` (logic, tested in `logic.test.js`), `router.jsx` (addresses after `#`), one file per screen, `ui.jsx` (shared components).
+  - `src/content.js` (data), `polls.js`, `positions.js`, `quiz.js`, `search.js`, `format.js` (logic, tested in `logic.test.js`), `router.jsx` (addresses after `#`), one file per screen, `ui.jsx` (shared components).
   - Design tokens are in `src/tokens.css`. The colour of a page says which section is open, never who a candidate is. The rules are in [DESIGN.md](DESIGN.md).
 - `RETOURS.md`: log of error reports and what was done about them.
 
@@ -37,8 +37,9 @@ Every push and pull request runs both test suites and the build. Pushing to `mai
 1. Write `content/candidatures/<id>.json`. The `id` must exist in `perimetre.json`.
 2. Run `pytest` until it passes. It rejects unsourced claims, missing questions, evaluative wording outside quotes, and controversies with fewer than two independent sources.
 3. Run `check_quotes` on it and fix every quote reported as « introuvable ».
-4. Add a line at the top of `content/journal.json`.
-5. Review the fiche in the app (`npm run dev`).
+4. If `pytest` says that a position of the quiz has to be read again, update `content/quiz.json`: `position` and the `extrait` of the fiche that justifies it, or `null` when the text does not settle it.
+5. Add a line at the top of `content/journal.json`.
+6. Review the fiche in the app (`npm run dev`).
 
 ## Weekly updates
 

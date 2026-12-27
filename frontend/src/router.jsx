@@ -18,7 +18,7 @@ let followedLink = false; // a link opens its page at the top, the back button w
 export function useRoute() {
   const [route, setRoute] = useState(() => parse());
   const address = useRef(window.location.hash);
-  const screen = route.path.split("/").slice(0, route.path.startsWith("/c/") ? 3 : 2).join("/");
+  const screen = route.path.split("/").slice(0, /^\/(c|quiz)\//.test(route.path) ? 3 : 2).join("/");
 
   useEffect(() => {
     window.history.scrollRestoration = "manual";
@@ -51,6 +51,13 @@ export function Link({ to, query, onClick, ...props }) {
       {...props}
     />
   );
+}
+
+/** Opens an address after an action that is not a link: at the top, or where the reader had left it. */
+export function go(path, atTop = true) {
+  document.activeElement?.blur(); // the button goes away with its screen, the focus goes to the next one
+  followedLink = atTop;
+  window.location.hash = href(path);
 }
 
 /** Changes a filter in the address without adding a step to the browser's history. */

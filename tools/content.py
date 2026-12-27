@@ -291,6 +291,31 @@ class Journal(Model):
     entrees: list[Changement] = Field(min_length=1)
 
 
+PositionQuiz = Literal["pour", "plutot-pour", "plutot-contre", "contre"]
+
+
+class CasQuiz(Model):
+    """A position read by hand in a fiche. None: the passage does not settle it, so the candidate is not compared."""
+
+    position: PositionQuiz | None
+    extrait: str = Field(min_length=10)
+
+
+class QuestionQuiz(Model):
+    id: str  # the key question of themes.json this statement is about
+    enonce: str
+    aide: str | None = None
+    sources: Refs | None = None
+    positions: dict[str, PositionQuiz]
+    cas: dict[str, CasQuiz] = {}
+
+
+class Quiz(Model):
+    note: str
+    questions: list[QuestionQuiz] = Field(min_length=1)
+    sources: dict[str, Source]
+
+
 REF_KEYS = {"sources", "sources_candidature", "sources_sondage"}
 # Evaluative words allowed only inside a quoted, attributed `citation` (or a party's own words / the ministry's label).
 LEXIQUE = re.compile(
@@ -483,6 +508,36 @@ def check_journal(doc: dict, known: set[str]) -> list[str]:
     dates = [e.date for e in journal.entrees]
     errors = [] if dates == sorted(dates, reverse=True) else ["journal : du plus récent au plus ancien"]
     return errors + [f"journal du {e.date} : candidat inconnu {c}" for e in journal.entrees for c in e.candidats if c not in known]
+
+
+def check_quiz(doc: dict, themes: Themes, fiches: dict[str, dict]) -> list[str]:
+    """Every position the quiz uses still matches the fiches: a changed answer has to be read again before publishing."""
+    try:
+        quiz = Quiz.model_validate(doc)
+    except ValueError as error:
+        return [str(error)]
+    errors = check_references(doc) + check_lexique(doc) + check_ecriture(doc)
+    grid = {q.id: (t.id, q) for t in themes.themes for st in t.sous_themes for q in st.questions}
+    ids = [q.id for q in quiz.questions]
+    errors += [f"question en double : {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    for q in quiz.questions:
+        if q.id not in grid:
+            errors.append(f"question inconnue : {q.id}")
+            continue
+        theme_id, question = grid[q.id]
+        if question.type == "choix" and set(q.positions) != set(question.options or []):
+            errors.append(f"{q.id} : une position par option de la grille")
+        errors += [f"{q.id} : candidat inconnu {c}" for c in sorted(set(q.cas) - set(fiches))]
+        for cid, fiche in fiches.items():
+            rep = fiche["programme"]["themes"][theme_id]["reponses"][q.id]
+            valeur = rep.get("valeur")
+            valeur = f"{valeur:g}" if isinstance(valeur, int | float) else valeur
+            if cid in q.cas:
+                if q.cas[cid].extrait not in f"{valeur} {rep.get('precision')}":
+                    errors.append(f"{q.id} / {cid} : la fiche a changé, position du quiz à relire")
+            elif valeur is not None and valeur not in q.positions:
+                errors.append(f"{q.id} / {cid} : réponse « {valeur[:60]} » sans position dans le quiz")
+    return errors
 
 
 def fiche_paths() -> list[Path]:

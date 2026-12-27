@@ -1,4 +1,4 @@
-import { QUESTION_COUNT, activeCandidatures, journal, perimetre, withdrawnCandidatures } from "./content.js";
+import { QUESTION_COUNT, activeCandidatures, journal, perimetre, quiz, withdrawnCandidatures } from "./content.js";
 import { fmtLongDate, fmtPct, fmtTimestamp } from "./format.js";
 import { Journal } from "./Methodo.jsx";
 import { WINDOW_DAYS, candidatePolls, latestPollDate } from "./polls.js";
@@ -99,6 +99,12 @@ export default function Candidats() {
         Ordre alphabétique. Sondages : moyenne sur {WINDOW_DAYS} jours au {fmtTimestamp(latestPollDate)}.{" "}
         <Link to="/methodo">Comment c’est calculé</Link>
       </p>
+      <Section title="Quel candidat est le plus proche de vous ?">
+        <p>Donnez votre avis sur {quiz.length} sujets. Le quiz le compare aux positions publiques des candidats.</p>
+        <Link to="/quiz" className="button is-main">
+          Répondre au quiz
+        </Link>
+      </Section>
       <div className="split">
         <Section title="Dernières mises à jour">
           <Journal entries={journal.slice(0, 5)} />

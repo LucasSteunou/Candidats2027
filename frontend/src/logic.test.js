@@ -3,6 +3,7 @@ import { expect, test } from "vitest";
 import { fmtDate, fmtNumber, plain, typo } from "./format.js";
 import { pollMeans, rollingAverage, windowAverage } from "./polls.js";
 import { groupAnswers } from "./positions.js";
+import { agreement, compare, leaders, positionOf, rank } from "./quiz.js";
 import { buildIndex, excerpt, search } from "./search.js";
 import { cutText } from "./ui.jsx";
 
@@ -85,4 +86,53 @@ test("an excerpt is cut around the word that was found", () => {
   const part = excerpt(text, "nucleaire");
   expect(part).toContain("nucléaire");
   expect(part.length).toBeLessThan(200);
+});
+
+const statement = (id, theme = "t") => ({ id, theme: { id: theme }, positions: { Baisse: "pour", 62.75: "contre" }, cas: { b: { position: null }, c: { position: "plutot-pour" } } });
+const all = (ids, value) => Object.fromEntries(ids.map((id) => [id, value]));
+const SIX = ["1", "2", "3", "4", "5", "6"];
+
+test("a position comes from the grid, unless the fiche was read by hand; a silence is never filled", () => {
+  const q = statement("1");
+  expect(positionOf(q, { valeur: "Baisse" }, "a")).toBe("pour");
+  expect(positionOf(q, { valeur: 62.75 }, "a")).toBe("contre");
+  expect(positionOf(q, { valeur: "Baisse" }, "b")).toBeNull();
+  expect(positionOf(q, { non_communique: "2026-12-01" }, "c")).toBe("plutot-pour");
+  expect(positionOf(q, { non_communique: "2026-12-01" }, "a")).toBeNull();
+});
+
+test("agreement depends on the side, and a qualified position counts for less", () => {
+  expect(agreement("plutot-pour", "pour")).toBe(1);
+  expect(agreement("plutot-pour", "plutot-pour")).toBe(1);
+  expect(agreement("pour", "plutot-pour")).toBeCloseTo(2 / 3);
+  expect(agreement("contre", "plutot-pour")).toBeCloseTo(1 / 3);
+  expect(agreement("plutot-contre", "pour")).toBe(0);
+});
+
+test("the score leaves out silences and « sans avis », halves « plutôt » and doubles a theme", () => {
+  const questions = SIX.map((id) => statement(id, id === "6" ? "double" : "t"));
+  const answers = { ...all(SIX, "pour"), 1: "sans-avis", 2: "plutot-pour" };
+  const positions = { ...all(SIX, "pour"), 3: null, 6: "contre" };
+  const result = compare(questions, answers, positions); // 2.5 of 3.5, plus 4 average subjects (0.9 each) half agreed
+  expect(result).toMatchObject({ agreed: 3, compared: 4, score: 61, ranked: false });
+  expect(result.rows.map((r) => r.state)).toEqual(["agree", "silent", "agree", "agree", "differ"]);
+  expect(compare(questions, answers, positions, ["double"]).score).toBe(53); // 2.5 of 4.5, the average being 1.1
+});
+
+test("a complete agreement weighs more over many subjects than over a few", () => {
+  const many = Array.from({ length: 20 }, (_, i) => String(i + 1));
+  const over = (n) => compare(many.map((id) => statement(id)), all(many, "pour"), all(many.slice(0, n), "pour")).score;
+  expect([over(20), over(8)]).toEqual([92, 83]); // the two figures quoted in METHODOLOGIE.md
+});
+
+test("a candidate with too few common subjects is not ranked, close scores are not told apart", () => {
+  const results = [
+    { id: "a", score: 78, ranked: true },
+    { id: "b", score: 100, ranked: false },
+    { id: "c", score: 80, ranked: true },
+    { id: "d", score: 77, ranked: true },
+  ];
+  expect(rank(results).map((r) => r.id)).toEqual(["c", "a", "d"]);
+  expect(leaders(results).map((r) => r.id)).toEqual(["a", "c"]);
+  expect(leaders([])).toEqual([]);
 });

@@ -1,0 +1,408 @@
+{
+  "note": "Affirmations du quiz, chacune rattachée par son id à une question clé de themes.json. « positions » dit ce que chaque réponse de la grille signifie pour l'affirmation. « cas » traite les réponses « Autre », les textes libres et les réponses « non communiqué » assorties d'une précision : « extrait » reprend mot pour mot le passage de la fiche qui justifie la position ; une position null veut dire que ce passage ne permet pas de trancher.",
+  "questions": [
+    {
+      "id": "age-legal",
+      "enonce": "Ramener l'âge légal de la retraite à 62 ans ou moins",
+      "positions": {
+        "60": "pour",
+        "62": "pour",
+        "62.75": "contre",
+        "63": "contre",
+        "64": "contre",
+        "65": "contre"
+      },
+      "cas": {
+        "attal": { "position": null, "extrait": "Suppression de l'âge légal" }
+      }
+    },
+    {
+      "id": "financement-retraites",
+      "enonce": "Ajouter une part de capitalisation aux retraites",
+      "aide": "En répartition, le système actuel, les cotisations paient les retraites du moment. En capitalisation, elles sont placées au nom de chaque cotisant.",
+      "sources": ["retraite-en-clair"],
+      "positions": {},
+      "cas": {
+        "asselineau": { "position": "contre", "extrait": "Maintien de la répartition" },
+        "attal": { "position": "pour", "extrait": "Un pilier de capitalisation" },
+        "villepin": { "position": "pour", "extrait": "une retraite par capitalisation publique" },
+        "dupont-aignan": { "position": "pour", "extrait": "placé dans un fonds public de capitalisation" },
+        "le-pen": { "position": "pour", "extrait": "Pilier de capitalisation obligatoire" },
+        "lisnard": { "position": "pour", "extrait": "Étage de capitalisation obligatoire" },
+        "melenchon": { "position": "contre", "extrait": "suppression des avantages fiscaux de la retraite par capitalisation" },
+        "philippe": { "position": "pour", "extrait": "complétée par une capitalisation collective" },
+        "polony": { "position": null, "extrait": "CSG à assiette élargie" },
+        "retailleau": { "position": "pour", "extrait": "part de capitalisation pour les jeunes" },
+        "riner": { "position": "plutot-pour", "extrait": "n'exclut pas « une part de capitalisation »" },
+        "roussel": { "position": null, "extrait": "contribution des revenus financiers des entreprises" },
+        "zemmour": { "position": "pour", "extrait": "Introduire une part de capitalisation" }
+      }
+    },
+    {
+      "id": "assurance-chomage",
+      "enonce": "Durcir les règles de l'assurance chômage",
+      "aide": "Par exemple une durée d'indemnisation plus courte, ou plus de mois de travail pour y avoir droit.",
+      "positions": {
+        "Conditions plus strictes": "pour",
+        "Maintien": "plutot-contre",
+        "Conditions plus favorables aux demandeurs d'emploi": "contre"
+      }
+    },
+    {
+      "id": "droits-succession",
+      "enonce": "Baisser les droits de succession",
+      "aide": "L'impôt payé par les héritiers. Chaque enfant ne paie rien sur les 100 000 premiers euros reçus de chacun de ses parents.",
+      "sources": ["sp-succession"],
+      "positions": {
+        "Baisse": "pour",
+        "Maintien": "plutot-contre",
+        "Hausse": "contre"
+      },
+      "cas": {
+        "villepin": { "position": "plutot-pour", "extrait": "Exonération jusqu'à 1 M€" }
+      }
+    },
+    {
+      "id": "impot-patrimoine",
+      "enonce": "Taxer davantage les grandes fortunes",
+      "aide": "Aujourd'hui, l'impôt sur la fortune immobilière (IFI) concerne les patrimoines immobiliers de plus de 1,3 million d'euros.",
+      "sources": ["sp-ifi"],
+      "positions": {
+        "Suppression de l'IFI": "contre",
+        "Maintien de l'IFI": "plutot-contre",
+        "Rétablissement d'un ISF": "pour",
+        "Autre impôt sur le patrimoine": "pour"
+      },
+      "cas": {
+        "attal": { "position": "plutot-contre", "extrait": "S'opposait à la taxe Zucman en 2025" },
+        "dupont-aignan": { "position": null, "extrait": "pas de position sur le reste de l'impôt" },
+        "glucksmann": { "position": "pour", "extrait": "5 % des patrimoines supérieurs à 100 millions d'euros" },
+        "le-pen": { "position": "plutot-pour", "extrait": "créer un impôt sur la fortune financière" },
+        "polony": { "position": "pour", "extrait": "Réforme de la fiscalité des très hauts patrimoines" }
+      }
+    },
+    {
+      "id": "libre-echange",
+      "enonce": "S'opposer aux accords de libre-échange de l'Union européenne",
+      "aide": "Comme l'accord avec les pays du Mercosur, en Amérique du Sud.",
+      "positions": {
+        "Soutien": "contre",
+        "Soutien sous conditions": "plutot-contre",
+        "Opposition": "pour"
+      },
+      "cas": {
+        "attal": { "position": "plutot-contre", "extrait": "clauses miroirs dans tous les accords commerciaux" },
+        "le-pen": { "position": "plutot-pour", "extrait": "Revoir les accords de libre-échange" }
+      }
+    },
+    {
+      "id": "nucleaire",
+      "enonce": "Construire de nouveaux réacteurs nucléaires",
+      "positions": {
+        "Nouveaux réacteurs": "pour",
+        "Maintien du parc existant": "plutot-contre",
+        "Réduction progressive": "contre",
+        "Sortie du nucléaire": "contre"
+      },
+      "cas": {
+        "glucksmann": { "position": "plutot-pour", "extrait": "point encore en discussion avec Yannick Jadot" },
+        "polony": { "position": "pour", "extrait": "Je relancerai notre programme nucléaire" }
+      }
+    },
+    {
+      "id": "renouvelables",
+      "enonce": "Développer davantage l'éolien et le solaire",
+      "positions": {
+        "Accélération": "pour",
+        "Rythme actuel": "plutot-contre",
+        "Ralentissement ou moratoire": "contre"
+      },
+      "cas": {
+        "villepin": { "position": "plutot-pour", "extrait": "un éolien en mer industrialisé" },
+        "philippe": { "position": "plutot-pour", "extrait": "Développer les renouvelables là où elles sont efficaces" },
+        "roussel": { "position": "plutot-pour", "extrait": "en s'appuyant autant sur les énergies renouvelables que sur le nucléaire" }
+      }
+    },
+    {
+      "id": "installation-medecins",
+      "enonce": "Limiter la liberté d'installation des médecins",
+      "aide": "Par exemple en leur demandant d'exercer un temps là où ils manquent.",
+      "positions": {
+        "Obligation": "pour",
+        "Incitations seulement": "contre",
+        "Pas de régulation": "contre"
+      },
+      "cas": {
+        "dupont-aignan": { "position": null, "extrait": "selon des modalités à concerter" },
+        "philippe": { "position": "plutot-pour", "extrait": "conditionnée au départ d'un confrère" }
+      }
+    },
+    {
+      "id": "encadrement-loyers",
+      "enonce": "Encadrer les loyers dans tout le pays",
+      "aide": "Aujourd'hui, les loyers sont plafonnés dans certaines grandes communes, en zone tendue.",
+      "sources": ["sp-loyers"],
+      "positions": {
+        "Généralisation": "pour",
+        "Dispositif actuel": "plutot-contre",
+        "Suppression": "contre"
+      },
+      "cas": {
+        "glucksmann": { "position": "plutot-pour", "extrait": "dans les zones en grande tension" },
+        "philippe": { "position": "plutot-contre", "extrait": "Confier aux maires" }
+      }
+    },
+    {
+      "id": "rsa",
+      "enonce": "Élargir l'accès au RSA",
+      "aide": "Aujourd'hui, il faut avoir au moins 25 ans, sauf pour les parents isolés et les jeunes qui ont déjà travaillé un certain temps.",
+      "sources": ["sp-rsa"],
+      "positions": {
+        "Plus larges": "pour",
+        "Inchangées": "plutot-contre",
+        "Plus strictes": "contre"
+      }
+    },
+    {
+      "id": "peines-minimales",
+      "enonce": "Instaurer des peines minimales obligatoires",
+      "aide": "Les « peines planchers » : une durée de prison minimale fixée par la loi pour certains délits ou en cas de récidive.",
+      "positions": {
+        "Pour": "pour",
+        "Contre": "contre"
+      }
+    },
+    {
+      "id": "justice-mineurs",
+      "enonce": "Juger plus souvent les mineurs délinquants comme des adultes",
+      "aide": "Aujourd'hui, un mineur encourt en principe au plus la moitié de la peine de prison d'un adulte (« excuse de minorité »).",
+      "sources": ["sp-mineurs"],
+      "positions": {},
+      "cas": {
+        "attal": { "position": "pour", "extrait": "L'excuse de minorité ne sera plus automatique" },
+        "villepin": { "position": null, "extrait": "structures éducatives fermées" },
+        "dupont-aignan": { "position": "pour", "extrait": "abaisser la majorité pénale à 16 ans" },
+        "lisnard": { "position": "pour", "extrait": "Majorité pénale abaissée à 16 ans" },
+        "melenchon": { "position": "contre", "extrait": "Revenir sur les mesures qui alignent la justice des mineurs sur celle des adultes" },
+        "philippe": { "position": "plutot-pour", "extrait": "pour les faits liés au trafic de drogue" },
+        "retailleau": { "position": "pour", "extrait": "Abaisser à 15 ans la majorité pénale" },
+        "zemmour": { "position": "pour", "extrait": "Fin de l'excuse de minorité" }
+      }
+    },
+    {
+      "id": "titres-sejour",
+      "enonce": "Délivrer moins de titres de séjour",
+      "positions": {
+        "Hausse": "contre",
+        "Stabilité": "plutot-contre",
+        "Baisse": "pour"
+      },
+      "cas": {
+        "melenchon": { "position": "contre", "extrait": "Faciliter l'accès aux visas" }
+      }
+    },
+    {
+      "id": "regularisations",
+      "enonce": "Régulariser plus facilement les travailleurs sans papiers",
+      "aide": "Aujourd'hui, un travailleur sans papiers peut demander un titre de séjour, à des conditions plus souples dans les métiers en tension.",
+      "sources": ["sp-regularisation"],
+      "positions": {
+        "Facilitée": "pour",
+        "Inchangée": "plutot-contre",
+        "Restreinte": "contre"
+      }
+    },
+    {
+      "id": "droit-du-sol",
+      "enonce": "Supprimer le droit du sol",
+      "aide": "Aujourd'hui, une personne née en France de parents étrangers devient française à 18 ans si elle y réside et y a vécu au moins cinq ans depuis ses 11 ans.",
+      "sources": ["sp-droit-du-sol"],
+      "positions": {
+        "Extension": "contre",
+        "Maintien": "contre",
+        "Restriction": "plutot-pour",
+        "Suppression": "pour"
+      },
+      "cas": {
+        "philippe": { "position": "plutot-contre", "extrait": "sans revenir sur le droit du sol" }
+      }
+    },
+    {
+      "id": "priorite-nationale",
+      "enonce": "Réserver certaines aides et les logements sociaux aux Français",
+      "positions": {
+        "Pour": "pour",
+        "Contre": "contre"
+      },
+      "cas": {
+        "villepin": { "position": "contre", "extrait": "des préférences nationales qui changeraient le régime" },
+        "lisnard": { "position": "plutot-contre", "extrait": "Pas de réservation aux Français" },
+        "philippe": { "position": "plutot-contre", "extrait": "sans les réserver aux Français" },
+        "retailleau": { "position": "plutot-contre", "extrait": "Pas de réservation aux Français" }
+      }
+    },
+    {
+      "id": "ric",
+      "enonce": "Créer un référendum d'initiative citoyenne",
+      "aide": "Un vote national déclenché par une pétition de citoyens.",
+      "positions": {
+        "Pour": "pour",
+        "Contre": "contre"
+      }
+    },
+    {
+      "id": "constitution",
+      "enonce": "Remplacer la Constitution de 1958 par une nouvelle",
+      "aide": "Par exemple pour passer à une VIe République.",
+      "positions": {
+        "Nouvelle Constitution": "pour",
+        "Révisions ciblées": "contre",
+        "Pas de changement": "contre"
+      }
+    },
+    {
+      "id": "relation-ue",
+      "enonce": "Donner plus de pouvoirs à l'Union européenne",
+      "aide": "Par exemple sur le budget, les impôts ou la défense.",
+      "positions": {
+        "Approfondir l'intégration": "pour",
+        "Cadre actuel": "plutot-contre",
+        "Renégocier les traités": "plutot-contre",
+        "Quitter l'UE": "contre"
+      },
+      "cas": {
+        "arthaud": { "position": null, "extrait": "Sortir de l'Union européenne ne réglera pas" },
+        "villepin": { "position": "plutot-pour", "extrait": "pas de souveraineté nationale possible sans une souveraineté européenne" },
+        "le-pen": { "position": "contre", "extrait": "la supériorité du droit français sur le droit européen" },
+        "lisnard": { "position": "contre", "extrait": "primauté du droit national" },
+        "retailleau": { "position": "contre", "extrait": "Je ne suis pas du tout fédéraliste" },
+        "zemmour": { "position": "contre", "extrait": "plutôt qu'Europe fédérale" }
+      }
+    },
+    {
+      "id": "otan",
+      "enonce": "Sortir du commandement intégré de l'OTAN",
+      "aide": "La France l'a quitté en 1966 en restant dans l'alliance, puis y est revenue en 2009.",
+      "sources": ["rp-otan"],
+      "positions": {
+        "Y rester": "contre",
+        "En sortir": "pour"
+      }
+    },
+    {
+      "id": "ukraine",
+      "enonce": "Poursuivre l'aide militaire à l'Ukraine",
+      "positions": {},
+      "cas": {
+        "arthaud": { "position": "contre", "extrait": "Opposée à l'engagement militaire croissant de la France" },
+        "asselineau": { "position": "contre", "extrait": "Arrêt immédiat de tout versement financier et de toute livraison d'armes" },
+        "attal": { "position": "pour", "extrait": "Poursuivre le soutien à l'Ukraine" },
+        "villepin": { "position": "pour", "extrait": "une pérennisation du soutien financier et de défense à l'Ukraine" },
+        "dupont-aignan": { "position": "contre", "extrait": "mettre fin aux aides à l'Ukraine" },
+        "glucksmann": { "position": "pour", "extrait": "bouclier aérien à l'ouest de l'Ukraine" },
+        "le-pen": { "position": "plutot-pour", "extrait": "leur fournir du matériel pour leur défense" },
+        "lisnard": { "position": "pour", "extrait": "commander et livrer des armes et des munitions" },
+        "melenchon": { "position": "pour", "extrait": "la livraison des armes" },
+        "philippe": { "position": "pour", "extrait": "toute sa part dans le soutien financier et opérationnel" },
+        "riner": { "position": null, "extrait": "veut consulter les Français sur la poursuite du soutien" },
+        "roussel": { "position": null, "extrait": "sur sa neutralité, sans adhésion à l'OTAN" }
+      }
+    },
+    {
+      "id": "service-national",
+      "enonce": "Rendre obligatoire un service civique ou militaire pour les jeunes",
+      "positions": {},
+      "cas": {
+        "attal": { "position": "pour", "extrait": "Un mois de service civique obligatoire" },
+        "villepin": { "position": "contre", "extrait": "la mobilisation de volontaires" },
+        "dupont-aignan": { "position": "pour", "extrait": "Service national civique obligatoire" },
+        "glucksmann": { "position": "pour", "extrait": "Service civique obligatoire de dix mois" },
+        "melenchon": { "position": "pour", "extrait": "obligatoire de neuf mois" },
+        "philippe": { "position": "pour", "extrait": "Rétablir un service national obligatoire" },
+        "retailleau": { "position": null, "extrait": "force de réserve territorialisée" }
+      }
+    },
+    {
+      "id": "pesticides",
+      "enonce": "Durcir les règles sur les pesticides",
+      "aide": "Par exemple en interdire davantage ou réduire les quantités autorisées.",
+      "positions": {
+        "Plus strictes": "pour",
+        "Inchangées": "plutot-contre",
+        "Assouplies": "contre"
+      }
+    }
+  ],
+  "sources": {
+    "retraite-en-clair": {
+      "titre": "Définir un système de retraite : retraite par capitalisation ou par répartition",
+      "editeur": "La retraite en clair (Union Retraite)",
+      "consulte": "2026-12-27",
+      "url": "https://www.la-retraite-en-clair.fr/retraite-france-monde/systeme-retraite-france-grands-principes/definit-systeme-retraite",
+      "type": "officiel"
+    },
+    "sp-succession": {
+      "titre": "Quels sont les droits à payer sur une succession selon le lien avec le défunt ?",
+      "editeur": "Service Public",
+      "date": "2026-08-19",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35794",
+      "type": "officiel"
+    },
+    "sp-ifi": {
+      "titre": "Calcul de l'impôt sur la fortune immobilière (IFI)",
+      "editeur": "Service Public",
+      "date": "2026-03-06",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F138",
+      "type": "officiel"
+    },
+    "sp-loyers": {
+      "titre": "En quoi consiste l'encadrement des loyers à respecter en zone tendue ?",
+      "editeur": "Service Public",
+      "date": "2026-11-24",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314",
+      "type": "officiel"
+    },
+    "sp-rsa": {
+      "titre": "Revenu de solidarité active (RSA)",
+      "editeur": "Service Public",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19775",
+      "type": "officiel"
+    },
+    "sp-mineurs": {
+      "titre": "Justice pénale des mineurs : mesures et peines encourues",
+      "editeur": "Service Public",
+      "date": "2025-10-31",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1837",
+      "type": "officiel"
+    },
+    "sp-regularisation": {
+      "titre": "Qu'est-ce que la régularisation d'un étranger par le travail ?",
+      "editeur": "Service Public",
+      "date": "2025-06-03",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16053",
+      "type": "officiel"
+    },
+    "sp-droit-du-sol": {
+      "titre": "Nationalité française d'un enfant né en France de parents étrangers",
+      "editeur": "Service Public",
+      "date": "2025-08-19",
+      "consulte": "2026-12-27",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F295",
+      "type": "officiel"
+    },
+    "rp-otan": {
+      "titre": "La France et l'OTAN",
+      "editeur": "Représentation permanente de la France auprès de l'Otan",
+      "date": "2026-09-22",
+      "consulte": "2026-12-27",
+      "url": "https://otan.diplomatie.gouv.fr/fr/la-france-et-lotan",
+      "type": "officiel"
+    }
+  }
+}

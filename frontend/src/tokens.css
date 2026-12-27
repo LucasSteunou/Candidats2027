@@ -65,6 +65,9 @@
   --hue: 100;
   --chroma: 0.14; /* a yellow this pale only looks yellow with more chroma than the others */
 }
+[data-section="quiz"] {
+  --hue: 60;
+}
 [data-section="sondages"] {
   --hue: 20;
 }

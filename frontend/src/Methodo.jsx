@@ -2,7 +2,7 @@ import { useEffect } from "react";
 
 import methodologie from "../../METHODOLOGIE.md?raw";
 import { QUESTION_COUNT, activeCandidatures, candidature, journal, perimetre } from "./content.js";
-import { fmtDate, fmtLongDate, fmtNumber, plural, typo } from "./format.js";
+import { fmtDate, fmtLongDate, fmtNumber, plain, plural, typo } from "./format.js";
 import { Link } from "./router.jsx";
 import { Fold, PageTitle, Refs, ReportLink, STATUT_CANDIDATURE, Section } from "./ui.jsx";
 
@@ -187,8 +187,9 @@ export default function Methodo({ section }) {
           {/* One fold per ## section of METHODOLOGIE.md, its heading as the fold's title. */}
           {sections.map((text) => {
             const [heading, ...body] = text.split("\n");
+            const id = plain(heading.slice(3)).replaceAll(" ", "-"); // so that #/methodo/quiz opens its rule
             return (
-              <Fold key={heading} title={typo(heading.slice(3))} level="h3">
+              <Fold key={heading} title={typo(heading.slice(3))} level="h3" id={id} open={section === id}>
                 <div className="prose">
                   <Markdown source={body.join("\n")} />
                 </div>
